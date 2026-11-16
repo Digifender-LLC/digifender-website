@@ -10,7 +10,10 @@
     { "pattern": "mta-sts.digifender.com", "custom_domain": true },
     { "pattern": "mta-sts.whumpo.com", "custom_domain": true },
     { "pattern": "mta-sts.openhost.pro", "custom_domain": true },
-    { "pattern": "mta-sts.chapel.cloud", "custom_domain": true }
+    { "pattern": "mta-sts.chapel.cloud", "custom_domain": true },
+    { "pattern": "mta-sts.eltxelectric.com", "custom_domain": true },
+    { "pattern": "mta-sts.kalaverakitchen.com", "custom_domain": true },
+    { "pattern": "mta-sts.whumpo.site", "custom_domain": true }
   ],
   "observability": { "enabled": true, "head_sampling_rate": 0.1 }
 }
