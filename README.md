@@ -143,5 +143,6 @@ The October 3 LabThrift guided-project draft publication uses Worker `d2c1ba20-7
 The company site builds from the `main` branch of Cloudflare Artifacts
 (`sites/digifender-website`) and deploys to the `digifender-site` Worker in
 the Digifender LLC account. Cloudflare Workers Builds runs `pnpm run build:ci`
-followed by `pnpm exec wrangler deploy`. The separate MTA-STS Worker builds
+followed by `node tools/deploy-worker-version.mjs`. The build deploys code
+versions. Custom domains are managed separately in Cloudflare. The separate MTA-STS Worker builds
 from the repository's `mta-sts/` directory.
