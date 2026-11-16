@@ -137,3 +137,11 @@ The separate OpenHost public preview is now live at <https://openhost.pro/>. The
 The October 2 [preview privacy and draft-status correction](.evidence/openhost-preview-privacy-2026-10-02.md) adds the live static preview to the factual Website Privacy Notice and corrects four OpenHost draft documents that previously described the domain as undeployed or omitted the preview. The current Signal release is `6e65bc38-6763-4333-a3a7-003b8273fa22`; the OpenHost preview links to the factual notice as well as clearly labeled drafts. This does not adopt product terms or activate customer services.
 
 The October 3 LabThrift guided-project draft publication uses Worker `d2c1ba20-7450-48b6-8974-2fb721b10437`. Only the three LabThrift documents changed in text; the six web/print pages and their PDFs remain drafts. Build, design-package, eight-page PDF visual review, desktop/mobile document checks, and all 88 exact live-file checks passed. This release pins the six already-published Whumpo sources from GitHub main `6ed1d8ce6b55283811e1980fbd3808546c29bedb` through `WHUMPO_LEGAL_SOURCE=.evidence/labthrift-drafts-2026-10-03/whumpo-published-source`; the shared untracked Whumpo cookie-name edit requires product-team reconciliation before another default rebuild. Evidence and source/output archive: `.evidence/labthrift-drafts-2026-10-03/`.
+
+## Production hosting
+
+The company site builds from the `main` branch of Cloudflare Artifacts
+(`sites/digifender-website`) and deploys to the `digifender-site` Worker in
+the Digifender LLC account. Cloudflare Workers Builds runs `pnpm run build:ci`
+followed by `pnpm exec wrangler deploy`. The separate MTA-STS Worker builds
+from the repository's `mta-sts/` directory.
