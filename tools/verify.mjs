@@ -69,4 +69,10 @@ for(const [card,group] of [['whumpo','whumpo'],['chapel','chapelcloud'],['lab','
 assert(htmlByRoute.get('/legal/whumpo/terms').includes('not yet adopted'));
 assert(htmlByRoute.get('/legal/copyright').includes('No DMCA designated-agent registration has been filed'));
 assert(htmlByRoute.get('/legal/privacy').includes('Effective October 1, 2026'));
+const tinPolicy=htmlByRoute.get('/legal/thegametin/privacy');
+assert(tinPolicy.includes('The Game Tin Privacy Policy') && tinPolicy.includes('Tilt Maze') && tinPolicy.includes('hello@digifender.com'));
+assert(htmlByRoute.get('/legal').includes('href="/legal/thegametin/privacy"'));
+for(const route of ['/legal/thegametin','/legal/thegametin/privacy','/legal/thegametin/privacy/print']){
+  assert(!/Draft for review|not yet adopted|COMPANY WEBSITE/i.test(htmlByRoute.get(route).replaceAll('company website privacy notice','')),route);
+}
 console.log(`Verified ${pages.length} pages, ${checked} internal links and ${publicFiles.length} public files.`);

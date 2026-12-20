@@ -8,6 +8,7 @@ export const groups=[
   {id:'whumpo',name:'Whumpo',route:'/legal/whumpo',description:'Accounts, AI-assisted workspaces and hosted services.',scope:'These product drafts cover Whumpo accounts, AI tools and hosted services. They have not yet been adopted.',productLinks:[{label:'Visit Whumpo',href:'https://whumpo.com/'}]},
   {id:'chapelcloud',name:'ChapelCloud',route:'/legal/chapelcloud',description:'The church technology website, inquiries and the boundary with contracted services.',scope:'These drafts cover ChapelCloud’s public website and inquiries. Church software, hardware and managed IT engagements require their own scoped agreements.',productLinks:[{label:'Visit ChapelCloud',href:'https://chapel.cloud/'}]},
   {id:'labthrift',name:'LabThrift',route:'/legal/labthrift',description:'The guides, Lab plan notebook and ByteRush learning app.',scope:'These drafts distinguish LabThrift’s guides, the Lab plan notebook and the ByteRush learning app. Provider and operational details remain subject to confirmation.',productLinks:[{label:'Visit LabThrift',href:'https://labthrift.com/'},{label:'Open Lab plan',href:'https://plan.labthrift.com/'},{label:'Open ByteRush',href:'https://app.labthrift.com/'}]},
+  {id:'thegametin',name:'The Game Tin',route:'/legal/thegametin',description:'Offline games for Android and iOS.',scope:'How the game handles local saves, motion controls, beta testing and requests for help.'},
   {id:'openhost',name:'OpenHost',route:'/legal/openhost',description:'Planned hosting, customer workloads and AI-assisted infrastructure operations.',scope:'The OpenHost public preview is live, while customer hosting, sign-in, billing and AI actions are unavailable. These proposed terms and notices are drafts for review, not evidence of activated services or provider agreements.',productLinks:[{label:'Visit OpenHost preview',href:'https://openhost.pro/'}]},
 ];
 
@@ -25,6 +26,9 @@ const whumpo=[
   {slug:'providers',file:'service-providers.md',title:'Service Providers',summary:'Infrastructure, AI processing and optional connections.'},
 ];
 const other={
+  thegametin:[
+    {slug:'privacy',file:'privacy.md',title:'Privacy Policy',summary:'Local game progress, tilt controls, testing and support for The Game Tin.',draft:false},
+  ],
   openhost:[
     {slug:'terms',file:'terms.md',title:'Terms of Service',summary:'Proposed account, hosting, billing, AI authority and cancellation terms.'},
     {slug:'privacy',file:'privacy.md',title:'Privacy Policy',summary:'Planned account, application, AI and provider processing; retention and rights.'},

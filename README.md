@@ -36,7 +36,7 @@ Run `pnpm check:portfolio` to compare live Digifender legal pages with visible l
 - `content/chapelcloud/`: draft ChapelCloud terms, privacy policy and cookie notice.
 - `content/labthrift/`: draft LabThrift terms, privacy policy and cookie/storage notice.
 - `content/openhost/`: six OpenHost drafts for terms, privacy, acceptable use, cookies, copyright/abuse and planned providers.
-- `src/legal-documents.mjs`: shared allowlisted registry for all 21 documents, product collections, source paths and web/PDF/print routes.
+- `src/legal-documents.mjs`: shared allowlisted registry for all 22 documents, product collections, source paths and web/PDF/print routes.
 - `tools/build.mjs`: escaped static Markdown renderer for normal HTML and printer-friendly pages; exports the same parsed document blocks to `.evidence/documents.json`.
 - `tools/build-pdfs.mjs` and `tools/build-pdfs.py`: Python selection and ReportLab PDF generation from those shared blocks, with `pypdf` checks for complete text and draft labels.
 - `public/legal-actions.js`: local progressive enhancement for the printable page's Print / Save as PDF button.
@@ -51,6 +51,7 @@ Public routes:
 | `/` | Company and product overview |
 | `/legal` | Company and product legal directory |
 | `/legal/privacy` | Company website privacy notice |
+| `/legal/thegametin/privacy` | The Game Tin mobile app privacy policy |
 | `/legal/terms` | Draft company website terms |
 | `/legal/copyright` | Company copyright and legal contact |
 | `/legal/whumpo` | Whumpo product policy directory |
