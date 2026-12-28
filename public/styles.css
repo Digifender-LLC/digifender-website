@@ -82,3 +82,28 @@
 
 .showcase-policy,.showcase-inquiry{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:#315ad0;font-size:.75rem;font-weight:650;text-decoration:underline;text-underline-offset:3px}
 .showcase-links{display:flex;flex-wrap:wrap;gap:0 18px}
+
+/* Product links jump to collections. None is selected on entry. */
+.site-header nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem }
+.document-actions[aria-label="Legal collections"] { margin-top: 0 }
+.document-actions[aria-label="Legal collections"] a { background: white; border-color: #b4c4d0; color: var(--ink); font-size: .91rem; min-height: 44px }
+.document-actions[aria-label="Legal collections"] a:hover { background: #edf4ff; border-color: var(--blue) }
+.legal-section h2[id] { scroll-margin-top: 1.5rem }
+.legal-section h2:target { color: var(--blue) }
+.legal-card .eyebrow { font-size: .7rem; line-height: 1.5 }
+.legal-card p { font-size: .94rem; line-height: 1.6 }
+.legal-card h2, .legal-card h3 { overflow-wrap: anywhere }
+.legal-card h2 span, .legal-card h3 span { color: var(--blue) }
+.policy-body { font-size: 1rem; line-height: 1.75 }
+.policy-nav a { font-size: .88rem; padding-block: .68rem }
+@media (max-width: 780px) {
+  .site-header nav a { font-size: .85rem }
+  .page-intro { padding-block: 2.2rem 1.5rem }
+  .document-actions[aria-label="Legal collections"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .document-actions[aria-label="Legal collections"] a { padding-inline: .4rem; font-size: .87rem }
+  .legal-card { padding: 1.2rem; gap: .55rem }
+  .legal-section { margin-top: 2rem }
+}
+@media (max-width: 360px) {
+  .site-header nav a { font-size: .78rem }
+}

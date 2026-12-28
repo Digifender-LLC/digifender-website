@@ -1,4 +1,4 @@
-// Managed hosting page: placeholders present, current customer prices only (no later/founding/cost/vendor terms), one h1, a price or "Quote on request" on every add-on. Run after `pnpm build`.
+// Managed hosting page: no editorial placeholders, current customer prices only (no later/founding/cost/vendor terms), one h1, a price or "Quote on request" on every add-on. Run after `pnpm build`.
 import {readFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 for (const variant of ['signal','blueprint']) {
@@ -9,18 +9,22 @@ for (const variant of ['signal','blueprint']) {
  assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
  const addOnSection=main.split('id="add-ons"')[1].split('id="how"')[0];
  const items=(addOnSection.match(/<li>/g)||[]).length;
- assert.ok(items>50);
+ assert.equal(items,77,'complete current catalog');
+ assert.equal((addOnSection.match(/<details>/g)||[]).length,10,'service categories');
  const quotes=[...addOnSection.matchAll(/<p class="hosting-quote">([^<]*)<\/p>/g)].map(m=>m[1]);
  assert.equal(quotes.length,items);
  for (const q of quotes)assert.match(q,/^(?:Quote on request|Included|Free|.*\$\d.*)$/,`add-on price: ${q}`);
  assert.ok(!main.includes('Quoted in person'));
- assert.ok(addOnSection.includes('Listed prices are current customer prices.')&&addOnSection.includes('Premium and bespoke sites are quoted separately.')&&addOnSection.includes('Third-party platform fees are paid by you directly to the provider.'));
- assert.ok(addOnSection.includes('Add-on availability depends on your site.'));
- for (const p of ['PLACEHOLDER: base price (owner to confirm for new basic customers)','PLACEHOLDER: list of what the base price includes','PLACEHOLDER: contact details (email, address)'])assert.ok(main.includes(p),p);
- assert.equal((main.match(/PLACEHOLDER: owner to (?:answer|add)/g)||[]).length,4);
- assert.ok(main.includes('quoted separately')&&main.includes('Premium and bespoke sites are not covered by the base price'));
- assert.ok(main.includes('Currently serving Val Verde, TX.'));
- assert.ok(main.includes('<a class="button" href="tel:+18336339838"><span>Call Digifender</span>')&&main.includes('(833) 633-9838'));
+ assert.ok(addOnSection.includes('current customer prices') && addOnSection.includes('Your options depend on your site.'));
+ assert.ok(addOnSection.includes('You pay the provider directly for third-party platform fees.'));
+ assert.doesNotMatch(html,/PLACEHOLDER|owner to (?:answer|confirm|add)/i);
+ assert.ok(main.includes('Ask your sales rep for the base price') && main.includes('base price covers basic sites only'));
+ assert.ok(main.includes('Your rep quotes premium and bespoke sites separately.'));
+ assert.ok(main.includes('Serving Val Verde, TX'));
+ assert.ok(main.includes('href="tel:+18336339838">Call (833) 633-9838</a>'));
+ assert.ok(main.includes('href="mailto:hello@digifender.com?subject=Managed%20hosting"'));
+ assert.ok(html.includes('href="#contact"') && html.includes('href="/#products"'));
+ assert.ok((await readFile(new URL('sitemap.xml',dir),'utf8')).includes('<loc>https://digifender.com/managed-hosting</loc>'));
  assert.deepEqual([...new Set(html.match(/href="tel:[^"]*"/g))],['href="tel:+18336339838"']);
  assert.ok(home.includes('<a href="/managed-hosting">Managed hosting</a>'),'homepage nav link');
  assert.ok(html.includes('href="/managed-hosting" aria-current="page"'),'subpage nav link');

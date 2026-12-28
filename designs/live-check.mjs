@@ -30,7 +30,7 @@ for(let offset=0;offset<files.length;offset+=5) {
       assert(response.headers.get('content-security-policy').includes("script-src 'self'"));
       assert.equal(response.headers.get('cache-control'),'no-cache');
       assert(!response.headers.get('x-robots-tag')?.includes('noindex'));
-      assert(body.toString().includes('Make something that'));
+      assert(body.toString().includes('We build software.'));
     }
     if(file.endsWith('.pdf')) {
       assert(response.headers.get('content-type').startsWith('application/pdf'));

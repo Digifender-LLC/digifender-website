@@ -33,7 +33,7 @@
   const header = document.querySelector('.masthead');
   const menu = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#main-nav');
-  const mobile = matchMedia('(max-width: 760px)');
+  const compactMenu = matchMedia('(max-width: 900px)');
   const setMenu = open => {
     header.classList.toggle('menu-open', open);
     menu.setAttribute('aria-expanded', String(open));
@@ -46,7 +46,10 @@
     if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {setMenu(false);menu.focus();}
   });
   document.addEventListener('click', event => {if (!header.contains(event.target)) setMenu(false);});
-  mobile.addEventListener('change', () => setMenu(false));
+  header.addEventListener('focusout', event => {
+    if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+  });
+  compactMenu.addEventListener('change', () => setMenu(false));
 
   // The anchor directory becomes accessible tabs; without scripts all products are visible.
   const explorer = document.querySelector('[data-explorer]');
@@ -58,6 +61,8 @@
   let active = 0;
   let productAnimations = [];
   tablist.setAttribute('role', 'tablist');
+  tablist.setAttribute('aria-label', 'Products');
+  const mobile = matchMedia('(max-width: 760px)');
   const setOrientation = () => tablist.setAttribute('aria-orientation', document.body.classList.contains('design-blueprint') && !mobile.matches ? 'vertical' : 'horizontal');
   setOrientation();
   mobile.addEventListener('change', setOrientation);
@@ -70,7 +75,7 @@
   });
   function selectProduct(index, {focus = false, motion = true, announce = true} = {}) {
     const previous = active;
-    const oldHeight = stage.getBoundingClientRect().height;
+    const oldHeight = motion ? stage.getBoundingClientRect().height : 0;
     productAnimations.forEach(animation => animation?.cancel());
     productAnimations = [];
     active = index;
@@ -79,8 +84,13 @@
       tab.tabIndex = i === index ? 0 : -1;
       panels[i].hidden = i !== index;
     });
-    if (focus) tabs[index].focus({preventScroll:true});
-    if (announce) announcement.textContent = tabs[index].querySelector('b').textContent + ' selected.';
+    if (focus) tabs[index].focus();
+    if (announce) {
+      announcement.textContent = tabs[index].querySelector('b').textContent + ' selected.';
+      // Copying the URL or returning from a product site should restore this tab.
+      const hash = '#' + panels[index].id;
+      if (location.hash !== hash) history.replaceState(history.state, '', hash);
+    }
     if (motion && previous !== index && motionAllowed()) {
       const direction = index > previous ? 1 : -1;
       const panel = panels[index];
@@ -95,7 +105,11 @@
     }
   }
   tabs.forEach((tab, index) => {
-    tab.addEventListener('click', event => {event.preventDefault();selectProduct(index);});
+    tab.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      selectProduct(index);
+    });
     tab.addEventListener('keydown', event => {
       const vertical = tablist.getAttribute('aria-orientation') === 'vertical';
       let next;
@@ -103,6 +117,9 @@
       if (event.key === 'End') next = tabs.length - 1;
       if (event.key === (vertical ? 'ArrowDown' : 'ArrowRight')) next = (index + 1) % tabs.length;
       if (event.key === (vertical ? 'ArrowUp' : 'ArrowLeft')) next = (index + tabs.length - 1) % tabs.length;
+      if (mobile.matches && (event.key === 'ArrowUp' || event.key === 'ArrowDown')) {
+        next = (index + 2) % tabs.length;
+      }
       if (event.key === ' ' || event.key === 'Enter') next = index;
       if (next !== undefined) {event.preventDefault();selectProduct(next,{focus:true});}
     });
@@ -111,7 +128,7 @@
     const index = panels.findIndex(panel => '#' + panel.id === location.hash);
     if (index >= 0) {
       selectProduct(index,{motion:false,announce:!initial});
-      requestAnimationFrame(() => panels[index].scrollIntoView({block:'start',behavior:'instant'}));
+      requestAnimationFrame(() => explorer.scrollIntoView({block:'start',behavior:'instant'}));
     }
   }
   selectProduct(0,{motion:false,announce:false});
@@ -119,43 +136,13 @@
   root.classList.add('enhanced');
   productFromHash({initial:true});
 
-  // Reveal only as a section enters; static HTML never depends on an animation to be readable.
+  // Do not run decorative loops when the artwork is off screen.
   if ('IntersectionObserver' in window) {
-    const reveal = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        animate(entry.target,[{opacity:0,transform:'translateY(24px)'},{opacity:1,transform:'translateY(0)'}],{duration:700});
-        reveal.unobserve(entry.target);
-      });
-    },{threshold:.12});
-    document.querySelectorAll('[data-reveal]').forEach(element => reveal.observe(element));
     const ambience = new IntersectionObserver(entries => {
       entries.forEach(entry => entry.target.classList.toggle('page-idle',!entry.isIntersecting));
     },{threshold:0});
     document.querySelectorAll('.signal-emblem,.foundation-drawing,.product-panel').forEach(element => ambience.observe(element));
   }
-
-  const detailStates = new WeakMap();
-  document.querySelectorAll('.approach-details details').forEach(details => {
-    details.querySelector('summary').addEventListener('click', event => {
-      if (!motionAllowed() || !details.animate) return;
-      event.preventDefault();
-      const current = detailStates.get(details);
-      const opening = current ? !current.opening : !details.open;
-      const start = details.getBoundingClientRect().height;
-      current?.animation?.cancel();
-      if (opening) details.open = true;
-      const end = opening ? details.scrollHeight : details.querySelector('summary').getBoundingClientRect().height + 1;
-      const animation = animate(details,[{height:start+'px',overflow:'hidden'},{height:end+'px',overflow:'hidden'}],{duration:320});
-      const state = {opening, animation};
-      detailStates.set(details,state);
-      animation?.finished.then(() => {
-        if (detailStates.get(details) === state) {details.open = opening;detailStates.delete(details);}
-      }).catch(() => {
-        if (detailStates.get(details) === state) {details.open = opening;detailStates.delete(details);}
-      });
-    });
-  });
 
   const progress = document.querySelector('.reading-progress');
   const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
@@ -167,6 +154,8 @@
     progress.style.transform = `scaleX(${range > 0 ? Math.min(1, Math.max(0, scrollY/range)) : 0})`;
     let current = -1;
     sections.forEach((section, index) => {if (section.getBoundingClientRect().top <= 160) current = index;});
+    const contact = sections.at(-1).getBoundingClientRect();
+    if (contact.top < innerHeight && (contact.bottom < innerHeight || scrollY >= range - 1)) current = sections.length - 1;
     navLinks.forEach((link,index) => {if (index===current) link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
   }
   const requestScroll = () => {if (!scheduled) {scheduled=true;requestAnimationFrame(updateScroll);}};
@@ -175,20 +164,24 @@
   updateScroll();
   const copyButton = document.querySelector('[data-copy-email]');
   if (navigator.clipboard?.writeText) {
+    const address = document.querySelector('.contact-email a[href^="mailto:"]').textContent.trim();
     copyButton.hidden = false;
     let reset;
     copyButton.addEventListener('click',async () => {
       const status = document.querySelector('.copy-status');
       try {
-        await navigator.clipboard.writeText('hello@digifender.com');
+        await navigator.clipboard.writeText(address);
         copyButton.textContent = 'Email address copied';
-        status.textContent = 'hello@digifender.com copied to clipboard.';
+        status.textContent = 'Email address copied.';
       } catch {
-        status.textContent = 'Could not copy automatically. The email address is hello@digifender.com.';
-        copyButton.textContent = 'Select the address above to copy';
+        status.textContent = 'Copy failed. Select the email address above.';
+        copyButton.textContent = status.textContent;
       }
       clearTimeout(reset);
-      reset = setTimeout(() => {copyButton.textContent='Copy email address';},4000);
+      reset = setTimeout(() => {
+        copyButton.textContent = 'Copy email address';
+        status.textContent = '';
+      }, 4000);
     });
   }
 })();

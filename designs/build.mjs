@@ -41,9 +41,13 @@ for (const [variant,info] of Object.entries(variants)) {
     }
   }
   await writeFile(path.join(output,'assets',assetNames.css),css);
+  await cp(path.join(here,'assets/signal.svg'),path.join(output,'assets/signal.svg'));
   await writeFile(path.join(output,'assets',assetNames.js),js);
   await cp(path.join(root,'brand/digifender-brand-family/fonts/Manrope-Variable.ttf'),path.join(output,'assets/manrope.ttf'));
   await cp(path.join(root,'brand/digifender-brand-family/fonts/OFL-Manrope.txt'),path.join(output,'assets/OFL-Manrope.txt'));
+  const sitemap = path.join(output,'sitemap.xml');
+  await writeFile(sitemap,(await readFile(sitemap,'utf8')).replace('</urlset>',
+    '<url><loc>https://digifender.com/managed-hosting</loc></url></urlset>'));
   await writeFile(path.join(output,'index.html'),renderHome(variant,assetNames));
   await writeFile(path.join(output,'managed-hosting.html'),renderManagedHosting(variant,assetNames));
   await cp(path.join(here,'assets',`social-${variant}.png`),path.join(output,'social.png'));
