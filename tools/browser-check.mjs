@@ -27,11 +27,13 @@ try {
       if(['/','/legal','/legal/chapelcloud/privacy','/legal/labthrift/privacy','/legal/labthrift/privacy/print'].includes(item.route))await page.screenshot({path:fileURLToPath(new URL(`site-${item.route==='/'?'home':item.route.replaceAll('/','-').slice(1)}-${viewport.width}.png`,evidence)),fullPage:true});
     }
     await page.goto(origin+'/');
+    const menu = page.getByRole('button',{name:'Menu',exact:true});
+    if (await menu.isVisible()) await menu.click();
     await page.getByRole('navigation',{name:'Main',exact:true}).getByRole('link',{name:'Legal hub'}).click();
     assert.equal(new URL(page.url()).pathname,'/legal');
     const missing=await page.goto(origin+'/this-page-does-not-exist');
     assert.equal(missing.status(),404);
-    assert.equal(await page.getByRole('heading',{level:1}).innerText(),'A little off course.');
+    assert.equal(await page.getByRole('heading',{level:1}).innerText(),'Page not found');
     assert.deepEqual(errors,[],'No browser runtime errors');
     await context.close();
     console.log(`Page and accessibility checks passed at ${viewport.width}px.`);

@@ -2,10 +2,10 @@
 
 Two complete website alternatives combining the selected round-03 designs 06, 08, 02, and 03. The owner selected **A / Signal**, initially deployed on October 2, 2026 as Worker version `79f6d487-fb7b-4a92-95e1-5cc732e296f7`. The current verified Signal release is Worker version `d2c1ba20-7450-48b6-8974-2fb721b10437`, including the October 3 LabThrift guided-project draft publication. See the root README and `.evidence/labthrift-drafts-2026-10-03/` for its pinned Whumpo source and verification. Blueprint remains an unpublished alternative.
 
-- **A / Signal**: “Make something that matters.” Bold, asymmetric identity; horizontal brand explorer; graphic, expressive motion.
+- **A / Signal**: “We build software. We host websites.” The service overview leads to a four-product directory, a short project process and contact details.
 - **B / Blueprint**: “Clarity first. Possibility follows.” Technical drawing; measured typography; vertical brand explorer and editorial capability rows.
 
-Both include company, four products, capabilities, approach, contact, and footer sections. They retain the approved identity geometry, Manrope, brand colors, company contacts, Whumpo preview status, all legal routes, policy draft labels, printer-friendly pages, and 21 PDFs.
+Both packages include the company page, managed hosting, the legal hub, and 22 policies with print and PDF copies. They share the same services, products, pricing and contact details. The original release notes below describe earlier versions.
 
 ## Preview and build
 
@@ -28,13 +28,13 @@ The two-option gallery is served at http://localhost:8792 by the existing concep
 ## Motion and interactions
 
 - Staggered draw-in of the unchanged seventeen-ridge brand mark.
-- Introductory typography, section reveals, and scroll-position navigation.
+- Section navigation tracks the scroll position. The headline and actions appear immediately.
 - Quiet ambient graphics, suspended when outside the viewport or in a background tab.
 - Directional product transitions, with independent artwork and color treatments.
-- Animated native details panels, hover/focus treatments, mobile menu disclosure, and email copying with a fallback message.
+- A mobile menu, keyboard focus styles and an email copy button with a manual fallback. The hosting page uses native disclosures and works without a script.
 - A Pause motion control and live response to the OS reduced-motion preference.
 
-Product tabs support keyboard navigation, Home/End, and screen-reader labeling. Blueprint uses Up/Down on its vertical desktop tab list and Left/Right on mobile. Deep links such as `/#product-labthrift` select the appropriate product. No automatic product rotation occurs.
+Product tabs support keyboard navigation, Home/End, and screen-reader labeling. Blueprint uses Up/Down on its vertical desktop tab list and Left/Right on mobile. Deep links such as `/#product-labthrift` select the appropriate product. Selecting a tab updates the URL without adding a history entry. On narrow screens, Up and Down switch rows. Products never rotate automatically.
 
 Without JavaScript, all four products remain visible, links and navigation work, details remain native controls, and ambient animation is disabled. Reduced motion disables transitions and ambient animation while preserving content and controls. The sites do not write cookies or browser storage, load analytics or external fonts, or submit forms. Email and telephone links open the visitor's preferred app.
 
@@ -51,8 +51,16 @@ The homepage permits only its local script under CSP. Legal pages retain their e
 With both local preview servers running:
 
 ```sh
-node designs/verify.mjs
+pnpm test:designs
+pnpm test:ui
+pnpm test:ui --all-browsers
 ```
+
+The first command checks routes, assets, anchors, headers, PDFs and response bytes. The UI check runs Chromium at nine widths from 320 to 1920 pixels. It checks product selection and links, keyboard navigation, reduced motion, simulated clipboard success and failure, hosting categories and the no-script experience. It also runs axe on each product and the expanded hosting catalog at 390 and 1440 pixels. The last command adds Firefox and WebKit. WebKit upgrades loopback requests to HTTPS, so the test serves local responses under an HTTPS test origin. The production policy stays in effect.
+
+For the full Chromium legal and PDF checks, run `SITE_URL=http://127.0.0.1:8793 node tools/browser-check.mjs`. Use the Playwright browsers that match the project dependencies.
+
+### Historical checks
 
 Checks cover both complete packages: 49 HTML pages each, 21 PDFs each, all internal routes/assets/anchors, duplicate IDs, one h1 per page, served-byte parity, headers, cache policy, redirects, GET/HEAD/POST handling, 404s, legal destinations, and PDF bytes.
 
@@ -66,7 +74,9 @@ The October 2 connection update carries the labeled draft website-terms footer l
 
 ## Editing
 
-- `pages.mjs`: page composition and all marketing copy.
+- `pages.mjs` holds the homepage, header and footer.
+- `managed-hosting.mjs` holds the current catalog. Confirm any price changes against the owner’s pricing sheet. The sales rep supplies the base rate and contract details.
+- `assets/signal.svg` provides the contour background around the approved mark.
 - `assets/site.css`: shared foundations and distinct variant layouts.
 - `assets/site.js`: progressive enhancement and motion controls.
 - `worker.js`: homepage-only script allowance and asset cache policy over the existing Worker.

@@ -1,5 +1,5 @@
-import {header,footer} from './pages.mjs';
-// Prices are the current customer prices from the owner's pricing sheet. Owner content still to supply is marked PLACEHOLDER on the page itself.
+import {header,footer,button} from './pages.mjs';
+// The owner supplied the current catalog prices. The sales rep confirms the base rate and terms.
 const Q='Quote on request';
 const addOns=[
  ['Domain and account',[
@@ -90,32 +90,92 @@ const addOns=[
   ['Customer accounts and order history','Through a platform feature.',Q],
   ['Integrations and automation','Such as form to spreadsheet or CRM.','$99 setup · $10/mo']]]
 ];
-const steps=[
- ['Talk to your rep','Your sales rep meets you in person and learns what your site needs.'],
- ['Pick what you need','Your rep walks you through the basic site and the add-ons, and shows you what applies.'],
- ['Get your quote','Prices for add-ons are listed on this page. Your rep can add them to your quote.'],
- ['Stay in touch','Your rep stays your point of contact for your hosting.']
+
+const steps = [
+  'Meet your sales rep in person to discuss your website.',
+  'Choose a basic site and any add-ons, or request a premium or bespoke site.',
+  'Review the quote with your rep.',
 ];
-const faq=[
- ['What does the base price cover?','PLACEHOLDER: owner to answer. See "What the base price covers" above for what is stated so far.'],
- ['How much do add-ons cost?','Each add-on lists its current price on this page. Your sales rep can confirm which ones fit your site.'],
- ['Can I move to a premium or bespoke site later?','PLACEHOLDER: owner to answer.'],
- ['What happens if I want to stop?','PLACEHOLDER: owner to answer.'],
- ['Who do I contact for support?','Your sales rep is your point of contact. PLACEHOLDER: owner to add any other support route.']
-];
-const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7"/></svg>';
-// Header/footer are shared with the homepage; their in-page anchors must point back at "/" from this page.
-const shared=html=>html.replace(/href="#(?!home"|main")/g,'href="/#').replace('<a href="/managed-hosting">','<a href="/managed-hosting" aria-current="page">');
-export function renderManagedHosting(variant,{css}) {
- const title='Managed hosting — Digifender';
- const desc='Managed hosting from Digifender: what the base price covers and the add-ons with their current prices.';
- return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="https://digifender.com/managed-hosting"><meta name="robots" content="index,follow"><meta name="theme-color" content="#09172b"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/assets/manrope.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="/assets/${css}"></head><body class="design-${variant} subpage">${shared(header())}<main id="main">
-<section class="section hosting-hero" id="home" aria-labelledby="hosting-heading"><div class="container"><p class="eyebrow">Managed hosting</p><h1 id="hosting-heading">We host your website, so you do not have to.</h1><p class="hosting-lede">Managed hosting means we run the place your website lives and look after it for you. Your sales rep is your point of contact. Ask them anything on this page.</p><p class="hosting-area">Currently serving Val Verde, TX.</p><p class="hosting-note">This page goes with your conversation with your rep. It lists what we offer so your rep can point to it.</p></div></section>
-<section class="section hosting-section" id="included" aria-labelledby="included-heading"><div class="container"><p class="eyebrow">Basic sites</p><h2 id="included-heading">What the base price covers</h2><p class="hosting-note">The base price covers hosting for basic sites only. Premium and bespoke sites are not covered by the base price.</p><div class="hosting-card hosting-base"><p class="hosting-label">Base price</p><p class="placeholder hosting-big">PLACEHOLDER: base price (owner to confirm for new basic customers)</p><p class="placeholder">PLACEHOLDER: list of what the base price includes, to be supplied by the owner.</p></div></div></section>
-<section class="section hosting-section" id="add-ons" aria-labelledby="addons-heading"><div class="container"><p class="eyebrow">Add-ons</p><h2 id="addons-heading">Add-ons you can ask for</h2><p class="hosting-note">Anything beyond the base price comes with an additional cost. Listed prices are current customer prices. Premium and bespoke sites are quoted separately. Third-party platform fees are paid by you directly to the provider.</p><p class="hosting-note">Add-on availability depends on your site. Your rep will recommend what fits.</p><div class="hosting-grid">${addOns.map(([cat,items])=>`<section class="hosting-card" aria-label="${cat}"><h3>${cat}</h3><ul>${items.map(([n,d,p])=>`<li><p class="hosting-name">${n}</p><p class="hosting-desc">${d}</p><p class="hosting-quote">${p}</p></li>`).join('')}</ul></section>`).join('')}</div></div></section>
-<section class="section hosting-section" id="how" aria-labelledby="how-heading"><div class="container"><p class="eyebrow">How it works</p><h2 id="how-heading">How it works with your rep</h2><ol class="hosting-steps">${steps.map(([t,x],i)=>`<li class="hosting-card"><span class="hosting-step" aria-hidden="true">0${i+1}</span><h3><span class="sr-only">Step ${i+1}: </span>${t}</h3><p class="hosting-desc">${x}</p></li>`).join('')}</ol></div></section>
-<section class="section hosting-section" id="site-types" aria-labelledby="types-heading"><div class="container"><p class="eyebrow">Site types</p><h2 id="types-heading">Basic site or premium site</h2><div class="hosting-grid hosting-two"><article class="hosting-card"><h3>Basic site</h3><p class="hosting-desc">Covered by the base price.</p></article><article class="hosting-card"><h3>Premium or bespoke site</h3><p class="hosting-desc">Not covered by the base price. Premium and bespoke sites are quoted separately by your sales rep.</p></article></div></div></section>
-<section class="section hosting-section" id="faq" aria-labelledby="faq-heading"><div class="container"><p class="eyebrow">Questions</p><h2 id="faq-heading">Frequently asked questions</h2><div class="hosting-faq">${faq.map(([q,a])=>`<details><summary>${q}</summary><p class="hosting-desc">${a}</p></details>`).join('')}</div></div></section>
-<section class="contact-section section" id="contact" aria-labelledby="contact-heading"><div class="container"><h2 id="contact-heading">Talk to your rep</h2><p class="hosting-note">Ask your sales rep about managed hosting, add-ons, or a premium site. They can go over the prices on this page with you.</p><div class="hosting-call"><a class="button" href="tel:+18336339838"><span>Call Digifender</span>${arrow}</a><span class="hosting-phone">(833) 633-9838</span></div><p class="placeholder">PLACEHOLDER: contact details (email, address) to be supplied by the owner.</p></div></section>
-</main>${shared(footer())}</body></html>`;
+
+// Keep all prices in the page so the catalog works without scripts.
+const catalog = addOns.map(([category, items]) => `
+  <details>
+    <summary>${category}<span>${items.length} options</span></summary>
+    <ul>
+      ${items.map(([name, desc, price]) => `
+        <li>
+          <div><p class="hosting-name">${name}</p><p class="hosting-desc">${desc}</p></div>
+          <p class="hosting-quote">${price}</p>
+        </li>`).join('')}
+    </ul>
+  </details>`).join('');
+
+export function renderManagedHosting(variant, {css}) {
+  return `<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Managed website hosting in Val Verde, TX — Digifender</title>
+  <meta name="description" content="Compare website hosting options and add-on prices in Val Verde, TX. Contact Digifender for a quote.">
+  <link rel="canonical" href="https://digifender.com/managed-hosting">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#09172b">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/${css}">
+</head><body class="design-${variant} subpage">
+${header(true)}
+<main id="main">
+  <section class="section hosting-hero" id="home" aria-labelledby="hosting-heading">
+    <div class="container hosting-grid">
+      <div>
+        <p class="eyebrow">Serving Val Verde, TX</p>
+        <h1 id="hosting-heading">Managed<br><em>website hosting</em></h1>
+        <div class="hero-actions">
+          ${button('View add-on prices', '#add-ons')}
+          <a class="text-link" href="#contact">Get a quote</a>
+        </div>
+      </div>
+      <div class="hosting-base" id="included">
+        <h2 id="site-types">Basic sites</h2>
+        <p>We host your website, manage your domain in your name, and handle SSL and backups.</p>
+        <p>Ask your sales rep for the base price and a full list of what it covers.</p>
+        <h2>Premium and bespoke sites</h2>
+        <p>The base price covers basic sites only. Your rep quotes premium and bespoke sites separately.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="add-ons" aria-labelledby="addons-heading">
+    <div class="container hosting-grid">
+      <div class="hosting-guide">
+        <h2 id="addons-heading">Add-on prices</h2>
+        <p>These are current customer prices. Your options depend on your site.</p>
+        <p>You pay the provider directly for third-party platform fees.</p>
+        <a class="text-link" href="tel:+18336339838">Call (833) 633-9838</a>
+      </div>
+      <div class="hosting-catalog">${catalog}</div>
+    </div>
+  </section>
+  <section class="section" id="how" aria-labelledby="how-heading">
+    <div class="container hosting-grid">
+      <h2 id="how-heading">How to get a quote</h2>
+      <ol class="steps">${steps.map(step => `<li>${step}</li>`).join('')}</ol>
+    </div>
+  </section>
+  <section class="contact-section section" id="contact" aria-labelledby="contact-heading">
+    <div class="container contact-grid">
+      <div id="faq">
+        <h2 id="contact-heading">Talk to your rep</h2>
+        <p>Your sales rep handles hosting questions and support. Ask your rep about upgrades or cancellation terms.</p>
+      </div>
+      <div class="contact-email">
+        <a href="tel:+18336339838">Call (833) 633-9838</a>
+        <a href="mailto:hello@digifender.com?subject=Managed%20hosting">hello@digifender.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+${footer(true)}
+</body></html>`;
 }

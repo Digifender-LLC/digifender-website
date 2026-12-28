@@ -1,4 +1,4 @@
-import {readFile,readdir,writeFile} from 'node:fs/promises';
+import {readFile,readdir,writeFile,mkdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {gzipSync} from 'node:zlib';
 import {fileURLToPath} from 'node:url';
@@ -57,5 +57,6 @@ for(const [variant,port] of [['signal',8793],['blueprint',8794]]){
 }
 const redirect=await worker.fetch(new Request('http://www.digifender.com/legal/privacy?from=test'),{ASSETS:{fetch:()=>{throw Error('Redirect must not read assets')}}});
 assert.equal(redirect.status,308);assert.equal(redirect.headers.get('location'),'https://digifender.com/legal/privacy?from=test');
+await mkdir(path.join(here,'evidence'),{recursive:true});
 await writeFile(path.join(here,'evidence/static-and-http.json'),JSON.stringify(reports,null,2));
 console.log(JSON.stringify(reports,null,2));
