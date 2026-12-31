@@ -43,7 +43,7 @@ export const footer = (hosting = false) => `
         <div class="footer-column">
           <h2>Legal</h2>
           <a href="/legal">Legal hub</a>
-          <a href="/legal/terms">Draft website terms</a>
+          <a href="/legal/terms">Website terms</a>
           <a href="/legal/privacy">Website privacy</a>
           <a href="/legal/copyright">Copyright &amp; contact</a>
         </div>
@@ -132,7 +132,7 @@ const showcase = () => `
                 <div class="product-actions">
                   ${button(p.cta, p.url)}
                   ${p.inquiry ? `<a class="policy-link" href="${mail(p.name + ' inquiry')}">Ask about ${p.name} ${icon('diagonal')}</a>` : ''}
-                  <a class="policy-link" href="/legal/${p.slug}">${p.name} draft policies ${icon()}</a>
+                  <a class="policy-link" href="/legal/${p.slug}">${p.name} policies ${icon()}</a>
                 </div>
               </div>
               <div class="product-visual" aria-hidden="true">${productArt[i]}</div>

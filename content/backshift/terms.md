@@ -1,10 +1,10 @@
 # Backshift Terms of Use
 
-Draft updated December 31, 2026. Effective date: pending adoption. These proposed terms are published for review. Reading or downloading them does not create an agreement, open an account or allow a charge.
+Effective December 31, 2026. These terms apply to the website now. They apply to the Backshift service from the day it opens and you accept them when you create an account.
 
 ## The short version
 
-- Backshift is in development. Signups are not open, and there is no launch date.
+- Signups are not open yet. Nothing here allows a charge today.
 - It directs coding agents that can change code and run programs on your computer. AI makes mistakes, so review the work before you merge it.
 - You use your own accounts for coding agents and GitHub. Their terms and charges apply.
 - During early access, features can change or stop working. Keep backups.
@@ -12,25 +12,25 @@ Draft updated December 31, 2026. Effective date: pending adoption. These propose
 
 ## Who we are
 
-Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"), is developing Backshift and will be the company that offers it. These terms cover the website at [backshift.cloud](https://backshift.cloud/) and, once we offer them, the Backshift service, its apps and the program that runs on your computer, called the connector.
+Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"), runs Backshift. These terms cover the website at [backshift.cloud](https://backshift.cloud/), the Backshift service, its apps and the program that runs on your computer, called the connector.
 
-Once adopted, these terms and the [Acceptable Use Policy](acceptable-use.md) will form our agreement with you when you accept them. The [Privacy Policy](privacy.md) explains how we handle information. Whumpo, ChapelCloud, LabThrift, OpenHost and The Game Tin have separate documents.
+These terms and the [Acceptable Use Policy](acceptable-use.md) form our agreement with you when you accept them. The [Privacy Policy](privacy.md) explains how we handle information. Whumpo, ChapelCloud, LabThrift, OpenHost and The Game Tin have separate documents.
 
 ## The website today
 
-You may browse the public website and link to it. Its demo is a simulation. It does not read or change real projects. Descriptions of features, prices and platforms are plans, not an offer to sell, and they can change.
+You may browse the public website and link to it. Its demo is a simulation. It does not read or change real projects. Descriptions of features, prices and platforms are not an offer to sell, and they can change before signups open.
 
 ## Who can use Backshift
 
 You must be at least 18 and able to enter a binding agreement. If you use Backshift for an organization, you must have authority to accept these terms for it.
 
-We do not plan to offer the service to customers in the European Union or the United Kingdom when it launches. We will update these terms before that changes.
+We do not offer the service to customers in the European Union or the United Kingdom. We will update these terms before that changes.
 
-Keep your devices, passkey and sign-ins secure. Connect only computers you own or are allowed to use. Tell us promptly if you think someone else has gained access. You can remove a lost device, which is designed to withdraw approvals from it that your computer has not yet confirmed.
+Keep your devices, passkey and sign-ins secure. Connect only computers you own or are allowed to use. Tell us promptly if you think someone else has gained access. You can remove a lost device. That withdraws approvals from it that your computer has not yet confirmed.
 
 ## Early access
 
-We plan to invite a small group of Mac users first, then a larger group of developers, and to add Windows and Linux later. An invitation does not promise access to later stages, a particular platform or a feature.
+Backshift opens by invitation, starting with a small group of Mac users. An invitation does not promise access to later stages, a particular platform or a feature.
 
 Early access software can be incomplete, lose data or stop working. We do not promise uptime, support response times or a permanent service. Do not rely on Backshift itself to run or control emergency, medical or other safety-critical systems, or for work that must not be interrupted. If we end early access, we will try to give notice and time to export your records.
 
@@ -40,7 +40,7 @@ If you send feedback, we may use it to improve Backshift without paying you. Tha
 
 The connector starts coding agents, tests and other commands on your computer. They run with permissions from your user account. Before you connect a project, make sure you are allowed to use these tools with that code and on that computer.
 
-Backshift is designed to work on a separate copy, save results to a new branch and ask before certain steps. These protections have limits:
+Backshift works on a separate copy, saves results to a new branch and asks before certain steps. These protections have limits:
 
 - Tests and tools can run code that an agent has just changed.
 - An agent or a program can do something that Backshift does not recognize as risky.
@@ -62,7 +62,7 @@ Backshift uses AI to understand requests, plan work, write code and review resul
 
 **During early access, you review and merge every change yourself.** Before you merge or release, check the code, its dependencies and their licenses, and test it in a way that suits your project. You are responsible for the software you ship.
 
-Later versions may let you authorize merges or releases in advance. That would need a separate choice from you.
+If a later version lets you authorize merges or releases in advance, it will need a separate choice from you.
 
 ## Your code and content
 
@@ -80,23 +80,23 @@ Backshift suggests an agent and model using fixed rules, how earlier jobs went a
 
 ## Keys and passwords
 
-When the phone app is available, use its secure fields if an agent needs a key. Do not type secrets into chats or issues. Give each key only the access it needs, and replace it if you think it was exposed. The [Privacy Policy](privacy.md) explains what these protections can and cannot do.
+Use the phone app's secure fields if an agent needs a key. Do not type secrets into chats or issues. Give each key only the access it needs, and replace it if you think it was exposed. The [Privacy Policy](privacy.md) explains what these protections can and cannot do.
 
 ## Price, trial and renewal
 
-Nothing is for sale yet. The planned web price is $20 a month or $200 a year, with a 14-day free trial that needs a payment method. The planned phone app price is also $20 a month, or about $220 a year. Fees for your coding agents are separate.
+When signups open, the web price is $20 a month or $200 a year, with a 14-day free trial that needs a payment method. The phone app price is $20 a month or about $220 a year, as shown in the app store. Fees for your coding agents are separate.
 
-Before you start a trial or pay, we will show you the price, any taxes, the end of the trial, the renewal date and how to cancel, and we will ask for your agreement. Under the current plan, a trial becomes a paid subscription unless you cancel before it ends, and a subscription renews until you cancel. We will tell you before a price change affects you.
+Before you start a trial or pay, we will show you the price, any taxes, the end of the trial, the renewal date and how to cancel, and we will ask for your agreement. A trial becomes a paid subscription unless you cancel before it ends, and a subscription renews until you cancel. We will tell you before a price change affects you.
 
 ## Included use
 
-The planned subscription includes a limited amount of Backshift's own AI work. We will publish the limits before the first paid group joins. Near a limit, code investigations may slow down or wait. We will not charge you automatically for going over.
+The subscription includes a limited amount of Backshift's own AI work. We show the limits before you start a trial or pay. Near a limit, code investigations may slow down or wait. We will not charge you automatically for going over.
 
-We plan to ask before moving one of Backshift's own investigations to your coding agent, because that uses your plan and may cost you money. We may also limit automated abuse.
+We ask before moving one of Backshift's own investigations to your coding agent, because that uses your plan and may cost you money. We may also limit automated abuse.
 
 ## Cancellation and refunds
 
-You will be able to cancel at any time to stop the next renewal. Under the current plan:
+You can cancel at any time to stop the next renewal.
 
 - For a yearly subscription bought on the website, you can get a full refund within 30 days of payment. After that, your access continues until the end of the paid year.
 - For a purchase in a phone app, Apple's or Google's refund process applies.
@@ -106,13 +106,13 @@ These rules do not limit any refund, withdrawal or cancellation right the law gi
 
 ## Sellers and app stores
 
-Your agreement for the Backshift service is with Digifender LLC. We plan to have Stripe act as the official seller for website purchases and handle the payment and taxes. Apple and Google would do this for purchases in their stores. Their terms will also apply to the purchase. We will add any terms the stores require before the apps are offered there.
+Your agreement for the Backshift service is with Digifender LLC. Stripe acts as the official seller for website purchases and handles the payment and taxes. Apple and Google do this for purchases in their stores. Their terms also apply to the purchase.
 
 ## Our software
 
-We and our licensors keep our rights in Backshift, its name and its design. Once the service is offered, you may use the apps and connector for as long as you have access and follow these terms. Open-source parts keep their own licenses. Do not copy, resell or bypass the limits of the service, except where the law or an open-source license allows it.
+We and our licensors keep our rights in Backshift, its name and its design. You may use the apps and connector for as long as you have access and follow these terms. Open-source parts keep their own licenses. Do not copy, resell or bypass the limits of the service, except where the law or an open-source license allows it.
 
-The connector is designed to update itself between jobs. An update may be needed to keep it safe or compatible.
+The connector updates itself between jobs. An update may be needed to keep it safe or compatible.
 
 ## Suspension and ending your account
 
@@ -128,7 +128,7 @@ This does not exclude warranties or duties that the law does not allow us to exc
 
 ## Limits on liability
 
-To the extent the law allows, neither you nor Digifender is liable under these terms for indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, goodwill or business opportunities. Digifender's total liability for Backshift is limited to the greater of US $100 or the amount you paid us for Backshift in the 12 months before the event that caused the claim.
+To the extent the law allows, neither you nor Digifender is liable under these terms for indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, goodwill or business opportunities. Digifender's total liability for Backshift is limited to the greater of US $100 or the amount you paid us for Backshift in the 3 months before the event that caused the claim.
 
 These limits do not apply to fraud, willful misconduct, gross negligence, or death or personal injury caused by negligence, or to any other liability that the law does not allow us to limit. Your consumer and data-protection rights stay in place.
 

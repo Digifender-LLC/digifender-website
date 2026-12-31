@@ -1,48 +1,60 @@
 # Website Privacy Notice
 
-Effective October 1, 2026. Updated October 2, 2026. This notice describes the Digifender company website and legal hub at digifender.com, the informational OpenHost preview at openhost.pro, and related company, project and partnership correspondence.
+Effective December 31, 2026. This notice covers digifender.com and its legal hub, managed website hosting customers, and correspondence with Digifender LLC ("Digifender," "we," "us").
 
 ## Scope
 
-Digifender ("we," "us") publishes the company website, legal hub and static [OpenHost preview](https://openhost.pro/). Address privacy requests to Digifender LLC using the contact details below. Whumpo, ChapelCloud and LabThrift websites and services involve separate processing; consult the notice for the product you use. Draft product privacy notices are available for [Whumpo](/legal/whumpo/privacy), [ChapelCloud](/legal/chapelcloud/privacy) and [LabThrift](/legal/labthrift/privacy). OpenHost's [draft privacy policy](/legal/openhost/privacy) describes proposed customer-account, hosting and AI processing that is not active. OpenHost inquiries sent to Digifender are covered by this company correspondence notice. Visiting either informational site does not create a product account or accept product terms.
+Each product has its own privacy notice: [Whumpo](/legal/whumpo/privacy), [ChapelCloud](/legal/chapelcloud/privacy), [LabThrift](/legal/labthrift/privacy), [The Game Tin](/legal/thegametin/privacy), [OpenHost](/legal/openhost/privacy) and [Backshift](/legal/backshift/privacy). The OpenHost notice covers openhost.pro and its waitlist.
 
-## Information handled when you visit
+## When you visit this website
 
-Cloudflare hosts and delivers both informational websites. Delivering and protecting a page involves technical request information, such as your IP address, requested URL, browser information, timestamps and network or security signals. Cloudflare processes traffic and security information through its network and may make operational information available to us. Its [privacy policy](https://www.cloudflare.com/privacypolicy/) explains its own processing. Neither website requires a visitor account or has a contact form, checkout or payment collection.
+Cloudflare hosts and protects digifender.com. Delivering a page involves technical information such as your IP address, the page requested, browser details, the time and security signals. Cloudflare's [privacy policy](https://www.cloudflare.com/privacypolicy/) explains its own processing.
 
-We have not added advertising pixels, third-party analytics scripts, embedded payment widgets, external font requests or social-media embeds to either site. Our website code does not set browser cookies or use local or session storage. An ordinary browser visit to the OpenHost preview on October 2 showed no cookies or local/session storage; that observation does not cover every visitor or security challenge. Cloudflare security features may use cookies or similar technologies depending on the security settings and challenges applied to a request. A lack of website-authored cookies does not mean no technical information is processed.
+This website has no accounts, forms or checkout. We have not added advertising pixels, third-party analytics, external fonts or social-media embeds. Our code does not set cookies or use browser storage. Cloudflare may set a cookie if it shows you a security check.
 
-The Digifender homepage uses a local script for navigation, brand selection, motion controls and copying the company email address; it does not perform tracking or write browser storage. The OpenHost preview has no site script or form. Printer-friendly document pages include a small script that opens your browser's print dialog when you choose Print. It does not track you, store data or contact external services. PDF downloads are generated copies of the same document text and are delivered through digifender.com like other files.
+The homepage uses a script for navigation, display controls and copying our email address. Printer-friendly pages use a script that opens your browser's print window. Neither one tracks you.
 
-## Information you send us
+## When you contact us
 
-If you email, telephone or write to us, we receive the contact details and information you choose to provide, along with ordinary correspondence metadata. Email delivery and storage involve mail service providers. We use correspondence to respond, handle privacy or copyright requests, maintain business records and address security or legal matters. Sending an inquiry does not subscribe you to unrelated marketing.
+If you email, call or write to us, we receive your contact details, your message and ordinary details about the message. We use them to reply, handle requests, keep business records and deal with security or legal matters. We do not add you to a marketing list. Cloudflare receives, stores and sends our email.
 
-Please send only what is needed for your request. Do not email passwords, payment-card numbers, identity documents or confidential customer records unless an appropriate handling method has been arranged. Telephone and email contact links open your chosen communications service, whose processing is subject to its own terms.
+Please do not email passwords, card numbers, identity documents or confidential customer records unless we have arranged a safe way to receive them.
 
-## Use and disclosure
+## If you are a managed hosting customer
 
-We use information to deliver and protect the websites, diagnose faults, answer requests, administer business correspondence and meet legal obligations. Hosting and communications providers process information needed for those functions. Authorized personnel and professional advisers may access it when needed for those purposes. We may disclose relevant information when legally required or necessary to investigate abuse, protect rights or address a business transfer subject to applicable protections.
+We keep your contact details, quotes, orders, billing records, site files and the access needed to manage your site and domain. A domain registrar needs your contact details to register a domain in your name. When your site collects information from its visitors, you decide how it is used and we handle it for you. The [Managed Hosting Terms](/legal/managed-hosting) explain more.
 
-We do not sell informational-site visitor information for money or use these websites for targeted advertising. We have not added a service that tracks visitors across unrelated websites for advertising. This notice does not characterize every provider's independent processing as ours or replace the separate notices for linked products.
+## How we use and share information
 
-## Retention, security and locations
+We use information to run and protect the website, answer you, provide the services you order, keep business records and meet legal duties. Hosting, email, domain and payment providers handle what they need for those jobs. Our staff and professional advisers may see information when their work requires it. We may also disclose information when the law requires it, to investigate abuse, to protect people or rights, or as part of a business transfer with suitable protections.
 
-We keep correspondence and operational records for the purposes described above, including resolving requests and meeting applicable recordkeeping or legal requirements. The appropriate period depends on the record and its purpose. We have not adopted a single fixed deletion period for all company correspondence or provider records, and we do not promise immediate removal from provider backups.
+We do not sell personal information or use it for targeted advertising.
 
-Information may be processed in the United States and other countries where our providers operate. We use HTTPS to protect website traffic in transit. No website or communications method is completely secure, and this notice does not promise a particular data-residency location or certification.
+## How long we keep it
 
-## Choices and requests
+- Emails and support messages: two years after your request is closed, or sooner if you ask.
+- Website logs: up to 30 days, or longer for an extract we need to look into a security problem.
+- Contracts, payment and tax records: seven years after the end of the tax year.
+- Site files after managed hosting ends: 30 days.
+- Backups: up to 30 days after we delete the information.
 
-You can use your browser's controls to inspect, block or clear storage. Privacy rights depend on your location and the law that applies; they may include access, correction, deletion, portability, objection, restriction or an appeal of a decision. Contact us to make a request or ask about our handling of information. We may need proportionate information to verify your request. Where an appeal is available, reply to our decision or use the subject "Privacy appeal." You may also contact the relevant privacy regulator.
+We may keep a record longer when the law requires it or a legal claim depends on it.
 
-These websites have no targeted-advertising or data-sale preference to toggle. We do not change their operation in response to traditional Do Not Track signals. This does not override requirements concerning legally recognized privacy signals if our processing changes.
+## Security and location
 
-These informational websites are intended for adults and businesses, not directed to children. If you believe a child has sent us personal information, contact us so we can investigate and take appropriate action.
+We use HTTPS to protect website traffic. No website or message is completely secure. Our providers may process information in the United States and other countries.
 
-## Updates and contact
+## Your choices and rights
 
-We will date changes to this notice and provide any additional notice or consent required for a material change. The [legal hub](/legal) distinguishes company website notices from product drafts and their adoption status.
+Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to or limit some uses, and to appeal a decision. Email us to make a request. We may need to check your identity, in proportion to the request. To appeal, reply to our decision or use the subject "Privacy appeal." You can also contact your privacy regulator.
+
+We do not track you across other websites, so the site does not respond to "Do Not Track" signals.
+
+This website is for adults and businesses. If you think a child has sent us personal information, tell us and we will look into it.
+
+## Changes and contact
+
+We will date each new version and give notice of a material change where the law requires it.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

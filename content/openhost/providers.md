@@ -1,40 +1,28 @@
 # OpenHost Service Providers
 
-Draft updated October 2, 2026. Effective date: pending adoption. This is a disclosure of planned provider roles, not a verified production subprocessor list or an announcement of approved reseller status. Provider selection, contracts, account configuration and data flows must be confirmed before the affected service is enabled.
+Effective December 31, 2026. This page lists the companies that handle information for OpenHost.
 
-## Company website and future hosting service
+## In use today
 
-Cloudflare currently delivers the Digifender company website, this legal hub and the static [OpenHost public preview](https://openhost.pro/). That website-delivery role is described in the [Website Privacy Notice](/legal/privacy). It does not establish that an OpenHost customer hosting service or AI operator is running.
+**Cloudflare** hosts and protects [openhost.pro](https://openhost.pro/) and stores the waitlist. It also receives, stores and sends our email. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
-OpenHost's preferred infrastructure providers are Cloudflare and DigitalOcean. Exact products, contracting entities, regions, access, support responsibilities and commercial terms remain to be verified. A provider's public capability does not prove OpenHost has entitlement to resell it or that a customer can order it.
+## When hosting opens
 
-## Planned Cloudflare role
+- **Cloudflare** runs the OpenHost infrastructure and the operator's AI models. It handles your code, apps, databases, files, logs, traffic and the content sent to the operator.
+- **Stripe** takes payments. It receives your card, billing and tax details. See [Stripe's privacy policy](https://stripe.com/privacy).
+- **Apple** and **Google** deliver phone alerts if you turn them on. See [Apple's privacy information](https://www.apple.com/legal/privacy/) and [Google's privacy policy](https://policies.google.com/privacy).
+- **A second storage provider** holds copies of code, settings, secrets and backups, so that apps can be restored if our main provider is unavailable. We encrypt the copies before they are sent. We will name the provider here before it receives any customer data.
 
-Cloudflare is the preferred provider for the OpenHost control service, edge applications, supporting storage and databases, domain connectivity and selected container workloads. Depending on the enabled service, it could process application code and traffic, uploaded data, deployment artifacts, logs, resource metadata and operational records.
+## Services you connect
 
-Cloudflare AI Gateway with Workers AI is the chosen direction for the operator's AI processing. Authorized prompts, outputs and selected project context would pass through that service. Cloudflare's [Workers AI data-use documentation](https://developers.cloudflare.com/workers-ai/platform/data-usage/) describes its no-training-without-consent position. [Gateway logging settings](https://developers.cloudflare.com/ai-gateway/observability/logging/) separately control retention of request and response payloads and metadata. OpenHost must verify its own configuration and retention before making a customer commitment.
+**GitHub** provides sign-in and the repositories you choose, if you connect it. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Models may have separate licenses and limitations. Naming a model family does not establish that its publisher receives customer requests; the actual execution and disclosure path must be checked. External inference providers are outside the accepted initial operator direction.
+You choose any other service your app uses, and have your own agreement with it.
 
-## Planned DigitalOcean role
+## Location
 
-DigitalOcean is the complementary infrastructure direction for conventional container services, virtual private servers, managed databases and isolated build execution where selected. Depending on the resource, it could process repository snapshots, build artifacts, application data, storage volumes, logs, backups and network traffic.
+We offer OpenHost to customers in the United States. These companies may process information in other countries.
 
-Available regions, resource types, backup behavior and provider account arrangements must be confirmed for each enabled offer. No specific region, high-availability configuration, retention period, data-residency guarantee or partner discount is established by this list. See DigitalOcean's [privacy policy](https://www.digitalocean.com/legal/privacy-policy) for its own processing disclosures.
+## Changes
 
-## Supporting integrations still to finalize
-
-- Source hosting and identity: GitHub is a proposed integration for selected repositories and sign-in. The actual application, permissions, account fields and callbacks have not been established for public use.
-- Payments and billing: Stripe and Metronome are proposed supporting integrations. The actual processor, billing path, customer fields, tax services and contractual roles must be confirmed before collecting payment information or charging customers.
-- Email and support: platform notices and support delivery need verified senders, processors, access arrangements and operational ownership. No additional mail or support vendor is appointed by this document.
-- Domain registration: the registrar, customer registrant model, required contact disclosures, renewals and transfer rights must be verified before registration is sold. Connecting an existing domain is a separate feature.
-
-These proposals do not authorize a vendor account, purchase, data transfer or acceptance of third-party terms. Customer-selected connections and software may introduce additional services whose processing the customer must evaluate and disclose.
-
-## What must be disclosed before activation
-
-For each actual recipient, the final disclosure must identify its legal name, function, relevant data categories, processing locations or limitations, and applicable processing agreement. Where required, it must also provide the notice, objection or authorization process for subprocessor changes. This page is not a substitute for a signed data-processing agreement or a valid international transfer mechanism.
-
-The initial US market does not restrict all processing to the United States. Region selection for a workload may not restrict globally delivered traffic, control records, support access or backups. A vendor certification, SLA or contractual promise does not automatically become an OpenHost guarantee.
-
-Updates must reflect the providers actually used and be communicated as required by the adopted contract and law. Contact [legal@digifender.com](mailto:legal@digifender.com) about this list, together with the [OpenHost Privacy Policy](/legal/openhost/privacy).
+We will update this page before a new provider handles customer data, and tell account holders. For questions or a data processing agreement, email [legal@digifender.com](mailto:legal@digifender.com). The [Privacy Policy](/legal/openhost/privacy) explains how we use information.

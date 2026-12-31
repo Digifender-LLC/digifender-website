@@ -40,7 +40,7 @@ export default {
       response.headers.set('Content-Disposition', `attachment; filename="${filename}"`);
       response.headers.set('Link', `<https://digifender.com${url.pathname.slice(0, -4)}>; rel="canonical"`);
     }
-    if (printable || pdf || /^\/legal\/(whumpo|chapelcloud|labthrift|openhost)\//.test(url.pathname) || url.pathname === '/legal/terms' || response.status === 404) {
+    if (printable || pdf || response.status === 404) {
       response.headers.set('X-Robots-Tag', 'noindex');
     }
     return response;

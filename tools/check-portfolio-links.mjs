@@ -34,7 +34,6 @@ try {
     const anchors=await page.locator('a[href]:visible').evaluateAll(links=>links.map(link=>({href:link.href,label:(link.innerText||'').trim()})));
     return {status:response?.status()??null,title:await page.title(),text:await page.locator('body').innerText(),anchors,hrefs:anchors.map(link=>link.href),footerHrefs:await page.locator('footer:visible a[href]:visible').evaluateAll(links=>links.map(link=>link.href)),footerText:(await page.locator('footer:visible').allInnerTexts()).join(' ')};
   };
-  const draftLabeled=(anchors,url)=>anchors.some(link=>link.href===url&&/\bdraft\b/i.test(link.label));
   const companyPage=await inspect(company+'/');
   const companyPanels={};
   for(const product of products.filter(item=>!item.group)) {
@@ -46,7 +45,7 @@ try {
     report.companyLinks[product.id]=selected&&hrefs.includes(product.url);
     report.companyPolicyLinks[product.id]=selected&&hrefs.includes(`${company}/legal/${product.id}`);
     if(!report.companyLinks[product.id])report.gaps.push(`Company homepage ${product.id} panel lacks a visible product link`);
-    if(!report.companyPolicyLinks[product.id])report.gaps.push(`Company homepage ${product.id} panel lacks a visible draft-policy link`);
+    if(!report.companyPolicyLinks[product.id])report.gaps.push(`Company homepage ${product.id} panel lacks a visible policy link`);
   }
   const openhostTab=page.locator('#tab-openhost');
   await openhostTab.click();
@@ -57,8 +56,8 @@ try {
   if(!report.planned.openhost.selected||!report.planned.openhost.developmentLabel||!report.planned.openhost.launchPendingLabel||!report.planned.openhost.inquiry||!report.planned.openhost.liveDomainLink)report.gaps.push('Company OpenHost panel lacks the live public preview link, development status or company inquiry route');
   const openhostSite=await inspect('https://openhost.pro/');
   const websitePrivacy=await inspect(company+'/legal/privacy');
-  report.planned.openhost.publicPreview={status:openhostSite.status,serviceUnavailable:/hosting, payments, and AI actions are not available yet/i.test(openhostSite.text),companyAttribution:openhostSite.footerHrefs.includes(company+'/'),inquiry:openhostSite.anchors.some(link=>link.href==='mailto:hello@digifender.com?subject=OpenHost%20inquiry'&&/contact digifender/i.test(link.label)),legalContact:openhostSite.anchors.some(link=>link.href==='mailto:legal@digifender.com'&&/legal contact/i.test(link.label)),websitePrivacyLink:openhostSite.hrefs.includes(company+'/legal/privacy'),websitePrivacyScope:websitePrivacy.status===200&&websitePrivacy.text.includes('openhost.pro'),draftTerms:draftLabeled(openhostSite.anchors,company+'/legal/openhost/terms'),draftPrivacy:draftLabeled(openhostSite.anchors,company+'/legal/openhost/privacy'),draftCookies:draftLabeled(openhostSite.anchors,company+'/legal/openhost/cookies'),collection:openhostSite.hrefs.includes(company+'/legal/openhost')};
-  if(report.planned.openhost.publicPreview.status!==200||Object.values(report.planned.openhost.publicPreview).some(value=>value===false))report.gaps.push('OpenHost public preview lacks an unavailable-service notice, Digifender attribution, company inquiry, legal contact, website privacy or direct labeled draft policies');
+  report.planned.openhost.publicPreview={status:openhostSite.status,serviceUnavailable:/hosting, payments, and AI actions are not available yet/i.test(openhostSite.text),companyAttribution:openhostSite.footerHrefs.includes(company+'/'),inquiry:openhostSite.anchors.some(link=>link.href==='mailto:hello@digifender.com?subject=OpenHost%20inquiry'&&/contact digifender/i.test(link.label)),legalContact:openhostSite.anchors.some(link=>link.href==='mailto:legal@digifender.com'&&/legal contact/i.test(link.label)),websitePrivacyLink:openhostSite.hrefs.includes(company+'/legal/privacy'),websitePrivacyScope:websitePrivacy.status===200&&websitePrivacy.text.includes('openhost.pro'),terms:openhostSite.hrefs.includes(company+'/legal/openhost/terms'),privacy:openhostSite.hrefs.includes(company+'/legal/openhost/privacy'),cookies:openhostSite.hrefs.includes(company+'/legal/openhost/cookies'),collection:openhostSite.hrefs.includes(company+'/legal/openhost')};
+  if(report.planned.openhost.publicPreview.status!==200||Object.values(report.planned.openhost.publicPreview).some(value=>value===false))report.gaps.push('OpenHost public preview lacks an unavailable-service notice, Digifender attribution, company inquiry, legal contact, website privacy or direct policy links');
   const companyLegal=await inspect(company+'/legal');
   report.companyContacts={
     inquiries:companyPage.hrefs.includes('mailto:hello@digifender.com'),
@@ -68,33 +67,31 @@ try {
   if(!report.companyContacts.inquiries)report.gaps.push('Company homepage lacks its inquiry email link');
   if(!report.companyContacts.legal)report.gaps.push('Company legal hub lacks its legal contact email link');
   if(!report.companyContacts.chapelcloudInquiry)report.gaps.push('Company ChapelCloud showcase lacks its direct inquiry link');
-  report.companyLinks.websiteTerms=companyPage.footerHrefs.includes(company+'/legal/terms')&&companyPage.footerText.includes('Draft website terms');
-  if(!report.companyLinks.websiteTerms)report.gaps.push('Company footer lacks a labeled draft website terms link');
+  report.companyLinks.websiteTerms=companyPage.footerHrefs.includes(company+'/legal/terms')&&companyPage.footerText.includes('Website terms');
+  if(!report.companyLinks.websiteTerms)report.gaps.push('Company footer lacks a website terms link');
   for(const group of groups.filter(item=>item.productLinks)) {
     const result=await inspect(company+group.route);
     const nav=page.getByRole('navigation',{name:group.name+' sites'});
     const navVisible=await nav.isVisible();
     const hrefs=await nav.locator('a[href]:visible').evaluateAll(links=>links.map(link=>link.href));
     const links=Object.fromEntries(group.productLinks.map(link=>[link.designHref||link.href,hrefs.includes(new URL(link.designHref||link.href,company).href)]));
-    const draftVisible=result.text.includes('Drafts for review - not yet adopted.');
-    report.companyCollections.push({id:group.id,route:group.route,status:result.status,navVisible,links,draftVisible});
-    if(result.status!==200||!navVisible||!draftVisible||Object.values(links).some(value=>!value))report.gaps.push(`Company ${group.name} collection lacks a visible product return link or draft notice`);
+    report.companyCollections.push({id:group.id,route:group.route,status:result.status,navVisible,links});
+    if(result.status!==200||!navVisible||Object.values(links).some(value=>!value))report.gaps.push(`Company ${group.name} collection lacks a visible product return link`);
   }
   for(const policy of policies) {
     const response=await fetch(company+policy.route,{signal:AbortSignal.timeout(15000)});
     const html=await response.text();
     const item={
-      route:policy.route,status:response.status,source:policy.source,draft:policy.draft,
-      groupVisible:html.includes(`<p class="eyebrow">${policy.group} / ${policy.draft?'DRAFT FOR REVIEW':'COMPANY WEBSITE'}</p>`),
+      route:policy.route,status:response.status,source:policy.source,noindex:policy.noindex,
+      groupVisible:html.includes(`<p class="eyebrow">${policy.group} / ${{digifender:'COMPANY WEBSITE',thegametin:'MOBILE APP'}[policy.groupId]||'PRODUCT POLICY'}</p>`),
       titleVisible:html.includes(`<h1>${policy.title}</h1>`),
       canonicalCorrect:html.includes(`<link rel="canonical" href="${company+policy.route}">`),
-      draftVisible:policy.draft?html.includes('<strong>Draft for review · not yet adopted</strong>'):null,
-      draftNoindex:policy.draft?html.includes('<meta name="robots" content="noindex,follow">'):null,
+      noindexCorrect:policy.noindex?html.includes('<meta name="robots" content="noindex,follow">'):null,
       legalContact:html.includes('href="mailto:legal@digifender.com"'),
       placeholderContact:/href="mailto:[^"]+\.(?:example|invalid|test)(?:\?|"|$)/i.test(html),
     };
     report.legal.push(item);
-    if(response.status!==200||!item.groupVisible||!item.titleVisible||!item.canonicalCorrect||policy.draft&&(!item.draftVisible||!item.draftNoindex)||!item.legalContact||item.placeholderContact)report.gaps.push(`Legal page unavailable or product, title, canonical, draft status or contact mismatch: ${policy.route}`);
+    if(response.status!==200||!item.groupVisible||!item.titleVisible||!item.canonicalCorrect||item.noindexCorrect===false||!item.legalContact||item.placeholderContact)report.gaps.push(`Legal page unavailable or product, title, canonical, indexing or contact mismatch: ${policy.route}`);
   }
   for(const product of products) {
     const group=product.group||product.id;
@@ -102,17 +99,15 @@ try {
       const result=await inspect(product.url,product.ready);
       const expected=Object.fromEntries(product.links.map(slug=>[slug,`${company}/legal/${group}/${slug}`]));
       const links=Object.fromEntries(Object.entries(expected).map(([slug,url])=>[slug,result.hrefs.includes(url)]));
-      const draftLabels=Object.fromEntries(Object.entries(expected).map(([slug,url])=>[slug,draftLabeled(result.anchors,url)]));
       const companyLink=result.hrefs.some(href=>href===company+'/'||href===company);
       const attribution=/digifender/i.test(result.text);
       const contactLinks=[...new Set(result.hrefs.filter(href=>href.startsWith('mailto:')))];
       const legalContact=contactLinks.includes('mailto:legal@digifender.com');
       const placeholderContacts=contactLinks.filter(href=>/@[^?]+\.(?:example|invalid|test)(?:\?|$)/i.test(href));
-      const item={id:product.id,url:product.url,status:result.status,title:result.title,links,draftLabels,companyLink,attribution,contactLinks,legalContact,placeholderContacts};
+      const item={id:product.id,url:product.url,status:result.status,title:result.title,links,companyLink,attribution,contactLinks,legalContact,placeholderContacts};
       report.products.push(item);
       if(result.status!==200)report.gaps.push(`${product.id}: HTTP ${result.status}`);
       for(const [slug,present] of Object.entries(links))if(!present)report.gaps.push(`${product.id}: missing ${slug} link`);
-      else if(!draftLabels[slug])report.gaps.push(`${product.id}: ${slug} link lacks a draft label`);
       if(!companyLink||!attribution)report.gaps.push(`${product.id}: missing Digifender link or attribution`);
       if(product.legalContact&&!legalContact)report.gaps.push(`${product.id}: missing legal contact link`);
       for(const href of placeholderContacts)report.gaps.push(`${product.id}: placeholder contact link ${href}`);
@@ -129,12 +124,11 @@ try {
         const result=await inspect(url);
         const expected=['terms','privacy','cookies'].map(slug=>`${company}/legal/${family.group}/${slug}`);
         const legalLinks=expected.map(href=>result.hrefs.includes(href));
-        const draftLabels=expected.map(href=>draftLabeled(result.anchors,href));
         const companyLink=result.hrefs.includes(company+'/')||result.hrefs.includes(company);
         const attribution=/digifender/i.test(result.text);
         const placeholders=[...new Set(result.hrefs.filter(href=>/^mailto:[^?]+\.(?:example|invalid|test)(?:\?|$)/i.test(href)))];
-        const connected=legalLinks.every(Boolean)&&draftLabels.every(Boolean)&&companyLink&&attribution;
-        report.secondaryPages.push({family:family.id,url,status:result.status,title:result.title,legalLinks,draftLabels,companyLink,attribution,placeholders});
+        const connected=legalLinks.every(Boolean)&&companyLink&&attribution;
+        report.secondaryPages.push({family:family.id,url,status:result.status,title:result.title,legalLinks,companyLink,attribution,placeholders});
         if(result.status!==200)unavailable++;
         if(!connected)missingConnections++;
         if(placeholders.length)placeholderContacts++;

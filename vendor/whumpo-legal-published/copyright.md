@@ -1,45 +1,40 @@
 # Copyright and Abuse Policy
 
-Draft updated October 1, 2026. Effective date: pending adoption. Designated-agent registration and the public agent details below still require completion; this draft does not establish DMCA safe-harbor protection.
+Effective December 31, 2026.
 
-## Reporting a concern
+## Report a concern
 
-Digifender LLC operates Whumpo. Report suspected infringement or other hosted-content abuse to [legal@digifender.com](mailto:legal@digifender.com), including the relevant URL and enough detail to locate the material. Do not attach suspected child sexual abuse material, nonconsensual intimate images, credentials or unnecessary personal information. Other policy violations can be reported without claiming copyright ownership; see the [Acceptable Use Policy](acceptable-use.md).
+Digifender LLC operates Whumpo. To report infringement or other abuse on whumpo.com, whumpo.site or a website we host, email [legal@digifender.com](mailto:legal@digifender.com). You can also call [(833) 633-9838](tel:+18336339838) or write to 9169 W State St #884, Garden City, ID 83714, United States.
 
-## Designated copyright agent
-
-To seek the applicable DMCA safe-harbor protections, Digifender LLC must designate and register its agent with the US Copyright Office and meet the other statutory conditions. No DMCA designation has been filed. The contact details below are the company's supplied contacts; the agent's appointment and approved contact details must be confirmed before filing, particularly if an outside registered-agent service is selected.
-
-- Agent name or title: [TO BE DESIGNATED].
-- Service provider: Digifender LLC, operating Whumpo.
-- Service names and websites proposed for the designation: Whumpo, whumpo.com, whumpo.site and digifender.com.
-- Public mailing address: 9169 W State St #884, Garden City, ID 83714, United States.
-- Public telephone supplied by Digifender LLC: (833) 633-9838.
-- Email for copyright reports: [legal@digifender.com](mailto:legal@digifender.com).
+Include the web address and enough detail for us to find the material. Do not attach child sexual abuse material, intimate images, passwords or personal information we do not need. You do not have to own a copyright to report another kind of harm. The [Acceptable Use Policy](acceptable-use.md) lists what is not allowed.
 
 ## Copyright notices
 
-If you own a copyright or are authorized to act for its owner, a notice under 17 USC 512(c)(3) should include:
+If you own a copyright or are allowed to act for its owner, send a notice that includes:
 
 - Your physical or electronic signature.
-- Identification of the copyrighted work, or a representative list if multiple works at one online site are involved.
-- Identification and precise location of the allegedly infringing material, including URLs sufficient for us to find it.
-- Your name and contact information, including address, telephone number and email where available.
-- A statement of your good-faith belief that the disputed use is not authorized by the rights owner, its agent or the law.
-- A statement that the notice is accurate and, under penalty of perjury, that you are authorized to act for the owner of the allegedly infringed exclusive right.
+- The copyrighted work, or a representative list if there are several.
+- The web address of the material you say infringes it.
+- Your name, address, telephone number and email address.
+- A statement that you believe in good faith that the use is not authorized by the owner, its agent or the law.
+- A statement that the notice is accurate and, under penalty of perjury, that you are allowed to act for the owner.
 
-Consider applicable licenses, exceptions and fair use before submitting a notice. Knowingly making a material misrepresentation can expose you to liability. We may request missing information. A notice is an allegation, not a judicial determination.
+Consider licenses and fair use first. A knowingly false claim can make you liable. A notice is a claim, not a court decision.
 
 ## Counter-notices
 
-If your material was removed for alleged copyright infringement and you believe there was a mistake or misidentification, you may send a counter-notice that includes your signature; identification of the removed material and its former location; a statement under penalty of perjury of your good-faith belief in the mistake or misidentification; and your name, address and telephone number.
+If your material was removed by mistake, you can send a counter-notice that includes:
 
-It must also state that you consent to the jurisdiction of the federal district court for the district where your address is located, or, if outside the United States, any judicial district in which Digifender LLC may be found, and that you accept service of process from the original notifying party or its agent.
+- Your physical or electronic signature.
+- The material that was removed and where it was.
+- A statement, under penalty of perjury, that you believe in good faith it was removed by mistake or misidentification.
+- Your name, address and telephone number.
+- A statement that you accept the jurisdiction of the federal district court for your address, or of any district where Digifender LLC may be found if you live outside the United States, and that you will accept legal papers from the person who sent the notice.
 
-## Handling reports
+## How we handle reports
 
-We will review notices and act expeditiously on valid infringement notices as applicable. Where appropriate, we will notify the affected account holder and provide a copy of the notice. A valid counter-notice is forwarded to the original complainant. Under the statutory procedure, material may be restored not less than 10 and not more than 14 business days after receipt of the counter-notice unless our designated agent receives notice that the complainant has filed an action seeking a court order restraining the disputed activity. A separate lawful policy basis can keep content unavailable.
+We review each complete notice and act promptly. If we remove material, we tell the account holder and send them a copy of the notice. We send a valid counter-notice to the person who complained. We restore the material 10 to 14 business days after we receive it, unless we are told that they have asked a court to stop the use. We may keep material offline for a separate lawful reason.
 
-Notices and counter-notices may be shared with the affected parties and advisers, so submit only necessary information. We will terminate repeat infringers in appropriate circumstances and accommodate qualifying standard technical measures. We also may act on apparent infringement or other unlawful material independently of a formal notice. Registration alone does not establish compliance with all safe-harbor conditions.
+We close the accounts of people who infringe repeatedly, in appropriate circumstances. We may also act on clear infringement or other unlawful material without a formal notice.
 
-The [US Copyright Office's Section 512 guidance](https://www.copyright.gov/512/) describes the notice process and designated-agent requirements. This policy does not replace advice from your own lawyer about a particular claim.
+We share notices with the people involved and with advisers where needed, so send only what is relevant. The [US Copyright Office](https://www.copyright.gov/512/) publishes guidance on this process.

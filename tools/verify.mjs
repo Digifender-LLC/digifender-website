@@ -64,16 +64,25 @@ const home=htmlByRoute.get('/');
 for(const [card,group] of [['whumpo','whumpo'],['chapel','chapelcloud'],['lab','labthrift']]) {
   const showcase=home.match(new RegExp(`<article class="project-showcase project-${card}"[\\s\\S]*?<\\/article>`))?.[0];
   assert(showcase?.includes(`href="/legal/${group}"`),`${group}: homepage showcase links to its policies`);
-  assert(showcase?.includes('draft policies</a>'),`${group}: homepage identifies draft status`);
+  assert(!/draft policies/i.test(showcase),`${group}: homepage policy link has no draft label`);
 }
-assert(htmlByRoute.get('/legal/whumpo/terms').includes('not yet adopted'));
-for(const slug of ['terms','privacy','acceptable-use','cookies','providers'])assert(htmlByRoute.get('/legal/backshift/'+slug)?.includes('not yet adopted'),`backshift ${slug}: published as a draft`);
-assert(htmlByRoute.get('/legal/copyright').includes('No DMCA designated-agent registration has been filed'));
-assert(htmlByRoute.get('/legal/privacy').includes('Effective October 1, 2026'));
+for(const slug of ['terms','privacy','acceptable-use','cookies','providers'])assert(htmlByRoute.has('/legal/backshift/'+slug),`backshift ${slug}: published`);
+for(const [route,html] of htmlByRoute)assert(!/Drafts? for review|Draft (?:updated|website terms)|not yet adopted|pending adoption|this draft|these drafts/i.test(html),`${route}: no draft notice`);
+for(const page of pages.filter(p=>p.noindex))assert(htmlByRoute.get(page.route).includes('content="noindex,follow"'),`${page.route}: kept out of search`);
+for(const document of pages.filter(p=>p.kind==='document')){
+  const html=htmlByRoute.get(document.route);
+  assert(/Effective December (?:19|31), 2026/.test(html),`${document.route}: has an effective date`);
+  assert(!/proposed terms|before adoption|TO BE DESIGNATED|remains? to be finalized|Muse Spark|OpenCode Go and Muse/i.test(html),`${document.route}: no unfinished wording`);
+  assert(document.index,`${document.route}: open to search`);
+}
+// Copyright pages describe the legal contact only.
+for(const route of ['/legal/copyright','/legal/whumpo/copyright','/legal/openhost/copyright'])assert(!/designated (?:copyright )?agent|safe[- ]harbor/i.test(htmlByRoute.get(route)),`${route}: no agent claim`);
+// Every product with a liability limit uses the same one.
+for(const route of ['/legal/managed-hosting','/legal/whumpo/terms','/legal/openhost/terms','/legal/backshift/terms','/legal/labthrift/terms','/legal/chapelcloud/terms'])assert(/US \$100 or the amount you paid us for [^.]*? in the 3 months before/.test(htmlByRoute.get(route)),`${route}: shared liability limit`);
 const tinPolicy=htmlByRoute.get('/legal/thegametin/privacy');
 assert(tinPolicy.includes('The Game Tin Privacy Policy') && tinPolicy.includes('Tilt Maze') && tinPolicy.includes('hello@digifender.com'));
 assert(htmlByRoute.get('/legal').includes('href="/legal/thegametin/privacy"'));
 for(const route of ['/legal/thegametin','/legal/thegametin/privacy','/legal/thegametin/privacy/print']){
-  assert(!/Draft for review|not yet adopted|COMPANY WEBSITE/i.test(htmlByRoute.get(route).replaceAll('company website privacy notice','')),route);
+  assert(!/COMPANY WEBSITE/i.test(htmlByRoute.get(route).replaceAll('company website privacy notice','')),route);
 }
 console.log(`Verified ${pages.length} pages, ${checked} internal links and ${publicFiles.length} public files.`);

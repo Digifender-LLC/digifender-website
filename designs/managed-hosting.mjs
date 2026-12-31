@@ -152,6 +152,7 @@ ${header(true)}
         <h2 id="addons-heading">Add-on prices</h2>
         <p>These are current customer prices. Your options depend on your site.</p>
         <p>You pay the provider directly for third-party platform fees.</p>
+        <p><a href="/legal/managed-hosting">Read the managed hosting terms</a>.</p>
         <a class="text-link" href="tel:+18336339838">Call (833) 633-9838</a>
       </div>
       <div class="hosting-catalog">${catalog}</div>

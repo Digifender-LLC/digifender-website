@@ -1,35 +1,44 @@
 # OpenHost Copyright and Abuse Policy
 
-Draft updated October 2, 2026. Effective date: pending adoption. This is a proposed process for a developing hosting service. Publishing it does not establish a registered copyright agent, an operational takedown program or eligibility for a statutory safe harbor.
+Effective December 31, 2026. This policy covers openhost.pro and, from the day hosting opens, apps hosted on OpenHost.
 
-## Current contact and agent status
+## How to report
 
-Send concerns to [legal@digifender.com](mailto:legal@digifender.com). Digifender's [company contact page](/legal/copyright) states that no DMCA designated-agent registration has been filed for Digifender LLC. The contact below is a reporting contact, not a representation that the required designation for OpenHost has been completed. A business registered agent is not automatically a copyright agent.
+Email [legal@digifender.com](mailto:legal@digifender.com), or write to Digifender LLC, 9169 W State St #884, Garden City, ID 83714, United States. You can also call [(833) 633-9838](tel:+18336339838).
 
-Before relying on the US Digital Millennium Copyright Act notice-and-takedown framework, Digifender must confirm the applicable service category, complete any required agent designation, publish matching contact details and operate the required procedures. The [US Copyright Office overview](https://www.copyright.gov/512/) explains those conditions; [17 USC Section 512](https://www.copyright.gov/title17/92chap5.html#512) supplies the statutory requirements.
+You can report phishing, malware, impersonation and other harm at the same address. The [Acceptable Use Policy](/legal/openhost/acceptable-use) lists what is not allowed.
 
-## Copyright reports
+## What a copyright notice should include
 
-A copyright owner or authorized representative can report a concern using the legal mailbox. A formal notice should identify the protected work, the allegedly infringing material and enough location information to find it; provide contact information and a signature; and contain the required statements of good-faith belief, accuracy and authority. Consider licenses, fair use and other lawful permissions before submitting a claim.
+- Your physical or electronic signature.
+- The copyrighted work, or a representative list if there are several.
+- The web address of the material you say infringes it.
+- Your name, address, telephone number and email address.
+- A statement that you believe in good faith that the use is not authorized by the owner, its agent or the law.
+- A statement that the notice is accurate and, under penalty of perjury, that you are allowed to act for the owner.
 
-Use the Copyright Office's official notice guidance for the required statements. Knowingly making a material misrepresentation can have legal consequences. A report should identify actual material or activity rather than ask us to remove an entire unrelated service.
+Consider licenses and fair use first. A knowingly false claim can make you liable.
 
-## Proposed handling and counter-notices
+## What we do
 
-The proposed process would assess a sufficiently detailed notice, act expeditiously where the applicable framework requires it, and notify the affected customer where appropriate. Missing information may require clarification. A complaint alone is not a final legal determination of infringement.
+We review each complete notice and act promptly. If we remove or block material, we tell the customer and send them a copy of the notice. If something is missing, we may ask you for it. A notice is a claim, not a court decision.
 
-A customer who believes material was removed by mistake or misidentification may submit a counter-notice. It must identify the removed material and former location, include a signature and contact information, and provide the required sworn good-faith statement, jurisdiction consent and agreement to accept service. A counter-notice can expose the sender to litigation; consult the official guidance before submitting one.
+## Counter-notices
 
-Under the Section 512 counter-notice procedure, the proposed process would send the counter-notice to the original claimant and restore qualifying material within 10 to 14 business days after receipt unless notified of a filed court action seeking to restrain the infringement. An independent lawful reason to restrict a service must be explained separately. This statutory framework is not a promise that OpenHost has already established every condition for it.
+If your material was removed by mistake, you can send a counter-notice with:
 
-## Repeated infringement and other abuse
+- your physical or electronic signature;
+- the material that was removed and where it was;
+- a statement, under penalty of perjury, that you believe in good faith it was removed by mistake or misidentification;
+- your name, address and telephone number;
+- a statement that you accept the jurisdiction of the federal district court for your address and will accept legal papers from the person who sent the notice.
 
-Before launch, Digifender must adopt and reasonably implement an appropriate repeat-infringer policy, accommodate applicable standard technical measures and train staff to assess reports and disputes. Repeated infringement may result in account termination under the adopted policy. A disputed or mistaken allegation should not automatically be counted as an established violation.
+We send a valid counter-notice to that person. We restore the material 10 to 14 business days after we receive it, unless we are told that they have asked a court to stop the use. We may keep material offline for a separate lawful reason, and we will tell you if we do.
 
-Non-copyright concerns, including phishing, malware, impersonation and privacy abuse, can use the same mailbox under the [Acceptable Use Policy](/legal/openhost/acceptable-use). You do not need to own copyright to report another type of harm.
+## Repeat infringement
 
-## Information sharing and contact
+We close the accounts of customers who infringe repeatedly, in appropriate circumstances. A mistaken or successfully disputed claim does not count.
 
-Reports, counter-notices and relevant identifying information may need to be shared with the other party, necessary providers, advisers or authorities for investigation, the applicable legal process or a legal obligation. Send only relevant information. Do not attach illegal imagery, malware, secrets or unnecessary sensitive records. The [Privacy Policy](/legal/openhost/privacy) describes the proposed handling of these records.
+## Sharing reports
 
-Contact Digifender LLC at [legal@digifender.com](mailto:legal@digifender.com), [(833) 633-9838](tel:+18336339838), or 9169 W State St #884, Garden City, ID 83714, United States. This listing does not appoint an agent for service of legal process or promise an emergency response time.
+We share notices and counter-notices with the other party, and with advisers or authorities where needed. Send only what is relevant. The [US Copyright Office](https://www.copyright.gov/512/) publishes guidance on this process.

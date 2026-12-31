@@ -1,61 +1,91 @@
 # OpenHost Privacy Policy
 
-Draft updated October 2, 2026. Effective date: pending adoption. This document describes proposed OpenHost processing and known development boundaries. It is not a statement that a public hosting service, production data flow or privacy program has been activated.
+Effective December 31, 2026. Digifender LLC, based in Idaho, United States ("OpenHost," "we," "us"), runs OpenHost.
 
-## Scope and responsibility
+## What this policy covers
 
-OpenHost is being developed by Digifender LLC for developers and small teams. The informational [OpenHost public preview](https://openhost.pro/), Digifender company website and related correspondence are covered by the factual [Website Privacy Notice](/legal/privacy). This draft addresses future OpenHost accounts, infrastructure operations and AI assistance. It must be reconciled with the deployed service before customer data is collected through those features.
+This policy covers the website at [openhost.pro](https://openhost.pro/) and its waitlist, which are open now. It also covers the hosting service, which is not open yet. Until it opens, we hold no hosting accounts, customer apps or payment details. Email and other correspondence are covered by the [Website Privacy Notice](/legal/privacy).
 
-For account administration, billing, security and our own correspondence, Digifender would determine how information is used. For personal information a customer places in a hosted application, the customer ordinarily determines its purposes and instructions, with OpenHost providing processing services under the applicable agreement. Roles depend on the actual activity. This draft is not an executed data-processing agreement or an authorization for all customer uses.
+## The website and waitlist
 
-## Information the planned service would handle
+When you join the waitlist, we store:
 
-- Account and team information: identity-provider identifiers, contact details, memberships, roles, authentication public keys, recovery records and access history. A passkey implementation uses public-key verification; the service is not intended to receive a device's biometric template or passkey private key.
-- Project information: authorized repository contents, commit identifiers, build artifacts, configuration, domains, selected resources, uploaded files, databases, backups and environment secrets supplied through dedicated controls.
-- Operations and security information: request addresses, device and browser details, timestamps, deployment and application logs, errors, resource inventory, usage measurements, permission decisions and audit receipts.
-- AI interactions: messages, outputs and the project context needed for an authorized task, potentially including relevant code, configuration and sanitized logs.
-- Billing and support information: billing contact and tax details where required, orders, usage, invoices, payment status and correspondence. The planned payment flow uses a hosted processor; the processor and final fields remain to be confirmed.
+- your email address;
+- a keyed fingerprint of the address, which stops duplicates;
+- the time you joined;
+- which consent notice you saw.
 
-A local development implementation is not evidence of production collection. Do not send passwords, tokens, payment-card details, identity documents or unnecessary information about other people in an inquiry or AI prompt. Application logs and repository files can contain personal information even when a project has a nickname.
+We use your email address only to tell you when OpenHost opens. We keep it until we send that notice or you leave the waitlist. To leave, use the removal link in a waitlist email or write to [legal@digifender.com](mailto:legal@digifender.com).
 
-## Purposes and access
+We use your IP address to limit repeated submissions. Cloudflare hosts the site and the waitlist database, and handles technical details such as your IP address, browser and the page requested. We have not added advertising or analytics to the site. The [Cookie Notice](/legal/openhost/cookies) lists what your browser stores.
 
-The proposed purposes are providing requested services, authenticating users, enforcing workspace permissions, building and operating applications, measuring and explaining charges, providing support, investigating abuse and complying with law. This draft does not authorize sale of customer personal information, cross-site advertising or unrelated use of private project content.
+## Information the hosting service handles
 
-Workspace administrators would be able to see and manage information within their roles. Staff access should be limited to an authorized support, security or operational purpose and recorded. Public deployment makes selected application content accessible to its intended audience; it should not make private repositories, secret values or unrelated workspace data public.
+From the day hosting opens, we handle:
 
-## AI processing and secret handling
+- **Account and team:** your name, email address, sign-in identifiers, passkey public keys, workspace members and roles. Your fingerprint, face scan and private passkey stay on your device.
+- **Projects:** your code, settings, secrets, builds, databases, files and backups. Secret values are write-only. No page, log or AI message shows one again.
+- **Operations:** app logs, errors, usage, deployments, approvals and a record of actions. Logs can include your visitors' IP addresses.
+- **AI operator:** your chats, incidents, and the logs, code and settings needed for the task. It never receives secret values.
+- **Payments:** your plan, invoices, payment status, and the last four digits and brand of your card. Stripe collects the full card number, and we never receive it.
+- **Support:** what you write to us and anything you attach.
 
-The selected AI direction is Cloudflare AI Gateway with Workers AI. The model would receive the task context authorized for that workspace; approved operations would be executed through separately checked tools. Secret values are intended to remain outside model messages and ordinary logs. This is a design requirement awaiting production verification, not a guarantee that submitting a secret in arbitrary text makes it safe.
+## Information in your apps
 
-Cloudflare's [Workers AI data-use documentation](https://developers.cloudflare.com/workers-ai/platform/data-usage/) states that it does not train models or improve its or third-party services using Workers AI customer content without explicit consent. That statement does not establish zero retention across OpenHost. [AI Gateway logging](https://developers.cloudflare.com/ai-gateway/observability/logging/) can store request and response bodies or metadata depending on configuration. OpenHost's conversation history, logs, caches, support records and backups are separate processing paths.
+You decide what your apps collect from their users and why. We handle it for you, on your instructions. If one of your users asks us about their information, we will send them to you or help you respond. If you need a data processing agreement, email us. It must be signed before that processing starts.
 
-Before activation, the service must disclose and verify the actual models, information sent, payload logging, cache behavior, access controls and retention periods. The proposed service license does not authorize general-purpose training on private customer material. Any materially different purpose would require a separately disclosed lawful basis and any required consent. Customer application AI is separate from the hosting operator and needs its own notice and controls.
+## Why we use information
 
-## Providers and disclosures
+We use information to provide OpenHost, keep accounts secure, measure usage and charge for it, fix faults, prevent abuse, give support and meet legal duties.
 
-The [Service Providers disclosure](/legal/openhost/providers) identifies planned infrastructure and supporting roles. Only providers necessary for an enabled service should receive the corresponding information. The current list distinguishes a preferred provider from a confirmed production processor; commercial agreements and data-processing terms remain to be completed.
+**Learning from problems:** we use anonymous patterns, such as the type of error and whether a fix worked, to improve the operator. They never include your code or messages. This is on unless you turn it off in settings.
 
-Information may also need to be disclosed to authorized advisers, in response to a valid legal obligation, to investigate abuse or protect rights, or in a business transfer with appropriate protections. Copyright complaints and counter-notices may be shared with the affected party and advisers as explained in the [Copyright and Abuse Policy](/legal/openhost/copyright). No blanket promise of complaint anonymity is made.
+We do not sell personal information, use it for targeted advertising or use your content to train AI models.
 
-## Locations, security and retention
+## AI processing
 
-An initial US commercial launch does not mean all information stays in the United States. Infrastructure regions, globally delivered traffic, AI processing, support access and backups have different location characteristics. No exclusive US residency, jurisdiction restriction or international transfer mechanism has been verified for OpenHost by this publication.
+The operator uses AI models that run on Cloudflare. Cloudflare says that it [does not use customer content to train models](https://developers.cloudflare.com/workers-ai/platform/data-usage/) without explicit consent. We do not send your content to other AI companies.
 
-Planned safeguards include tenant access controls, scoped credentials, encrypted secret storage, controlled execution and operation records. Live configuration and incident procedures must be verified before relying on them. No system is perfectly secure, and a provider's certification does not automatically certify an OpenHost workload.
+An AI feature inside your own app is separate. You choose its provider and must tell your users about it.
 
-Retention periods for account records, application data, build artifacts, AI transcripts, logs, billing records and backups remain to be finalized and disclosed before launch. They should reflect service needs, customer choices, legal obligations and dispute or security requirements. Closing an account or removing a browser cookie does not instantly erase provider backups or records required by law. Legal holds should be limited to the information and period justified by their purpose.
+## Who receives information
 
-## Requests and customer-hosted services
+The [Service Providers](/legal/openhost/providers) page lists the companies that handle information for us. We also share information with accounts you connect, with professional advisers, when the law requires it, to protect people or rights, and as part of a business transfer with suitable protections.
 
-Contact [legal@digifender.com](mailto:legal@digifender.com) about access, correction, deletion, export or another privacy request. Applicable rights and response duties depend on the circumstances and law. We may need proportionate information to verify identity and authority; do not send sensitive identification unless a suitable method has been arranged. If an appeal is available, reply with "Privacy appeal" and identify the decision.
+Our staff open a customer's project only for a stated reason, such as a support request or an abuse report. Each access is recorded and shown to the customer. What you publish is visible to the audience you choose.
 
-For information collected by a customer's application, contact that application's operator first. OpenHost may need to refer a request to its customer or assist under the applicable processing agreement rather than independently change that customer's records. Nothing in this draft limits rights provided by law.
+## How long we keep information
 
-The proposed OpenHost account service is for adults and is not directed to children. A customer's decision to serve children or handle sensitive or regulated data requires a separate assessment and any necessary agreements; hosting availability alone does not establish suitability.
+- Waitlist email: until we send the launch notice or you leave.
+- App data, databases and files: until you delete them, and up to 30 days more in backups.
+- Code and builds: while the project exists, plus 30 days.
+- Logs: 30 days on the plan and 3 days on prepaid.
+- Chats and incidents: 90 days.
+- Record of actions and approvals: one year.
+- After you cancel or stop paying: 30 days with export open, and then we delete your data.
+- Payment and tax records: seven years after the end of the tax year.
+- Emails and support messages: two years after your request is closed, or sooner if you ask.
 
-## Adoption, updates and contact
+We may keep a record longer when the law requires it or a legal claim depends on it.
 
-Before adoption, the final policy must identify actual processing, recipients, retention, international safeguards and any required choices. Changes must be dated and communicated with any notice or consent required by law. The [Cookie Notice](/legal/openhost/cookies) separately explains the current browser-storage boundary.
+## Location and security
 
-Contact Digifender LLC at [legal@digifender.com](mailto:legal@digifender.com), [(833) 633-9838](tel:+18336339838), or 9169 W State St #884, Garden City, ID 83714, United States.
+We offer OpenHost to customers in the United States. Our providers may process information in other countries.
+
+We protect accounts with separate data for each project, encrypted secrets, limited permissions and recorded actions. No system is completely secure. If an incident requires notice, we will notify you as the law requires.
+
+## Your choices and rights
+
+You can leave the waitlist, export your data, turn off learning, and delete projects or your account.
+
+Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to or limit some uses, and to appeal a decision. Email us to make a request. We may need to check your identity, in proportion to the request. To appeal, reply to our decision or use the subject "Privacy appeal." You can also contact your privacy regulator. We will not treat you worse for using your rights.
+
+OpenHost is for adults. If you think a child has given us personal information, tell us and we will look into it.
+
+## Changes and contact
+
+We will date each version, and tell account holders about a material change before it applies.
+
+- Email: [legal@digifender.com](mailto:legal@digifender.com).
+- Telephone: [(833) 633-9838](tel:+18336339838).
+- Mail: Digifender LLC, 9169 W State St #884, Garden City, ID 83714, United States.

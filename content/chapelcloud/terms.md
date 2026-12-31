@@ -1,40 +1,50 @@
 # ChapelCloud Terms
 
-Draft updated October 1, 2026. Effective date: pending adoption. These proposed terms are available for review and are not yet an agreement accepted by visitors.
+Effective December 31, 2026.
 
-## Scope and company
+## What these terms cover
 
-ChapelCloud is a Digifender LLC brand based in Idaho, United States. These proposed terms cover the public service information at [chapel.cloud](https://chapel.cloud/) and inquiries about ChapelCloud. The website describes church software, sanctuary hardware and managed IT. Contact [legal@digifender.com](mailto:legal@digifender.com) about these terms.
+ChapelCloud is a brand of Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"). These terms cover the website at [chapel.cloud](https://chapel.cloud/) and inquiries about ChapelCloud's church software, sanctuary hardware and managed IT.
 
-The public pages do not create a church software account, accept a donation, complete an equipment purchase or authorize access to a church's systems. Browsing or making an inquiry does not begin a paid engagement. A person requesting services for an organization must be at least 18 and have authority to act for it.
+The website does not create an account, take a donation, sell equipment or give us access to a church's systems. Browsing or asking a question does not start paid work.
 
-## Service engagements
+## Services
 
-Any software subscription, equipment supply or installation, or managed IT engagement requires a separate accepted agreement and applicable statement of work. Those documents must identify the actual scope, availability, fees, payment conditions, responsibilities and end-of-service arrangements. Where applicable, they must also address equipment delivery, warranties, returns, support hours, response commitments, licensing and data handling.
+Software, equipment, installation and managed IT each need a separate written agreement. That agreement sets the work, prices, payment, support, warranties, returns, data handling and how the service ends. Descriptions on the website are information, not an offer or a guarantee.
 
-Website descriptions are information about areas of service. They are not themselves a configured customer system, an equipment order, an uptime guarantee or authorization to remotely access a device. Monitoring, backup, recovery and security commitments must be stated in the applicable service agreement. No system can be promised free of every outage or security incident.
+You must be at least 18 and have authority to act for an organization to order services for it.
 
-If an engagement involves congregation or donor information, a suitable data processing agreement or other required data-handling terms must be completed before that processing begins. These website terms do not replace those documents or the church's own notices to its members, donors, staff and volunteers.
+If a service involves information about members, donors or children, a data processing agreement must be signed before we handle it. Email us to ask for one.
 
-## Inquiries and lawful use
+## Asking about a service
 
-Provide accurate information and share only what is needed to discuss your request. Do not send credentials, payment-card details, congregation directories, pastoral-care notes or children's records in an initial inquiry. Arrange an appropriate, authorized transfer process before supplying service data.
+Send only what we need to understand your request. Do not send passwords, card details, member directories, pastoral notes or children's records. We will arrange a safe way to share service information if it is needed.
 
-Use the website lawfully. Do not attempt unauthorized access, disrupt its operation, introduce malicious code, impersonate another person, or send abusive or unlawful material through our contact channels. Good-faith reports of suspected errors or security issues are welcome at the contact address above.
+## Using the website
 
-## Content and links
+Use the website lawfully. Do not try to gain access without permission, disrupt the site, add malicious code, impersonate someone or send abusive messages. Good-faith reports of an error or security problem are welcome.
 
-Digifender and its licensors retain their rights in ChapelCloud's original website content, design and branding. These proposed terms permit ordinary viewing, linking and reasonable copying for personal or internal organizational reference while retaining attribution and proprietary notices. They do not grant permission to impersonate ChapelCloud or imply an endorsement. Applicable statutory exceptions and separately granted permissions remain available.
+We and our licensors keep our rights in the website's content, design and branding. You may view and link to it, and make reasonable copies for personal or internal use if you keep our notices. Other websites and products have their own terms. Send copyright concerns through the [Copyright and Legal Contact](/legal/copyright) page.
 
-Third-party products and websites have their own conditions. Our [Privacy Policy](privacy.md) and [Cookie Notice](cookies.md) address the public website and related correspondence. Copyright or abuse concerns may be sent through the [company legal contact](/legal/copyright).
+## Responsibility
 
-## Information, changes and legal rights
+The website can contain errors, and we may change it. To the extent the law allows, it is provided as available, without a promise of uninterrupted access or fitness for a particular purpose.
 
-Website information may contain errors or change as services develop. We may correct or remove content. To the extent permitted by applicable law, these informational pages are provided as available without a contractual promise of uninterrupted access or suitability for a particular purpose.
+To the extent the law allows, neither you nor Digifender is liable under these terms for indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, goodwill or business opportunities. Digifender's total liability for the website is limited to the greater of US $100 or the amount you paid us for the website in the 3 months before the event that caused the claim.
 
-Nothing in these proposed terms excludes rights or liabilities that applicable law does not allow to be excluded, or overrides a separately accepted service agreement. We will date any adopted version and complete the required notice or acceptance process. Continued browsing of this draft is not treated as acceptance.
+These limits do not apply to fraud, willful misconduct, gross negligence, or death or personal injury caused by negligence, or to any liability the law does not allow us to limit.
 
-## Contact
+A separate service agreement sets its own limits. Nothing here removes a right the law does not let us exclude.
+
+## Law and disputes
+
+Idaho law and applicable US federal law govern these terms, without regard to conflict-of-law rules. Disputes may be brought in the state or federal courts with jurisdiction in Idaho. If you are a consumer, you keep the protections and choice of court that the law where you live gives you. These terms do not require arbitration and do not waive class actions or jury trials.
+
+Please contact us first so that we can try to fix the problem.
+
+## Changes and contact
+
+We will date each version. The [Privacy Policy](privacy.md) and [Cookie Notice](cookies.md) explain how we handle information.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

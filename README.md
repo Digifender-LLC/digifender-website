@@ -4,7 +4,7 @@ Company landing page and legal hub for https://digifender.com. The separate Clou
 
 ## Current production design: Signal (A)
 
-The owner selected Signal on October 2, 2026. The October 3 Worker version was `d2c1ba20-7450-48b6-8974-2fb721b10437`; it includes the October 3 LabThrift guided-project draft update, links to the live OpenHost website preview and retains the visibly draft legal collection. The root Wrangler configuration and normal build/dev/deploy commands target Signal. Blueprint remains an unpublished alternative.
+The owner selected Signal on October 2, 2026. The October 3 Worker version was `d2c1ba20-7450-48b6-8974-2fb721b10437`; it includes the October 3 LabThrift guided-project draft update, links to the live OpenHost website preview and retained the then-draft legal collection. The root Wrangler configuration and normal build/dev/deploy commands target Signal. Blueprint remains an unpublished alternative.
 
 Edit `designs/pages.mjs`, `designs/assets/site.css`, and `designs/assets/site.js` for the homepage. The production Worker is `designs/worker.js`, which wraps the original legal/security Worker. `pnpm build` rebuilds the legal sources and both packages; only `designs/releases/signal/public/` is deployed. `dist/` is the intermediate legal build, not the active homepage. See `designs/README.md` for motion, accessibility, and release details. The descriptions of the earlier homepage below are retained as historical implementation notes.
 
@@ -25,25 +25,25 @@ The PDF wrapper uses `DIGIFENDER_PYTHON` when set, otherwise the bundled Codex P
 
 The local site is http://localhost:8791. In another terminal, run `node tools/browser-check.mjs` for desktop/mobile accessibility, layout, navigation, response-header and ordinary-visit cookie checks, plus PDF downloads, print controls, full-text parity and the no-JavaScript print fallback. Set `SITE_URL=https://digifender.com` to check production. Browser screenshots and results are written to `.evidence/`, outside the deployed assets.
 
-Run `pnpm check:portfolio` to compare live Digifender legal pages with visible legal links, company attribution and placeholder contact addresses on the Whumpo landing, sign-in and signup screens and the ChapelCloud, LabThrift, Lab plan and ByteRush homepages. It also samples 12 ChapelCloud service pages and three LabThrift content pages, reporting their shared-template gaps as grouped findings. It checks each legal destination's product label, document heading, canonical URL and draft notice, plus the company homepage's general and ChapelCloud-specific inquiry links and the legal hub contact. It writes `.evidence/portfolio-connections-live.json` and exits nonzero while connection gaps remain. The internal status and source map is in `../00 Start Here/Portfolio Connections.md`. This check does not verify email delivery, every product route, legal adoption, or which repository deployed each product.
+Run `pnpm check:portfolio` to compare live Digifender legal pages with visible legal links, company attribution and placeholder contact addresses on the Whumpo landing, sign-in and signup screens and the ChapelCloud, LabThrift, Lab plan and ByteRush homepages. It also samples 12 ChapelCloud service pages and three LabThrift content pages, reporting their shared-template gaps as grouped findings. It checks each legal destination's product label, document heading, canonical URL and search setting, plus the company homepage's general and ChapelCloud-specific inquiry links and the legal hub contact. It writes `.evidence/portfolio-connections-live.json` and exits nonzero while connection gaps remain. The internal status and source map is in `../00 Start Here/Portfolio Connections.md`. This check does not verify email delivery, every product route, legal adoption, or which repository deployed each product.
 
 ## Editing and legal scope
 
 - `src/hero-logo.mjs`: build-time inline copy of the approved SVG for the hero-only CSS draw-in and settle animation.
 - `src/home.mjs`: Digifender capabilities, the Whumpo/ChapelCloud/LabThrift showcases, and project/partnership inquiries.
 - `public/styles.css` and `public/legal-print.css`: responsive design and dedicated print layout.
-- `content/`: company website privacy notice, draft website terms, and copyright/legal contact.
-- `content/chapelcloud/`: draft ChapelCloud terms, privacy policy and cookie notice.
-- `content/labthrift/`: draft LabThrift terms, privacy policy and cookie/storage notice.
-- `content/openhost/`: six OpenHost drafts for terms, privacy, acceptable use, cookies, copyright/abuse and planned providers.
-- `content/backshift/`: five Backshift drafts for terms, privacy, acceptable use, cookies/storage and planned providers.
-- `src/legal-documents.mjs`: shared allowlisted registry for all 27 documents, product collections, source paths and web/PDF/print routes.
+- `content/`: company website privacy notice, website terms, managed hosting terms, and copyright/legal contact.
+- `content/chapelcloud/`: ChapelCloud terms, privacy policy and cookie notice.
+- `content/labthrift/`: LabThrift terms, privacy policy and cookie/storage notice.
+- `content/openhost/`: six OpenHost documents for terms, privacy, acceptable use, cookies, copyright/abuse and providers.
+- `content/backshift/`: five Backshift documents for terms, privacy, acceptable use, cookies/storage and providers.
+- `src/legal-documents.mjs`: shared allowlisted registry for all 28 documents, product collections, source paths and web/PDF/print routes.
 - `tools/build.mjs`: escaped static Markdown renderer for normal HTML and printer-friendly pages; exports the same parsed document blocks to `.evidence/documents.json`.
-- `tools/build-pdfs.mjs` and `tools/build-pdfs.py`: Python selection and ReportLab PDF generation from those shared blocks, with `pypdf` checks for complete text and draft labels.
+- `tools/build-pdfs.mjs` and `tools/build-pdfs.py`: Python selection and ReportLab PDF generation from those shared blocks, with `pypdf` checks for complete text and for leftover draft notices.
 - `public/legal-actions.js`: local progressive enhancement for the printable page's Print / Save as PDF button.
 - `src/worker.js`: canonical-domain redirect, method restrictions and response security headers.
 
-Whumpo's six public policies are compiled from the pinned snapshot in `vendor/whumpo-legal-published/` (source commit and SHA-256 hashes in `provenance.json`). The Whumpo repository remains the canonical editable source; to publish newer wording, update the vendored files and `provenance.json` in a PR. `WHUMPO_LEGAL_SOURCE` can point the build at another directory with those files for local comparison. Company, ChapelCloud, LabThrift, OpenHost and Backshift documents are maintained in the content directories above. Web, print and PDF copies share each document's source and parsed blocks; do not maintain separate policy wording in the generated copies. The build fails if a source is missing, includes an unsupported Markdown block, or uses an unsupported link. It never silently deploys stale fallback copies. `.evidence/build-manifest.json` records source paths and SHA-256 revisions; `.evidence/pdf-manifest.json` records PDF routes, page counts, revisions and sizes.
+Whumpo's six public policies are compiled from the pinned snapshot in `vendor/whumpo-legal-published/` (source commit and SHA-256 hashes in `provenance.json`). The originals are in `docs/legal/` of the private `whumpo` repository; to publish newer wording, update the vendored files and `provenance.json` in a PR. `WHUMPO_LEGAL_SOURCE` can point the build at another directory with those files for local comparison. Company, ChapelCloud, LabThrift, OpenHost and Backshift documents are maintained in the content directories above. Web, print and PDF copies share each document's source and parsed blocks; do not maintain separate policy wording in the generated copies. The build fails if a source is missing, includes an unsupported Markdown block, or uses an unsupported link. It never silently deploys stale fallback copies. `.evidence/build-manifest.json` records source paths and SHA-256 revisions; `.evidence/pdf-manifest.json` records PDF routes, page counts, revisions and sizes.
 
 Public routes:
 
@@ -53,46 +53,49 @@ Public routes:
 | `/legal` | Company and product legal directory |
 | `/legal/privacy` | Company website privacy notice |
 | `/legal/thegametin/privacy` | The Game Tin mobile app privacy policy |
-| `/legal/terms` | Draft company website terms |
+| `/legal/terms` | Company website terms |
+| `/legal/managed-hosting` | Managed Hosting Terms |
 | `/legal/copyright` | Company copyright and legal contact |
 | `/legal/whumpo` | Whumpo product policy directory |
-| `/legal/whumpo/terms` | Draft Whumpo Terms of Service |
-| `/legal/whumpo/privacy` | Draft Whumpo Privacy Policy |
-| `/legal/whumpo/acceptable-use` | Draft Whumpo Acceptable Use Policy |
-| `/legal/whumpo/cookies` | Draft Whumpo Cookie Notice |
-| `/legal/whumpo/copyright` | Draft Whumpo Copyright and Abuse Policy |
-| `/legal/whumpo/providers` | Draft Whumpo service-provider disclosure |
+| `/legal/whumpo/terms` | Whumpo Terms of Service |
+| `/legal/whumpo/privacy` | Whumpo Privacy Policy |
+| `/legal/whumpo/acceptable-use` | Whumpo Acceptable Use Policy |
+| `/legal/whumpo/cookies` | Whumpo Cookie Notice |
+| `/legal/whumpo/copyright` | Whumpo Copyright and Abuse Policy |
+| `/legal/whumpo/providers` | Whumpo service-provider disclosure |
 | `/legal/chapelcloud` | ChapelCloud product policy directory |
-| `/legal/chapelcloud/terms` | Draft ChapelCloud terms |
-| `/legal/chapelcloud/privacy` | Draft ChapelCloud privacy policy |
-| `/legal/chapelcloud/cookies` | Draft ChapelCloud cookie notice |
+| `/legal/chapelcloud/terms` | ChapelCloud terms |
+| `/legal/chapelcloud/privacy` | ChapelCloud privacy policy |
+| `/legal/chapelcloud/cookies` | ChapelCloud cookie notice |
 | `/legal/labthrift` | LabThrift product policy directory |
-| `/legal/labthrift/terms` | Draft LabThrift terms |
-| `/legal/labthrift/privacy` | Draft LabThrift privacy policy |
-| `/legal/labthrift/cookies` | Draft LabThrift cookie and storage notice |
-| `/legal/openhost` | OpenHost draft policy directory |
-| `/legal/openhost/terms` | Draft OpenHost Terms of Service |
-| `/legal/openhost/privacy` | Draft OpenHost Privacy Policy |
-| `/legal/openhost/acceptable-use` | Draft OpenHost Acceptable Use Policy |
-| `/legal/openhost/cookies` | Draft OpenHost Cookie Notice |
-| `/legal/openhost/copyright` | Draft OpenHost Copyright and Abuse Policy |
-| `/legal/openhost/providers` | Draft OpenHost Service Providers disclosure |
-| `/legal/backshift` | Backshift draft policy directory |
-| `/legal/backshift/terms` | Draft Backshift Terms of Use |
-| `/legal/backshift/privacy` | Draft Backshift Privacy Policy |
-| `/legal/backshift/acceptable-use` | Draft Backshift Acceptable Use Policy |
-| `/legal/backshift/cookies` | Draft Backshift Cookie and Storage Notice |
-| `/legal/backshift/providers` | Draft Backshift Service Providers disclosure |
+| `/legal/labthrift/terms` | LabThrift terms |
+| `/legal/labthrift/privacy` | LabThrift privacy policy |
+| `/legal/labthrift/cookies` | LabThrift cookie and storage notice |
+| `/legal/openhost` | OpenHost policy directory |
+| `/legal/openhost/terms` | OpenHost Terms of Service |
+| `/legal/openhost/privacy` | OpenHost Privacy Policy |
+| `/legal/openhost/acceptable-use` | OpenHost Acceptable Use Policy |
+| `/legal/openhost/cookies` | OpenHost Cookie Notice |
+| `/legal/openhost/copyright` | OpenHost Copyright and Abuse Policy |
+| `/legal/openhost/providers` | OpenHost Service Providers disclosure |
+| `/legal/backshift` | Backshift policy directory |
+| `/legal/backshift/terms` | Backshift Terms of Use |
+| `/legal/backshift/privacy` | Backshift Privacy Policy |
+| `/legal/backshift/acceptable-use` | Backshift Acceptable Use Policy |
+| `/legal/backshift/cookies` | Backshift Cookie and Storage Notice |
+| `/legal/backshift/providers` | Backshift Service Providers disclosure |
 
-Each of the 27 documents has a direct `.pdf` download and a `/print` page appended to its document route. For example, `/legal/chapelcloud/privacy.pdf` downloads the PDF and `/legal/chapelcloud/privacy/print` provides a printer-friendly copy. Each copy preserves the full text, draft status where applicable, canonical web URL and document revision. Directory pages are navigation rather than additional legal documents.
+Each of the 28 documents has a direct `.pdf` download and a `/print` page appended to its document route. For example, `/legal/chapelcloud/privacy.pdf` downloads the PDF and `/legal/chapelcloud/privacy/print` provides a printer-friendly copy. Each copy preserves the full text, canonical web URL and document revision. Directory pages are navigation rather than additional legal documents.
 
-All product documents and company website terms remain visibly marked drafts pending adoption and are excluded from search indexing. Publishing does not adopt a contract, register a DMCA agent, establish a processing agreement, verify company formation, or collect user acceptance. Whumpo adoption work remains in `docs/legal/adoption-checklist.md`; private `.evidence/chapelcloud-review.md` and `.evidence/labthrift-review.md` record product observations and unresolved operational details. Those reviews are not public documents or PDF inputs. ChapelCloud drafts distinguish public information and inquiries from separately contracted church services. LabThrift drafts distinguish its guides, Lab plan and ByteRush. Company website privacy is a factual notice dated October 1, 2026 and does not substitute for product notices.
+Every document except The Game Tin's policy (December 19) took effect on December 31, 2026, and all of them can appear in search results. OpenHost and Backshift had not opened by then, so each policy says which parts apply now and which apply from opening day.
+
+The policies are commitments. When you change one, check that the product does what the new text says, and change the effective date. Every product uses the same liability limit, and `tools/verify.mjs` checks it. Publishing here does not collect acceptance; each product asks for that at sign-up. Product work that follows from the policies is tracked in each product's own repository.
 
 The Signal homepage loads its local interface script. Ordinary legal pages have no browser scripts. Printer-friendly pages load the small local `legal-actions.js`, which reveals a button and calls `window.print()` when clicked; it makes no network requests, stores no browser data and performs no tracking. The browser's Print menu remains available without JavaScript. There are no remote fonts, analytics tags, accounts, payment widgets or forms on this company site. Cloudflare processes delivery/security metadata; ordinary-page visits were checked for requests and cookies, but that does not certify every edge challenge, visitor location or future setting. Mailbox operation and response procedures must be maintained by the company.
 
 General project and partnership links use `hello@digifender.com`, chosen with the owner's authorization to use the domain's catch-all. Legal/privacy requests retain `legal@digifender.com`. No email was sent and no mail configuration changed as part of this update.
 
-The company owns the three showcased brands, as confirmed by the owner. ChapelCloud descriptions were checked against [its public website](https://chapel.cloud/) and its church software/managed-services pages. LabThrift descriptions were checked against [its about page](https://labthrift.com/about), [Lab plan](https://plan.labthrift.com/) and [ByteRush](https://app.labthrift.com/). Each showcase links to the product's homepage and its clearly labeled draft policy collection on Digifender. The ChapelCloud and LabThrift policy drafts are based on reviewed public behavior and owner-supplied company details; their product source code and footers were not changed. Central publication does not add notice links or acceptance flows to those product sites. Whumpo's legal documents do not cover the other products.
+The company owns the three showcased brands, as confirmed by the owner. ChapelCloud descriptions were checked against [its public website](https://chapel.cloud/) and its church software/managed-services pages. LabThrift descriptions were checked against [its about page](https://labthrift.com/about), [Lab plan](https://plan.labthrift.com/) and [ByteRush](https://app.labthrift.com/). Each showcase links to the product's homepage and its policy collection on Digifender. The ChapelCloud and LabThrift policies are based on reviewed public behavior and owner-supplied company details; their product source code and footers were not changed. Central publication does not add notice links or acceptance flows to those product sites. Whumpo's legal documents do not cover the other products.
 
 ## Brand assets
 

@@ -1,36 +1,45 @@
 # OpenHost Acceptable Use Policy
 
-Draft updated October 2, 2026. Effective date: pending adoption. These proposed rules apply to future OpenHost accounts, hosted workloads, connected domains, APIs and AI-assisted operations. They do not activate a service or replace an adopted contract.
+Effective December 31, 2026. This policy is part of the [Terms of Service](/legal/openhost/terms). It applies to accounts, apps, domains, API use and AI actions on OpenHost.
 
-## Lawful use and authority
+## Your responsibility
 
-Use only systems, domains, code and data you own or are authorized to use. Respect applicable law, third-party rights and the disclosed restrictions of the selected infrastructure service. Customers are responsible for the behavior of their applications and people they authorize, while Digifender remains responsible for its own obligations.
+Use only systems, domains, code and data that you own or are allowed to use. Follow the law and respect other people's rights. You are responsible for your apps and for the people and tools you give access to.
 
-The following uses would be prohibited:
+## Not allowed
 
-- Fraud, phishing, credential theft, deceptive impersonation, unlawful surveillance or exploitation of another person's private information.
-- Child sexual abuse material, sexual exploitation of minors, nonconsensual intimate imagery, unlawful threats or other illegal content and activity.
-- Infringement of copyright, trademark, privacy or other rights, including distributing software or data without necessary permission.
-- Malware distribution, destructive code, botnet operation, unauthorized access, denial-of-service activity or interference with another customer's availability.
-- Unsolicited or deceptive bulk messaging, evasion of sender verification, abuse of relay services or use of a transactional email feature as an undisclosed marketing or mailbox service.
-- Bypassing tenant boundaries, access controls, spending authorization, service quotas, suspension or other restrictions; using stolen payment methods or multiple accounts to evade limits.
+- Fraud, phishing, stolen sign-ins, deceptive impersonation or unlawful surveillance.
+- Child sexual abuse material, sexual exploitation, or intimate images shared without consent.
+- Adult content.
+- Gambling.
+- Malware, botnets, attacks on other systems or access without permission.
+- Proxies, VPNs and other services that hide or relay traffic for others.
+- Crypto mining.
+- Bulk email, spam or attempts to avoid sender checks.
+- Threats, targeted harassment or sharing someone's private information to harm them.
+- Material that infringes copyright, trademark, privacy or other rights.
+- Health records.
+- Emergency, medical or other safety-critical systems.
+- Avoiding limits, suspensions or approvals, reaching another customer's data, or paying with stolen details.
+- Anything that our infrastructure provider, Cloudflare, prohibits.
 
-## Security testing and infrastructure use
+## Security testing
 
-Test only assets you are authorized to test and within the agreed scope. Testing your own application does not authorize testing the shared platform, upstream provider or another tenant. Coordinate potentially disruptive tests in advance; no general penetration-testing authorization or vulnerability bounty is created by this policy.
-
-Use resources within the selected service's technical and commercial limits. Public proxies, high-volume scanning, cryptocurrency mining or other unusual workloads require explicit permission where the selected provider or offer restricts them. Do not disguise a workload or change its purpose to evade a restriction. A capacity limit is not permission to cause harm up to that limit.
-
-Do not use OpenHost for an emergency, life-critical or specially regulated workload unless a separately agreed service explicitly supports its requirements. Ordinary hosting does not establish healthcare, payment-card, government, financial or other regulatory suitability.
+You may test your own apps. You may not test the OpenHost platform, our providers or another customer without written permission. Ask us before a test that could affect others, such as a heavy load test. We do not offer paid rewards for reports.
 
 ## AI and automation
 
-AI tools follow the same rules as direct actions. Repository text, logs or a model response cannot grant authority to access another workspace, reveal credentials, buy resources or bypass a required review. Do not use prompts or tool inputs to extract private information or defeat permissions. Customer-facing AI applications require their own appropriate controls and disclosures.
+The same rules apply to actions taken by AI tools. Text in code, logs or web pages, and answers from an AI model, cannot give permission for anything. Do not use the operator to obtain private information or get around an approval.
 
-## Reporting and response
+## What we do about abuse
 
-Report a suspected violation to [legal@digifender.com](mailto:legal@digifender.com). Include the affected hostname or URL, relevant times, a concise description and safe evidence. Do not send malware attachments, exposed credentials, child sexual abuse material or nonconsensual intimate images. For suspected illegal imagery, provide a location rather than copying the content.
+- **Severe abuse:** likely phishing, malware or crypto mining is paused automatically, and then a person reviews it.
+- **Other problems:** we warn you first and give you a chance to fix them, unless waiting would cause harm or the law prevents it.
 
-The proposed response is to investigate and use proportionate measures, such as restricting a resource, removing access to specific content, suspending an account or ending service where warranted. Immediate action may be necessary to contain harm or comply with law. Where lawful and practicable, the affected customer should receive a reason and a way to respond. Reports are not automatically treated as proof of wrongdoing.
+We may restrict an app, remove content, or suspend or close an account. We will tell you why when it is lawful and safe. A report alone is not proof that you did something wrong.
 
-Dispute a decision by replying to its notice or contacting the legal mailbox with the relevant reference and supporting facts. False or abusive complaints are not permitted. Copyright claims follow the separate [Copyright and Abuse Policy](/legal/openhost/copyright). Suspension, retained-resource costs and permitted exports must follow the adopted service terms and applicable law; they are not resolved merely by this draft.
+To appeal, reply to the notice or email [legal@digifender.com](mailto:legal@digifender.com) with the app or account and why you disagree. A person will review it.
+
+## Report abuse
+
+Email [legal@digifender.com](mailto:legal@digifender.com) with the web address, the time and a short description. Do not send malware, working passwords, or illegal or intimate images. Give us the location instead. For copyright, use the [Copyright and Abuse Policy](/legal/openhost/copyright). If someone is in immediate danger, contact emergency services.

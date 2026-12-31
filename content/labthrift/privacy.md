@@ -1,60 +1,74 @@
 # LabThrift Privacy Notice
 
-Draft updated October 3, 2026. Effective date: pending adoption. This draft describes the publicly visible LabThrift services. Account processing, provider arrangements and retention details require confirmation before adoption; this draft does not replace existing privacy commitments.
+Effective December 31, 2026. Digifender LLC, based in Idaho, United States ("we," "us"), runs LabThrift.
 
-## Scope and operator
+## What this notice covers
 
-Digifender LLC ("we," "us") operates the guides at [labthrift.com](https://labthrift.com), Lab plan at [plan.labthrift.com](https://plan.labthrift.com), and ByteRush at [app.labthrift.com](https://app.labthrift.com). Their information handling differs. Reading a guide does not itself create a planner or learning account. The [company website notice](/legal/privacy) covers digifender.com and company correspondence.
+This notice covers the guides at [labthrift.com](https://labthrift.com), Lab plan at [plan.labthrift.com](https://plan.labthrift.com) and ByteRush at [app.labthrift.com](https://app.labthrift.com). Email and other correspondence are covered by the [company notice](/legal/privacy).
 
 ## Reading the guides
 
-The main site publishes guides without requiring an account. Delivering pages still involves technical information such as your IP address, requested URL, request time, browser details and security signals. The site is delivered through Cloudflare and loads Cloudflare's performance-measurement beacon and security features. Performance information can include page-load measurements, referring pages and details of the page and browser environment.
+You do not need an account to read the guides. We count visits to each page by day and separate people from known bots. These counts do not include your IP address, browser details or anything else that identifies you.
 
-Cloudflare explains the beacon's operation in its [RUM documentation](https://developers.cloudflare.com/speed/observatory/rum-beacon/) and its broader processing in its [privacy policy](https://www.cloudflare.com/privacypolicy/). Performance measurement is distinct from advertising tracking. No marketing pixels were identified in the public pages reviewed for this draft; the site should not be described as collecting no technical information.
+Cloudflare delivers and protects all three sites. It handles technical information such as your IP address, the page requested, browser details, the time and security signals. It can also measure how fast pages load. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). We do not use advertising pixels.
 
-Your selected appearance can be saved in the browser. See the [Cookies and Browser Storage Notice](cookies.md) for the distinction between local preferences, security storage and performance measurement.
+## Lab plan
 
-## Lab plan information
+A Lab plan account has a username and one or more passkeys. We store the username, each passkey's public key and identifier, and your sign-in sessions. We do not ask for an email address or password. Your private passkey, fingerprint and face scan stay with your device or passkey provider.
 
-The planner asks for a username and uses passkeys. It does not request an email address or password in the public registration interface. Passkey authentication involves credential identifiers, public-key verification material and account or session records. Your device or passkey provider manages the private credential and any device-unlock step; a passkey is not a promise that the rest of your notebook is end-to-end encrypted.
+We also store what you put in your notebook, such as equipment, services, project steps, rack and port labels, hostnames, network addresses, purchase ideas and notes. We can technically read this information, so do not store secrets in it.
 
-Information you choose to put in the notebook can include equipment details, service allocations, project progress, rack and switch-port labels, hostnames, network addresses, purchase ideas and free-text notes. Save and import features submit notebook information to the service. A nickname does not make those contents or associated network metadata anonymous.
+We count events, such as new accounts and saved notebooks, by day. These counts do not identify you.
 
-Additional passkeys and short-lived enrollment codes support access from other devices. The public interface offers JSON export, import and account deletion. Those controls describe the actions available to you; they do not establish a verified deletion timetable for provider logs or backups.
+## ByteRush
 
-## ByteRush information
+ByteRush keeps your progress in your browser. This includes topics, lessons, quiz answers, points, streaks, achievements, inventory, guided projects and preferences. You can use it without an account.
 
-ByteRush stores learning state in your browser. This can include followed topics, lesson completion, quiz responses, streaks, points, achievements, inventory entries, preferences and synchronization status. Guided-project state can include the projects you start or skip, the step path and choices you take, your current step, completed steps and projects, progress timestamps and related rewards. Followed topics and inventory entries can affect which projects the app suggests. Its passkey account features can associate this progress with an account and send it to the service for synchronization. Device-only progress and synchronized account information are different copies.
+If you create an account, we store your username, passkey public keys and sign-in sessions, and a synced copy of your progress. The copy in your browser and the copy on our servers are separate.
 
-The app provides backup export and restore controls. A restored file can contain account identifiers or other information saved in browser storage, so treat your backups as private. A sync status of saved on this device does not establish that a server copy is current. Clearing browser storage can remove local progress without deleting a server account or server-held information.
+A backup file you save can contain account and progress details, so keep it private.
 
-## Purposes and access
+## How we use and share information
 
-The proposed purposes for this information are to deliver guides and lessons, authenticate access, save and synchronize information you choose to submit, maintain preferences, investigate faults, protect the services, respond to requests and meet legal obligations.
+We use information to provide the guides and apps, sign you in, save and sync your work, fix faults, prevent abuse, answer you and meet legal duties.
 
-Cloudflare processes delivery, performance and security traffic. Other hosting or storage providers used for account records must be confirmed before this draft is adopted. Authorized operators and service providers may access information as needed for service operation, support and security. Advisers or authorities may receive relevant records when required by law or necessary to protect rights. A business transfer would remain subject to applicable protections and existing commitments.
+Cloudflare hosts the sites and stores the account databases. It is the only company that stores LabThrift account information for us. Our staff and advisers may see information when their work requires it. We may also disclose it when the law requires, to protect people or rights, or as part of a business transfer with suitable protections.
 
-This draft does not authorize selling your notebook, disclosing it for advertising, combining it with Whumpo prompts, or using it to train a general-purpose AI model. Links to third-party stores, documentation or passkey providers take you to services with their own practices.
+We do not sell personal information, use it for targeted advertising or train AI models on your notebook or progress.
 
-## Retention, deletion and security
+## How long we keep information
 
-Browser-held preferences and progress remain until cleared, replaced or otherwise removed by the browser or app. Server records and technical logs are separate. No universal retention period, provider-backup deletion deadline or data-residency commitment has been verified for these services, and none is promised in this draft.
+- Account, notebook and synced progress: until you delete them or ask us to.
+- Sign-in sessions: they stop working after 30 days, or when you sign out.
+- Progress and preferences in your browser: until you clear them.
+- Server logs: up to 30 days, or longer for an extract we need to look into a security problem.
+- Emails and support messages: two years after your request is closed, or sooner if you ask.
+- Backups: up to 30 days after we delete the information.
 
-Use the planner's available export and deletion controls and ByteRush's backup controls when appropriate. Contact us for assistance with access or deletion requests, including any server-held ByteRush information. Removing an app, clearing a browser or losing a passkey is not the same as completing a server deletion request. We may need proportionate proof of control before handling an account request; a missing recovery email can limit verification or recovery options.
+Daily counts do not identify anyone, so we may keep them. We may keep a record longer when the law requires it or a legal claim depends on it.
 
-The sites use HTTPS for transport. No service is completely secure. Do not store secrets or unnecessary information about other people in a plan or inventory. Processing can involve the United States and other countries where providers operate; the public site review did not establish a particular storage region.
+## Deleting your information
 
-## Your choices and privacy requests
+- **Lab plan:** delete your account in the app. This removes your username, passkeys, sessions and notebook.
+- **ByteRush:** clear the site's data in your browser to remove the copy on your device. To delete your account and synced copy, email [legal@digifender.com](mailto:legal@digifender.com).
 
-You can read the main guides without a planner account, choose what information to enter, manage passkeys through your device or provider, use available exports and browser controls, and contact us about personal information.
+Clearing your browser, or losing a passkey, does not delete your account. Because we do not have your email address, we may ask you to show that you control the account.
 
-Depending on your location and applicable law, rights may include access, correction, deletion, portability, objection, restriction, or an appeal. We will consider requests under the law that applies and explain relevant verification needs or exceptions. Where an appeal is available, reply to the decision or use the subject "Privacy appeal." You may also contact the appropriate privacy regulator. This draft does not claim that a cookie banner or automated rights-request portal is available on the product sites.
+## Age
 
-The public interfaces do not establish a verified age-check or parental-consent process. If you believe information from a child has been collected improperly, contact us so we can investigate and take the appropriate action. Do not send unnecessary identity documents or a child's records with your initial message.
+You must be at least 13 to create an account. We do not knowingly collect personal information from children under 13. If you think a child under 13 has an account, tell us and we will delete it.
 
-## Updates and contact
+## Your rights
 
-We will date the adopted notice and subsequent changes and provide additional notice or consent where required. Publication in the legal hub does not retroactively broaden the use of information collected under earlier promises.
+Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to or limit some uses, and to appeal a decision. Email us to make a request. To appeal, reply to our decision or use the subject "Privacy appeal." You can also contact your privacy regulator.
+
+## Security and location
+
+The sites use HTTPS. No system is completely secure. Cloudflare may process information in the United States and other countries.
+
+## Changes and contact
+
+We will date each version and give notice of a material change where the law requires it.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

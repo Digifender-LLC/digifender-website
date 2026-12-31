@@ -27,9 +27,6 @@ STYLES = {
                             spaceAfter=14, keepWithNext=True),
     'h2': ParagraphStyle('Heading', parent=BASE, fontName='Helvetica-Bold', fontSize=13, leading=17,
                          spaceBefore=13, spaceAfter=7, keepWithNext=True),
-    'draft': ParagraphStyle('Draft', parent=BASE, fontName='Helvetica-Bold', fontSize=9, leading=13,
-                            borderColor=colors.HexColor('#c8cdd2'), borderWidth=.6, borderPadding=10,
-                            backColor=colors.HexColor('#f7f7f3'), spaceBefore=8, spaceAfter=15),
     'meta': ParagraphStyle('Meta', parent=BASE, fontSize=8, leading=12, textColor=GRAY, spaceAfter=7),
     'bullet': ParagraphStyle('Bullet', parent=BASE, spaceAfter=5),
 }
@@ -52,8 +49,6 @@ for item in DOCUMENTS:
     story = [Paragraph('digifender.', STYLES['brand']),
              Paragraph(escape(item['group'].upper()) + ' / LEGAL', STYLES['eyebrow']),
              Paragraph(escape(item['title']), STYLES['title'])]
-    if item['draft']:
-        story.append(Paragraph('DRAFT FOR REVIEW - NOT YET ADOPTED<br/>Effective date remains pending. Publishing this copy does not establish acceptance.', STYLES['draft']))
     story.append(HRFlowable(width='100%', thickness=.6, color=colors.HexColor('#cbd2d7'), spaceAfter=15))
     for block in item['blocks']:
         if block['type'] == 'list':
@@ -69,8 +64,6 @@ for item in DOCUMENTS:
         canvas.setFont('Helvetica', 7)
         canvas.setFillColor(GRAY)
         label = item['group'] + ' | ' + item['title']
-        if item['draft']:
-            label += ' | DRAFT'
         canvas.drawString(43, 32, label)
         canvas.drawRightString(LETTER[0]-43, 32, f'Page {doc.page}')
         canvas.drawString(43, 21, item['canonical'] + ' | Revision ' + item['sha256'][:12])
@@ -79,20 +72,20 @@ for item in DOCUMENTS:
 
     doc = SimpleDocTemplate(str(destination), pagesize=LETTER, leftMargin=43, rightMargin=43,
                             topMargin=43, bottomMargin=56, title=item['group']+' '+item['title'],
-                            author='Digifender LLC', subject='Draft for review' if item['draft'] else 'Company legal notice')
+                            author='Digifender LLC', subject='Company legal notice' if item['groupId'] == 'digifender' else 'Product policy')
     doc.build(story, onFirstPage=draw_page, onLaterPages=draw_page)
     reader = PdfReader(destination)
     text = '\n'.join(page.extract_text() or '' for page in reader.pages)
     if not text.strip() or item['title'] not in text:
         raise ValueError('PDF text missing: '+item['pdfRoute'])
-    if item['draft'] and 'NOT YET ADOPTED' not in text:
-        raise ValueError('PDF draft status missing: '+item['pdfRoute'])
+    if re.search(r'draft for review|not yet adopted', text, re.I):
+        raise ValueError('PDF still carries a draft notice: '+item['pdfRoute'])
     if any(not (page.extract_text() or '').strip() for page in reader.pages):
         raise ValueError('Blank PDF page: '+item['pdfRoute'])
     # Ignore the page footer when checking paragraphs split across page breaks.
     body_text = normalized_text('\n'.join(page.extract_text(visitor_text=lambda *args: None,
                                                           extraction_mode='plain') or '' for page in reader.pages))
-    label = item['group'] + ' | ' + item['title'] + (' | DRAFT' if item['draft'] else '')
+    label = item['group'] + ' | ' + item['title']
     for page_number in range(1, len(reader.pages) + 1):
         footer = normalized_text(label + ' Page ' + str(page_number) + ' ' + item['canonical'] + ' | Revision ' + item['sha256'][:12])
         body_text = body_text.replace(footer, '')
