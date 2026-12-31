@@ -75,6 +75,9 @@ for(const document of pages.filter(p=>p.kind==='document')){
   assert(!/proposed terms|before adoption|TO BE DESIGNATED|remains? to be finalized|Muse Spark|OpenCode Go and Muse/i.test(html),`${document.route}: no unfinished wording`);
   assert(document.index,`${document.route}: open to search`);
 }
+// The headers file is applied on top of the Worker, so it must not hide a policy that is open to search.
+const hidden=[...(await readFile(path.join(dist,'_headers'),'utf8')).matchAll(/^(\/\S*)\n(?:[ \t].*\n)*?[ \t]+X-Robots-Tag: noindex/gm)].map(m=>m[1]);
+assert.deepEqual(hidden,['/legal/*/print','/legal/*.pdf'],'Only print and PDF copies are hidden from search');
 // Copyright pages describe the legal contact only.
 for(const route of ['/legal/copyright','/legal/whumpo/copyright','/legal/openhost/copyright'])assert(!/designated (?:copyright )?agent|safe[- ]harbor/i.test(htmlByRoute.get(route)),`${route}: no agent claim`);
 // Every product with a liability limit uses the same one.

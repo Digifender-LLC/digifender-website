@@ -6,14 +6,6 @@
   Referrer-Policy: no-referrer
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), browsing-topics=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-/legal/whumpo/*
-  X-Robots-Tag: noindex
-/legal/terms
-  X-Robots-Tag: noindex
-/legal/chapelcloud/*
-  X-Robots-Tag: noindex
-/legal/labthrift/*
-  X-Robots-Tag: noindex
 /legal/*/print
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
