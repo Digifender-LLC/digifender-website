@@ -59,7 +59,7 @@ for(const document of pages.filter(p=>p.kind==='document')) {
   assert(htmlByRoute.get(document.route).includes(`href="${document.printRoute}"`));
   assert(htmlByRoute.has(document.printRoute),'Print copy exists');
 }
-for(const group of ['chapelcloud','labthrift','openhost'])assert(htmlByRoute.get('/legal').includes(`href="/legal/${group}"`),'All product groups linked');
+for(const group of ['chapelcloud','labthrift','openhost','backshift'])assert(htmlByRoute.get('/legal').includes(`href="/legal/${group}"`),'All product groups linked');
 const home=htmlByRoute.get('/');
 for(const [card,group] of [['whumpo','whumpo'],['chapel','chapelcloud'],['lab','labthrift']]) {
   const showcase=home.match(new RegExp(`<article class="project-showcase project-${card}"[\\s\\S]*?<\\/article>`))?.[0];
@@ -67,6 +67,7 @@ for(const [card,group] of [['whumpo','whumpo'],['chapel','chapelcloud'],['lab','
   assert(showcase?.includes('draft policies</a>'),`${group}: homepage identifies draft status`);
 }
 assert(htmlByRoute.get('/legal/whumpo/terms').includes('not yet adopted'));
+for(const slug of ['terms','privacy','acceptable-use','cookies','providers'])assert(htmlByRoute.get('/legal/backshift/'+slug)?.includes('not yet adopted'),`backshift ${slug}: published as a draft`);
 assert(htmlByRoute.get('/legal/copyright').includes('No DMCA designated-agent registration has been filed'));
 assert(htmlByRoute.get('/legal/privacy').includes('Effective October 1, 2026'));
 const tinPolicy=htmlByRoute.get('/legal/thegametin/privacy');

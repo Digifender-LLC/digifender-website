@@ -36,13 +36,14 @@ Run `pnpm check:portfolio` to compare live Digifender legal pages with visible l
 - `content/chapelcloud/`: draft ChapelCloud terms, privacy policy and cookie notice.
 - `content/labthrift/`: draft LabThrift terms, privacy policy and cookie/storage notice.
 - `content/openhost/`: six OpenHost drafts for terms, privacy, acceptable use, cookies, copyright/abuse and planned providers.
-- `src/legal-documents.mjs`: shared allowlisted registry for all 22 documents, product collections, source paths and web/PDF/print routes.
+- `content/backshift/`: five Backshift drafts for terms, privacy, acceptable use, cookies/storage and planned providers.
+- `src/legal-documents.mjs`: shared allowlisted registry for all 27 documents, product collections, source paths and web/PDF/print routes.
 - `tools/build.mjs`: escaped static Markdown renderer for normal HTML and printer-friendly pages; exports the same parsed document blocks to `.evidence/documents.json`.
 - `tools/build-pdfs.mjs` and `tools/build-pdfs.py`: Python selection and ReportLab PDF generation from those shared blocks, with `pypdf` checks for complete text and draft labels.
 - `public/legal-actions.js`: local progressive enhancement for the printable page's Print / Save as PDF button.
 - `src/worker.js`: canonical-domain redirect, method restrictions and response security headers.
 
-Whumpo's six public policies are compiled from the pinned snapshot in `vendor/whumpo-legal-published/` (source commit and SHA-256 hashes in `provenance.json`). The Whumpo repository remains the canonical editable source; to publish newer wording, update the vendored files and `provenance.json` in a PR. `WHUMPO_LEGAL_SOURCE` can point the build at another directory with those files for local comparison. Company, ChapelCloud, LabThrift and OpenHost documents are maintained in the content directories above. Web, print and PDF copies share each document's source and parsed blocks; do not maintain separate policy wording in the generated copies. The build fails if a source is missing, includes an unsupported Markdown block, or uses an unsupported link. It never silently deploys stale fallback copies. `.evidence/build-manifest.json` records source paths and SHA-256 revisions; `.evidence/pdf-manifest.json` records PDF routes, page counts, revisions and sizes.
+Whumpo's six public policies are compiled from the pinned snapshot in `vendor/whumpo-legal-published/` (source commit and SHA-256 hashes in `provenance.json`). The Whumpo repository remains the canonical editable source; to publish newer wording, update the vendored files and `provenance.json` in a PR. `WHUMPO_LEGAL_SOURCE` can point the build at another directory with those files for local comparison. Company, ChapelCloud, LabThrift, OpenHost and Backshift documents are maintained in the content directories above. Web, print and PDF copies share each document's source and parsed blocks; do not maintain separate policy wording in the generated copies. The build fails if a source is missing, includes an unsupported Markdown block, or uses an unsupported link. It never silently deploys stale fallback copies. `.evidence/build-manifest.json` records source paths and SHA-256 revisions; `.evidence/pdf-manifest.json` records PDF routes, page counts, revisions and sizes.
 
 Public routes:
 
@@ -76,8 +77,14 @@ Public routes:
 | `/legal/openhost/cookies` | Draft OpenHost Cookie Notice |
 | `/legal/openhost/copyright` | Draft OpenHost Copyright and Abuse Policy |
 | `/legal/openhost/providers` | Draft OpenHost Service Providers disclosure |
+| `/legal/backshift` | Backshift draft policy directory |
+| `/legal/backshift/terms` | Draft Backshift Terms of Use |
+| `/legal/backshift/privacy` | Draft Backshift Privacy Policy |
+| `/legal/backshift/acceptable-use` | Draft Backshift Acceptable Use Policy |
+| `/legal/backshift/cookies` | Draft Backshift Cookie and Storage Notice |
+| `/legal/backshift/providers` | Draft Backshift Service Providers disclosure |
 
-Each of the 21 documents has a direct `.pdf` download and a `/print` page appended to its document route. For example, `/legal/chapelcloud/privacy.pdf` downloads the PDF and `/legal/chapelcloud/privacy/print` provides a printer-friendly copy. Each copy preserves the full text, draft status where applicable, canonical web URL and document revision. Directory pages are navigation rather than additional legal documents.
+Each of the 27 documents has a direct `.pdf` download and a `/print` page appended to its document route. For example, `/legal/chapelcloud/privacy.pdf` downloads the PDF and `/legal/chapelcloud/privacy/print` provides a printer-friendly copy. Each copy preserves the full text, draft status where applicable, canonical web URL and document revision. Directory pages are navigation rather than additional legal documents.
 
 All product documents and company website terms remain visibly marked drafts pending adoption and are excluded from search indexing. Publishing does not adopt a contract, register a DMCA agent, establish a processing agreement, verify company formation, or collect user acceptance. Whumpo adoption work remains in `docs/legal/adoption-checklist.md`; private `.evidence/chapelcloud-review.md` and `.evidence/labthrift-review.md` record product observations and unresolved operational details. Those reviews are not public documents or PDF inputs. ChapelCloud drafts distinguish public information and inquiries from separately contracted church services. LabThrift drafts distinguish its guides, Lab plan and ByteRush. Company website privacy is a factual notice dated October 1, 2026 and does not substitute for product notices.
 
