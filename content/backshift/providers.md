@@ -12,7 +12,7 @@ Cloudflare also receives, stores and sends our email, including messages to lega
 
 None of these process Backshift customer data yet, because there are no customer accounts.
 
-- **Cloudflare**: account databases, live connections, code copies, service logs, search and the gateway to the AI model. Search would use a small AI model run by Cloudflare on the code and text you allow. It would hold the cloud content allowed by each project's setting. Account data is planned to be stored in the US or the EU, as you choose. Storage in the EU does not mean the service is offered there.
+- **Cloudflare**: account databases, live connections, code copies, service logs, search and the gateway to the AI model. Search would use a small AI model run by Cloudflare on the code and text you allow. It would hold the cloud content allowed by each project's setting. We plan to store customer account data in the United States.
 - **Meta**: the Muse Ember chat model, reached through Cloudflare. It would receive your messages and the project material needed to answer them. Cloudflare's [model page](https://developers.cloudflare.com/ai/models/meta/muse-ember-1.1/) lists it as supporting zero data retention. We have not confirmed where requests are processed.
 - **Stripe**: seller and payment processor for website purchases. It would receive your payment and tax details. See [Stripe's privacy policy](https://stripe.com/privacy).
 - **Apple**: iPhone app, in-app purchases and notifications. See [Apple's privacy information](https://www.apple.com/legal/privacy/).

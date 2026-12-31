@@ -31,12 +31,19 @@ You may use Backshift for defensive security and for testing systems you own or 
 
 ## Sensitive information
 
-We do not ban particular kinds of data from your code. Your projects may contain sensitive information, such as health records, payment-card data or information about children. You are responsible for it:
+**On your own computer, any kind of project and data is allowed.** That includes software that handles health, payment-card or children's data. We do not control or check what is there.
 
-- Have the legal right and any permission needed to use it with Backshift, your agents and their providers.
-- Follow the laws, contracts and security standards that apply to it. Some need a special agreement before a company may handle the data for you. We do not offer such agreements yet, and we do not claim that Backshift meets a particular health or payment-card standard.
-- Choose the sharing setting with care. Our filters look for common key formats, not for health, payment or personal details.
-- Use made-up data in tests where you can.
+**Do not send us real records of that kind.** Examples are patient records, full card numbers and children's personal details. Keep them out of chats, shared project content, code copies, job results and support requests. Backshift is not built to hold them.
+
+Your project settings affect what reaches us. In the current build, coding jobs need the Full intelligence setting. It lets chats, job summaries, test evidence and requested changes reach our servers. An agent may repeat something it read in a file. For a project that handles sensitive data:
+
+- Use made-up data in the folders where agents work and in tests.
+- Leave code copies off.
+- Do not rely on our filters. They look for common key formats, not for health, payment or personal details.
+
+You are responsible for having the legal right and any permission needed to use the data with your agents and their providers, and for following the laws, contracts and security standards that apply. Some need a special agreement before a company may handle the data for you. We do not offer such agreements, and we do not claim that Backshift meets a particular health or payment-card standard.
+
+If real records reach us by mistake, tell us at [legal@digifender.com](mailto:legal@digifender.com). Say which project and roughly when, but do not send the records again. We will delete them from our service. We are still building the tools to remove a single message or result, and they must work before we open accounts. We cannot delete what your agents sent to their own providers.
 
 ## What we may do
 

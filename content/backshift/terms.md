@@ -70,7 +70,7 @@ You keep your rights in your code, chats and other content. As between you and D
 
 You allow us and the providers we need to store, copy, process and send your content only to provide the service you ask for, keep it secure and meet legal duties, within the setting you choose for each project. This permission ends when the content is deleted, except for backups waiting to expire and records the law requires. It does not let us use your private content in advertising, sell it or train AI models on it.
 
-You must have the rights needed to share your content with Backshift and the agents you choose. This includes any personal or sensitive information in it. The [Acceptable Use Policy](acceptable-use.md) explains more.
+You must have the rights needed to share your content with Backshift and the agents you choose. Any kind of project is allowed on your own computer, but do not send us real health records, full card numbers, children's personal details or similar records. The [Acceptable Use Policy](acceptable-use.md) explains this rule and what to do if some reach us by mistake.
 
 ## Agents, GitHub and other services
 

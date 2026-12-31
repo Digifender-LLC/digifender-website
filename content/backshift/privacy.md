@@ -39,7 +39,7 @@ Some details about your computer are not tied to a project, so every setting inc
 
 ## Information the planned service would handle
 
-- Account details: your email address, account number, storage region, invitation group and settings. Sign-in uses a passkey. We would receive its public key and identifiers, never your fingerprint, face scan or private passkey.
+- Account details: your email address, account number, invitation group and settings. Sign-in uses a passkey. We would receive its public key and identifiers, never your fingerprint, face scan or private passkey.
 - Devices: a name for each phone, browser or computer you connect, its public key, and when it is online.
 - Work: goals, requests, plans, approvals, job states, results and reviews, within each project's setting.
 - Usage: how much of the included service you have used, and how much is left on the agent plans you connect. The connector would ask the agent's own program for this and send percentages and reset times, not your sign-in.
@@ -47,7 +47,9 @@ Some details about your computer are not tied to a project, so every setting inc
 - Payment status: the plan, dates and state of a subscription. Stripe, Apple or Google would collect the payment itself. Backshift is not designed to receive your card number.
 - Support: what you write to us and anything you choose to attach. Today you can reach us by email. We plan to build our own support ticket system.
 
-Your code, chats and issues can contain anything you put in them, including sensitive information or other people's information. We do not check for it, and it is handled under the setting you choose for the project. Share only what you are allowed to share. The [Acceptable Use Policy](acceptable-use.md) explains your part.
+You may work on any kind of project on your own computer, including software that handles health, payment-card or children's data. Please do not send us real records of that kind, such as patient records, full card numbers or children's personal details. Backshift is not built to hold them. We do not check what you share, so some could reach us through a chat, shared project content, a code copy, a job result or a support request. If that happens, tell us and we will delete it. The [Acceptable Use Policy](acceptable-use.md) explains how to avoid it.
+
+Other people's information in your code, chats and issues is handled under the setting you choose for the project. Share only what you are allowed to share.
 
 ## What stays on your computer
 
@@ -76,7 +78,7 @@ Backshift is an AI service. The planned chat model is Muse Ember, made by Meta a
 
 Our test gateway is set not to retain requests, and the design asks for no logging or storage on every call. We have not confirmed where Meta processes requests, so we do not promise that AI processing stays in a particular country. We will confirm the final arrangement before launch.
 
-We do not plan to use your code or chats to train AI models. Backshift may learn which models do well from counts alone, such as how often a model's work was merged. Those counts leave out code, chats, names and account details. They do record the type of job and the model, and a random number that lets us replace or remove your counts. We plan to have sharing on by default when the service opens. We will tell you about it before you sign up, and you will be able to turn it off at any time. The development version still has it off by default. Sharing covers only Full intelligence projects, and counts expire after 30 days without an update.
+We do not plan to use your code or chats to train AI models. Backshift may learn which models do well from counts alone, such as how often a model's work was merged. Those counts leave out code, chats, names and account details. They do record the type of job and the model. A random number links your counts to each other, so that we can replace or remove them. When the service opens, sharing will be on unless you turn it off. We will tell you about it before you sign up, and you will be able to turn it off at any time. The development version still has it off by default. Sharing covers only Full intelligence projects, and counts expire after 30 days without an update.
 
 ## Coding agents and connected accounts
 
@@ -106,27 +108,24 @@ If you allow notifications, Apple or Google would deliver them. The current desi
 
 ## How long we keep information
 
-These are the periods planned for the service. We must test them, including in backups, before launch.
+These periods cover information that we hold. They do not cover files on your computer, which stay there until you delete them. The periods are planned, and we must test them before launch.
 
-- Code copies: deleted right away when you remove a project or choose a setting that does not allow them, and from backups within 30 days.
-- Changes sent for review: deleted 30 days after you mark the work as merged or dropped. Work you do not mark is kept.
-- Chats: kept until you delete them or your account ends. Deleting a single chat is planned but not built yet. Chats you already shared stay after you remove a project or change its setting.
-- After a subscription ends: you can export your records for 30 days. Then chats, the project map and code copies are deleted.
-- After you delete your account: a marker that it was closed remains.
-- Payment and tax records: seven years after the end of the tax year they belong to.
-- Website and server logs, which may include account numbers: up to 30 days. We may keep an extract longer while we look into a security problem or abuse.
-- Support messages: two years after your request is closed. You can ask us to delete them sooner.
-- Backups: information we delete from the live service is gone from backups within 30 days.
+- Code copies: until you remove the project or choose a setting that does not allow them.
+- Changes sent for review: 30 days after you mark the work as merged or dropped. Work you do not mark is kept.
+- Chats: until you delete them or your account ends. They stay if you only remove a project or change its setting. Deleting a single chat is planned but not built yet.
+- After a subscription ends: you can export your records for 30 days. Then we delete your chats, project map and code copies.
+- Payment and tax records: seven years after the end of the tax year.
+- Website and server logs, which may include account numbers: up to 30 days, or longer for an extract we need to look into a security problem or abuse.
+- Support messages: two years after your request is closed, or sooner if you ask.
+- Backups: up to 30 days after we delete the information from the live service.
 
-We may keep a record longer when the law requires it or a legal claim depends on it. We have not set a period for work records that involve several projects, and we will publish one before we open accounts.
+After you delete your account, we keep a marker that it was closed. We may keep a record longer when the law requires it or a legal claim depends on it. We have not set a period for work records that involve several projects, and we will publish one before we open accounts.
 
 If a computer is offline when you make a change, it cannot carry out its part until it reconnects.
 
 ## Where information is stored
 
-You would choose the United States or the European Union for stored account data when you sign up. The choice is planned to be permanent. It covers storage, not all processing: AI providers, your coding agents, payment companies and network delivery may process information in other countries. We have not yet verified regional storage in a live service.
-
-Choosing European Union storage does not mean the service is offered there.
+We plan to store customer account data in the United States. We have not yet verified this in a live service. AI providers, your coding agents, payment companies and network delivery may process information in other countries.
 
 ## Where the service will be offered
 
