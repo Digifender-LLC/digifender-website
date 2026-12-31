@@ -1,10 +1,10 @@
 # Backshift Acceptable Use Policy
 
-Draft updated December 31, 2026. Effective date: pending adoption with the [Terms of Use](terms.md). Backshift is in development and signups are not open.
+Effective December 31, 2026. This policy is part of the [Terms of Use](terms.md). It applies to the service from the day signups open.
 
 ## Why this policy exists
 
-Backshift can direct several coding agents at once, run programs on your computer and act through accounts you connect. This policy says what you may not use it for. It would apply to trials, early access and paid use.
+Backshift can direct several coding agents at once, run programs on your computer and act through accounts you connect. This policy says what you may not use it for. It applies to trials, early access and paid use.
 
 ## Use only what you are allowed to use
 
@@ -35,15 +35,15 @@ You may use Backshift for defensive security and for testing systems you own or 
 
 **Do not send us real records of that kind.** Examples are patient records, full card numbers and children's personal details. Keep them out of chats, shared project content, code copies, job results and support requests. Backshift is not built to hold them.
 
-Your project settings affect what reaches us. In the current build, coding jobs need the Full intelligence setting. It lets chats, job summaries, test evidence and requested changes reach our servers. An agent may repeat something it read in a file. For a project that handles sensitive data:
+Your project settings affect what reaches us. Coding jobs need the Full intelligence setting. It lets chats, job summaries, test evidence and requested changes reach our servers. An agent may repeat something it read in a file. For a project that handles sensitive data:
 
 - Use made-up data in the folders where agents work and in tests.
 - Leave code copies off.
 - Do not rely on our filters. They look for common key formats, not for health, payment or personal details.
 
-You are responsible for having the legal right and any permission needed to use the data with your agents and their providers, and for following the laws, contracts and security standards that apply. Some need a special agreement before a company may handle the data for you. We do not offer such agreements, and we do not claim that Backshift meets a particular health or payment-card standard.
+You are responsible for having the legal right and any permission needed to use the data with your agents and their providers, and for following the laws, contracts and security standards that apply. Some need a special agreement before a company may handle the data for you. Business customers can ask us for a data processing agreement, but it does not change the rule against sending us real records of this kind. We do not claim that Backshift meets a particular health or payment-card standard.
 
-If real records reach us by mistake, tell us at [legal@digifender.com](mailto:legal@digifender.com). Say which project and roughly when, but do not send the records again. We will delete them from our service. We are still building the tools to remove a single message or result, and they must work before we open accounts. We cannot delete what your agents sent to their own providers.
+If real records reach us by mistake, tell us at [legal@digifender.com](mailto:legal@digifender.com). Say which project and roughly when, but do not send the records again. We will delete them from our service. We cannot delete what your agents sent to their own providers.
 
 ## What we may do
 

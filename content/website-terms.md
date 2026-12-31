@@ -1,34 +1,34 @@
 # Website Terms
 
-Draft updated October 1, 2026. Effective date: pending adoption. These proposed terms are published for review and are not yet an agreement accepted by visitors.
+Effective December 31, 2026.
 
-## This company website
+## What these terms cover
 
-These proposed terms concern the informational company website at digifender.com and its legal hub. "Digifender," "we" and "us" refer to the website publisher; legal correspondence may be addressed to Digifender LLC at the contact details below. Product use, including Whumpo accounts, AI assistance and customer hosting, requires the applicable product terms and any separate agreement.
+These terms cover digifender.com and its legal hub. "Digifender," "we" and "us" mean Digifender LLC, based in Idaho, United States. Each product has its own terms, listed in the [legal hub](/legal). Managed website hosting has its own [Managed Hosting Terms](/legal/managed-hosting).
 
-Product descriptions may describe work in development. They do not promise availability, a launch date, particular results or a right to buy a service. The company website does not create an account, sell a subscription or collect payment. A link to a product takes you to that product's own website and conditions.
+This website does not create an account or take payment. The managed hosting page lists current add-on prices. A price on the page is not an order: work starts only after you accept a written quote.
 
-## Site material and permitted use
+Some product descriptions cover work in development. They do not promise a launch date or a particular result.
 
-Digifender and its licensors retain their rights in the website's original content, design and branding. Once adopted, these terms would permit ordinary viewing, linking and reasonable copying for personal or internal business reference, provided attribution and proprietary notices are retained. This permission would not grant a license to impersonate Digifender or Whumpo, suggest an endorsement, or commercially redistribute protected material. Applicable fair use, other statutory exceptions and separately granted permissions remain available.
+## Using the site
 
-Use the website lawfully. Do not knowingly interfere with its availability, attempt unauthorized access, introduce malicious code, impersonate another person or use our published contact details for abusive or unlawful messages. Ordinary browsing, search-engine indexing and good-faith reports of a suspected issue are not prohibited by this paragraph.
+You may view and link to the site, and make reasonable copies for personal or internal business use if you keep our notices. Do not impersonate Digifender or its products, suggest that we endorse you, or sell our material. Digifender and its licensors keep their rights in the site's content, design and branding. Fair use and other rights the law gives you are not affected.
 
-## Legal documents and other links
+Do not interfere with the site, try to gain access without permission, add malicious code, impersonate another person or send abusive or unlawful messages to our contacts. Ordinary browsing, search indexing and good-faith reports of a problem are welcome.
 
-Each document in the legal hub identifies its scope and status. A draft with a pending effective date is provided for review; its presence here does not establish acceptance or make it an adopted contract. This hub does not itself register a copyright agent, complete a processing agreement or grant consent to new uses of personal information.
+## Other websites
 
-External websites have their own terms and privacy practices. Linking to a resource does not mean we control it or guarantee its content or continued availability. Our [Website Privacy Notice](/legal/privacy) explains information handled through this company website and related correspondence.
+Other websites have their own terms and privacy practices. A link does not mean that we control or guarantee them. Our [Website Privacy Notice](/legal/privacy) explains how we handle information.
 
 ## Availability and responsibility
 
-We aim to keep information useful and accurate, but content may contain errors or become outdated. We may correct, update or remove website content. To the extent permitted by applicable law, this informational website is provided as available without a contractual promise of uninterrupted access or fitness for a particular purpose.
+We aim to keep the site accurate, but it can contain errors or become outdated, and we may change or remove content. To the extent the law allows, the site is provided as available, without a promise of uninterrupted access or fitness for a particular purpose.
 
-Nothing in these proposed terms excludes rights or liability that applicable law does not allow to be excluded, or overrides an express commitment in a separate agreement. Product liability provisions, payment conditions and dispute terms belong in the applicable product agreement rather than being inferred from a company-page link.
+Nothing here removes a right or liability that the law does not allow us to exclude, or overrides a separate agreement between us.
 
 ## Changes and contact
 
-We will date any adopted version and subsequent revisions. Any legally required acceptance or notice process must be completed separately; continued browsing of this draft is not treated as acceptance.
+We will date each new version of these terms.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

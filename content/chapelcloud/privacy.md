@@ -1,48 +1,55 @@
 # ChapelCloud Privacy Policy
 
-Draft updated October 1, 2026. Effective date: pending adoption. This draft covers the public ChapelCloud website and related inquiries. Service-specific data processing must be documented separately before customer systems or records are accepted.
+Effective December 31, 2026. ChapelCloud is a brand of Digifender LLC, based in Idaho, United States ("we," "us").
 
-## Scope and responsibility
+## What this policy covers
 
-ChapelCloud is a Digifender LLC brand based in Idaho, United States. This notice concerns [chapel.cloud](https://chapel.cloud/), a public website describing church software, hardware and managed IT. We determine the purposes of our website operations and business correspondence. Privacy requests may be sent to [legal@digifender.com](mailto:legal@digifender.com).
+This policy covers the website at [chapel.cloud](https://chapel.cloud/) and inquiries about ChapelCloud. The website has no accounts, forms, donations or checkout. Services we provide to a church are covered by the agreement for that service.
 
-Reading a service description does not create a church-management account or submit a donation. The reviewed public pages have no account registration, donation form or checkout. This notice does not describe a deployed congregation database, payment system, remote-support connection or customer backup service.
+## When you visit
 
-## Website information
+Cloudflare hosts and protects the website. It handles technical information such as your IP address, the page requested, browser details, the time and security signals. We use this information to run the site, fix faults and stop abuse. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
-The website uses Cloudflare for request delivery and security. Page requests involve technical information such as IP address, requested URL, browser information, timestamps and network or security signals. We use operational information made available to us to deliver the site, diagnose faults and address abuse. Cloudflare explains its own processing in its [Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+The site loads its scripts, fonts and images from chapel.cloud. We have not added advertising, third-party analytics or payment forms. The [Cookie Notice](cookies.md) explains browser storage.
 
-The public pages reviewed for this draft load their scripts, fonts and images from the ChapelCloud website. No advertising pixels, third-party analytics requests or embedded payment forms were identified in that review. Cloudflare security processing can still occur. The [Cookie Notice](cookies.md) explains the observed browser-storage behavior and its limits.
+## When you contact us
 
-## Correspondence and recipients
+If you email, call or write to us, we receive your contact details, your message and ordinary details about the message. We use them to answer you, discuss work, keep business records and deal with security or legal matters. We do not add you to a marketing list. Cloudflare receives, stores and sends our email.
 
-When you email, telephone or write to us, we receive the contact information and material you provide, together with ordinary correspondence metadata. We use it to answer inquiries, discuss proposed work, administer business records, handle rights requests and address legal or security matters. An inquiry is not permission for unrelated marketing.
+Please do not send member directories, pastoral notes, children's records, donor information or passwords in an inquiry.
 
-Hosting and communications providers handle information needed to deliver their services. Authorized personnel and professional advisers may access relevant information when needed for the purposes described here. We may disclose information when legally required, to investigate abuse or protect rights, or in a business transfer subject to applicable protections. A recipient's independent activities may be governed by its own notice.
+## Church information in our services
 
-## Church and service information
+If we provide a service that holds information about members, donors, staff or volunteers, the church decides how it is used and we handle it on the church's instructions. A data processing agreement must be signed before that processing starts. The church's own privacy notice should explain its uses.
 
-An initial inquiry should describe your technical needs without including congregation directories, pastoral-care notes, children's records, donor information or credentials. Religious affiliation, pastoral circumstances and children's information can require particular legal and security protections.
+## Who receives information
 
-Before a service needs access to such records, the applicable agreement and notices must identify the actual processing, roles, permitted instructions, recipients, safeguards and retention. A church's purposes and legal responsibilities remain distinct from ours. Its notice should explain its own uses of member, donor, staff and volunteer information. This public website draft does not authorize new collection or establish a completed data processing agreement.
+Our hosting, email and telephone providers handle what they need to do their work. Our staff and professional advisers may see information when their work requires it. We may also disclose information when the law requires it, to investigate abuse, to protect people or rights, or as part of a business transfer with suitable protections.
 
-## Retention, security and locations
+We do not sell personal information or use it for targeted advertising.
 
-Website operational information and correspondence are retained as needed for their purposes, including resolving requests and meeting legal recordkeeping requirements. A fixed retention schedule for all ChapelCloud correspondence and provider records has not yet been confirmed. We do not promise a universal deletion period or immediate removal from provider backups.
+## How long we keep information
 
-The website uses HTTPS for traffic in transit. Providers may process information in the United States and other countries. This notice does not promise US-only processing, a particular certification, or security and backup arrangements for services that have not been agreed and configured.
+- Emails and support messages: two years after your request is closed, or sooner if you ask.
+- Website logs: up to 30 days, or longer for an extract we need to look into a security problem.
+- Contracts, payment and tax records: seven years after the end of the tax year.
+- Backups: up to 30 days after we delete the information.
 
-## Choices and requests
+We may keep a record longer when the law requires it or a legal claim depends on it.
 
-Depending on applicable law, you may have rights to access, correct, delete or receive a copy of personal information, or to object to or restrict certain uses. Contact us to make a request. We may need proportionate information to verify it. Where an appeal is available, reply to our decision or use the subject "Privacy appeal." You may also contact the relevant privacy regulator.
+## Security and location
 
-No ChapelCloud advertising or data-sale program is described or enabled by this draft. We have not identified targeted-advertising technology in the reviewed public site; any later use requires assessment and the applicable notices and controls. Browser settings can manage cookies and similar storage as described in the Cookie Notice.
+The website uses HTTPS. No system is completely secure. Our providers may process information in the United States and other countries.
 
-The public site is intended for adult representatives of churches and other organizations, not directed to children. Contact us if you believe a child has supplied personal information so we can investigate and take appropriate action. Service designs involving children require a separate assessment.
+## Your choices and rights
+
+Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to or limit some uses, and to appeal a decision. Email us to make a request. We may need to check your identity, in proportion to the request. To appeal, reply to our decision or use the subject "Privacy appeal." You can also contact your privacy regulator.
+
+The website is for adults who represent churches and other organizations. If you think a child has sent us personal information, tell us and we will look into it.
 
 ## Changes and contact
 
-We will date updates and provide any additional notice or consent required for material changes. Publishing this draft does not replace those obligations.
+We will date each version and give notice of a material change where the law requires it.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

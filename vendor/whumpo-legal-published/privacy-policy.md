@@ -1,84 +1,94 @@
 # Privacy Policy
 
-Draft updated October 1, 2026. Effective date: pending adoption. This notice describes the private preview and remains subject to final operational and legal review.
+Effective December 31, 2026.
 
 ## 1. Scope and responsibility
 
-Digifender LLC, based in Idaho, United States, operates Whumpo. This notice covers our public website, owner accounts and workspace, and our operation of hosted services. For our own account administration, service security and business operations, we determine why and how information is used. Contact [legal@digifender.com](mailto:legal@digifender.com) about privacy.
+Digifender LLC, based in Idaho, United States ("Whumpo," "we," "us"), operates Whumpo. This policy covers our website and waitlist, the invitation-only workspace, and the websites and applications we host for customers.
 
-Customers determine the purposes of information collected through their websites, contact forms and applications. For hosting that information on their instructions, our role is generally that of a service provider or processor, subject to the actual processing and applicable agreement. Customer notices govern their own uses. Our independent security, account and legal responsibilities still apply. A US-based customer can have visitors elsewhere; customer eligibility is not a data-residency guarantee.
+For accounts, security and our own business, we decide how information is used. For information that a customer's website or application collects, the customer decides, and we handle it on the customer's instructions. That customer's own privacy notice applies too.
 
-## 2. Information we process
+## 2. The waitlist
 
-- Account and profile information: email address, account identifiers, invitation and US-eligibility records, display name, optional biography, profile artwork or uploaded photo, preferences and onboarding answers you provide.
-- Authentication information: passkey public keys and credential identifiers, password verification data if you use a password, recovery-code verification data, session and security records. Fingerprint or face scans used to unlock a passkey stay with your device or authentication provider; Whumpo receives the authentication result, not those biometric templates.
-- Workspace content: messages and replies, project descriptions and configuration, drafts, generated source, uploaded files and images, saved versions, publication and approval records, CMS content and authorized imports. Information you include in these materials may identify other people.
-- Connected-service information: provider account identifiers, selected repositories or domains, granted permissions, authorization and revocation status, and encrypted access credentials needed to perform approved operations.
-- Visitor information: contact-form name, email and message; application visitor identifiers, passkey and recovery verification records; and data visitors submit to the specific application. The customer chooses the application's purpose and data fields within supported limits.
-- Operational information: request and security metadata processed by our hosting infrastructure, including IP addresses and browser information; activity and error records; timestamps, resource use, AI usage and accounting receipts, and support, abuse or legal correspondence. We also keep aggregate successful page-request counts, which do not store visitor identifiers.
+When you join the waitlist, we store your email address in encrypted form, a keyed fingerprint that stops duplicates, and the time you joined. We use your address only to tell you when Whumpo launches. We keep it until we send that notice or you ask us to remove it. To leave, email [legal@digifender.com](mailto:legal@digifender.com). We also use your network address to limit repeated submissions.
 
-We obtain information from you, your authorized users, visitors using customer features, your connected services and providers supporting our operations. Live paid subscriptions are not available. Where our homepage displays Stripe sandbox pricing tables, the embedded provider content contacts Stripe and can open its test checkout. Stripe may receive device and connection information and any information entered into its forms; test mode does not mean no personal information is processed. We may receive test customer and transaction records through our Stripe account. Use only test information and Stripe's documented test payment methods, never real card details, in sandbox checkout. Do not send payment-card details or credentials in Chat, contact forms or support messages.
+Joining does not create an account or sign you up for marketing.
 
-## 3. Why we use information
+## 3. Information we handle in the workspace
 
-We use information to create and secure accounts; provide the requested workspace, AI assistance, hosting, storage, publishing and integrations; save and recover work; process approved actions; answer support requests; measure service use and reliability; prevent abuse and fraud; investigate reports; and meet legal obligations. Account and service notices may be sent to your account email. We do not treat signup as permission for unrelated marketing.
+- **Account and team:** email address, name, invitations, organization, membership, roles and preferences.
+- **Sign-in and security:** passkey public keys, password and authenticator verification data, recovery-code verification data, sessions and security records. Your fingerprint, face scan and private passkey stay on your device.
+- **Workspace content:** messages, tasks, project details, drafts, files, images, website content, versions, and records of what was approved and published. This can include information about other people.
+- **Connected services:** account names, the permissions you gave, and encrypted credentials needed to do what you approve.
+- **Visitors to customer websites:** contact-form names, email addresses and messages, appointment and form answers, visitor sign-in records, and what visitors enter in a customer's application.
+- **Technical information:** IP address, browser details, time, errors, activity and usage. Page counts for customer websites do not identify visitors.
+- **Correspondence:** what you send us for support, legal or abuse reports.
 
-Where applicable law requires a legal basis for our own processing, we rely on performing our agreement for core account services; legitimate interests in operating, securing and improving the Service where those interests are not overridden by your rights; compliance with legal obligations; and consent where required for a particular optional use. You may withdraw consent for that use without affecting earlier lawful processing. Customer-directed processing depends on the customer's lawful instructions and applicable processing agreement, not on a general consent inferred from this notice.
+We get this information from you, people you authorize, visitors to customer websites and the services you connect. We do not take payments today, so please do not send card details.
 
-## 4. AI processing and training
+## 4. Why we use information
 
-**The current testing route uses Muse Spark 1.3 Contributor through OpenCode Go. Prompts and replies may be used by the providers for model training. The route does not provide a verified zero-retention or confidentiality commitment for customer content.** Use non-sensitive test material only. It is not approved for confidential customer use. Avoid entering personal information about yourself or others into AI features beyond what is necessary for a non-sensitive test.
+We use information to provide and secure the Service, save and recover your work, carry out actions you approve, give support, measure use, prevent abuse and meet legal duties. We may send account and service notices to your account email. Creating an account does not sign you up for marketing.
 
-AI requests can contain your current message, relevant conversation history, project information and source or content needed for your requested task. Optional profile context is included only through the relevant opt-in setting. Dedicated provider credentials and recovery secrets are not intended for model context; do not paste them into messages or project files. Contact inbox content is not automatically sent to the AI. If you manually copy a message or other visitor data into Chat, you create a new disclosure to the model route.
+Where the law requires a legal basis, we rely on our agreement with you, our legitimate interest in running and protecting the Service, legal duties, or your consent. You can withdraw consent at any time, which does not undo earlier lawful use.
 
-We retain workspace conversations and AI-operation records to provide history and operate the Service. Deleting a local copy does not establish deletion by the model provider or removal from trained models. The [Service Providers](service-providers.md) page explains the current route and integrations. Any future route with different training, retention or data-use terms needs a new assessment and appropriate notice before use; this notice is not consent to every future provider.
+## 5. AI processing
 
-## 5. Who receives information
+AI features run on Cloudflare Workers AI. A request can include your message, related conversation, and the project information needed for the task. Contact-form messages are not sent to AI. If you copy a visitor's message into chat, it becomes part of your request.
 
-- Infrastructure and service providers process information necessary to host, secure, store and operate Whumpo. Cloudflare provides the hosting infrastructure and Turnstile bot protection. Turnstile processes device and connection signals; Cloudflare also describes its own use of those signals to improve bot detection in its [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/).
-- Stripe receives information when its embedded sandbox pricing tables or test checkout are used. These test flows do not activate a Whumpo plan or trial entitlement. Stripe also describes its own uses in its [Privacy Policy](https://stripe.com/privacy); its role is not necessarily limited to processing only on our instructions.
-- AI providers receive the context sent for an AI request as described above. Their current training use is a material limitation of the preview, not a promise that all recipients act only on our instructions.
-- Connected services receive the information needed for the operations you authorize. For example, a reviewed GitHub backup can write project source to the selected repository. The provider's own account activities are also governed by its policies.
-- Customer operators receive their visitors' form submissions and application data through the applicable customer feature. Content you authorize for public publication is available to the public and may be copied or indexed.
-- Authorized personnel and advisers may access information as reasonably needed for support, operations, security, disputes and legal obligations. Reports may be disclosed to affected parties where needed to investigate or operate a lawful notice process; avoid unnecessary sensitive detail.
-- We may disclose information when legally required, to protect rights or safety, or in connection with a business reorganization or transfer, subject to applicable law and continuing privacy protections.
+**We do not use AI providers that train their models on your content, and we do not train AI models on it ourselves.** Cloudflare says that it [does not use customer content to train models](https://developers.cloudflare.com/workers-ai/platform/data-usage/) without explicit consent.
 
-We have not added advertising pixels to promote Whumpo or an advertising data-sale program. Embedded provider content can have its own storage and data uses; it is not covered by a blanket claim that no third party receives visitor information. The training-enabled AI route and providers' independent uses still need legal classification under any applicable state privacy law; this draft does not claim that every disclosure is legally exempt from "sale" or "sharing." We will not launch processing that requires an opt-out without providing the applicable disclosures and controls.
+If we offer models from another company, that option will be off until your organization's owner turns it on. We will name the company on the [Service Providers](service-providers.md) page first. Turning the option off stops new requests, but does not recall content already sent.
 
-## 6. Cookies and similar storage
+Do not put passwords or keys into chat.
 
-We use essential account and passkey cookies and limited browser storage for visitor-app request recovery. Cloudflare may use security-related technologies according to the configured service. Where displayed, Stripe's embedded pricing tables and checkout may also use provider cookies or similar technologies. See the [Cookie Notice](cookies.md) for the current inventory and browser controls. A consent manager for optional provider technologies has not been implemented; the sandbox label does not establish an exemption from applicable consent requirements. Any required controls must be in place before the relevant processing is offered.
+## 6. Who receives information
 
-## 7. Retention and deletion
+- **Service providers** that host, protect and run Whumpo. The [Service Providers](service-providers.md) page lists them.
+- **Services you connect**, for the actions you approve.
+- **Customers**, who receive what visitors send through their websites and applications.
+- **The public**, for anything you choose to publish.
+- **Our staff and professional advisers**, when their work requires it.
+- **Others**, when the law requires it, to protect rights or safety, or as part of a business transfer with suitable protections.
 
-We keep account, project, conversation and related records while needed to provide the Service and resolve operational, security or legal matters. Retention depends on the data, its use, unresolved operations, legal requirements and whether it appears in saved versions or external copies. **A complete account-wide retention and deletion schedule has not yet been adopted or implemented.** Some records currently remain until a supported deletion or an operator-managed process occurs; there is no general automatic expiry for account data.
+We do not sell personal information, share it for targeted advertising or use advertising pixels.
 
-Contact-form messages become inaccessible after 30 days; scheduled daily cleanup removes expired messages and minimal submission receipts. Physical removal can lag that visibility deadline, and this window does not establish provider-backup retention. An owner may delete contact-message content sooner; minimal retry-prevention receipts remain until their expiry. Public website traffic counters cover the most recent 30 UTC dates and contain aggregate request counts without visitor identifiers.
+## 7. How long we keep information
 
-Deleting or unpublishing one item may leave saved versions, operation records, provider backups, lawful preservation copies or customer-controlled exports. Disconnecting an integration does not erase a repository, a registered domain or files downloaded by others. We do not promise immediate deletion from every backup or AI provider. Where retention is legally required, we will restrict use to the relevant purpose.
+- Waitlist email: until we send the launch notice or you ask us to remove it.
+- Account and workspace content: while your account is open, or until you delete it.
+- After your account closes: 30 days to export, and then we delete it.
+- Contact-form messages: 30 days. The customer can delete them sooner.
+- Appointments and other form answers: the number of days set for that form.
+- Website page counts: shown for the last 30 days.
+- Emails and support messages: two years after your request is closed, or sooner if you ask.
+- Contracts, payment and tax records: seven years after the end of the tax year.
+- Backups: up to 30 days after we delete the information.
 
-## 8. Your choices and privacy requests
+Deleting or unpublishing one item can leave earlier saved versions until you delete them or your account closes. Copies in your own repositories, or downloaded by other people, are outside our control. We may keep a record longer when the law requires it or a legal claim depends on it.
 
-Use available account, session, profile, content-removal and export controls, or write to [legal@digifender.com](mailto:legal@digifender.com). Full self-service platform-account closure and account-wide export are not yet implemented; a Chat or project export is not a complete personal-data export. We will assess requests manually and explain what was completed, what remains, and any lawful exception. The absence of a button does not suspend statutory obligations or response deadlines.
+## 8. Your choices and rights
 
-Depending on your residence and the law that applies, you may have rights to know or access your information, obtain a portable copy, correct it, request deletion, object to or restrict certain uses, withdraw consent, or opt out of qualifying sales, sharing, targeted advertising or certain profiling. Where the law provides an appeal, you may reply to our decision or email the address above with "Privacy appeal." You may also complain to the relevant regulator, including a state attorney general or applicable data-protection authority. We will not retaliate for exercising a privacy right.
+You can manage your profile, sessions, sign-in methods and content in the workspace, and export projects. To close your account, get a full copy of your information or make another request, email [legal@digifender.com](mailto:legal@digifender.com). We handle these requests by hand and will tell you what was done.
 
-We may need proportionate verification and, for an authorized agent, evidence of authority. Do not email passwords, recovery codes or identity documents unless a secure, necessary verification method has been arranged. For data held for a customer, contact that website or application's operator first; you may also contact us to help route the request and address our own processing. We may be unable to fulfill the customer's part of a request without its instructions, except where law requires otherwise.
+Depending on where you live, you may have the right to see, correct, delete or get a copy of your information, to object to or limit some uses, to withdraw consent, to opt out of the sale or sharing of personal information, targeted advertising or some profiling, and to appeal a decision. To appeal, reply to our decision or use the subject "Privacy appeal." You can also contact your state attorney general or privacy regulator. We will not treat you worse for using your rights.
 
-Traditional browser "Do Not Track" signals do not currently change application behavior. This does not waive obligations concerning legally recognized opt-out signals such as Global Privacy Control. Such signals and any required controls must be supported before activating processing to which those obligations apply.
+We may need to check your identity, in proportion to the request. Do not email passwords, recovery codes or identity documents unless we have arranged a safe way. If a customer's website holds your information, contact that customer first. We can help direct your request.
 
-## 9. Security and processing locations
+We do not track you across other websites, so Whumpo does not respond to "Do Not Track" signals.
 
-We use authentication, scoped access controls, private object storage, encrypted provider credentials and review controls to protect information. These measures do not establish that every stored field is encrypted separately, that all content is scanned, or that the Service is risk-free. If a security incident requires notice, we will provide notice under applicable law.
+## 9. Security and location
 
-Cloud services may process information in the United States and other countries. We do not promise US-only storage or processing, or that an international transfer mechanism has already been completed for every possible workload. Before supporting processing that requires additional transfer safeguards, we must establish the applicable contractual and operational arrangements. Contact us before using the preview for such a workload.
+We use sign-in checks, limited access, private storage, encrypted credentials and approval steps to protect information. No system is completely secure. If an incident requires notice, we will notify you as the law requires.
+
+Our providers may process information in the United States and other countries.
 
 ## 10. Children
 
-Whumpo accounts are for adults aged 18 or older and businesses. The Service is not directed to children, and the preview is not offered for child-directed applications or knowing collection of children's personal information. If you believe a child has supplied personal information, contact [legal@digifender.com](mailto:legal@digifender.com) so we can investigate and take appropriate action. An age restriction by itself does not replace any legal obligation that applies when we learn of children's data.
+Whumpo accounts are for adults aged 18 or older and businesses. Whumpo is not directed to children and may not be used to collect their personal information. If you think a child has given us information, tell us and we will look into it and delete it where required.
 
-## 11. Updates and contact
+## 11. Changes and contact
 
-We will date changes to this notice and give appropriate notice of material changes. If law requires consent for a new purpose, we will obtain it before that processing; posting a revised policy alone is not that consent.
+We will date each version and tell account holders about a material change before it applies. We will ask for consent where the law requires it.
 
-Digifender LLC, Idaho, United States. Privacy, access and deletion requests: [legal@digifender.com](mailto:legal@digifender.com). Public mailing address: 9169 W State St #884, Garden City, ID 83714, United States.
+Digifender LLC, 9169 W State St #884, Garden City, ID 83714, United States. Email: [legal@digifender.com](mailto:legal@digifender.com). Telephone: [(833) 633-9838](tel:+18336339838).

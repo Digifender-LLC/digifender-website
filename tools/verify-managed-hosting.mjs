@@ -21,6 +21,7 @@ for (const variant of ['signal','blueprint']) {
  assert.ok(main.includes('Ask your sales rep for the base price') && main.includes('base price covers basic sites only'));
  assert.ok(main.includes('Your rep quotes premium and bespoke sites separately.'));
  assert.ok(main.includes('Serving Val Verde, TX'));
+ assert.ok(main.includes('href="/legal/managed-hosting"'),'link to the terms');
  assert.ok(main.includes('href="tel:+18336339838">Call (833) 633-9838</a>'));
  assert.ok(main.includes('href="mailto:hello@digifender.com?subject=Managed%20hosting"'));
  assert.ok(html.includes('href="#contact"') && html.includes('href="/#products"'));

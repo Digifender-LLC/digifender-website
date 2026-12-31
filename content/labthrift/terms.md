@@ -1,58 +1,66 @@
 # LabThrift Terms of Use
 
-Draft updated October 3, 2026. Effective date: pending adoption. These proposed terms are available for review and are not yet an agreement accepted by visitors or account holders.
+Effective December 31, 2026.
 
-## Services and operator
+## What these terms cover
 
-LabThrift is operated by Digifender LLC ("Digifender," "we," "us"). These proposed terms cover the guides at [labthrift.com](https://labthrift.com), the Lab plan notebook at [plan.labthrift.com](https://plan.labthrift.com), and the ByteRush learning app at [app.labthrift.com](https://app.labthrift.com). They do not govern Whumpo, ChapelCloud or a separately negotiated custom project.
+LabThrift is run by Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"). These terms cover the guides at [labthrift.com](https://labthrift.com), the Lab plan notebook at [plan.labthrift.com](https://plan.labthrift.com) and the ByteRush learning app at [app.labthrift.com](https://app.labthrift.com). All three are free.
 
-The guides explain home lab and computing topics. Lab plan lets you organize equipment, services, project steps, rack sketches, hostnames and purchase ideas. ByteRush provides short technical lessons and guided projects with steps and choices. It keeps learning progress, including followed topics, completed lessons, quiz responses, project paths and completed steps, points and achievements. Features may change as the services develop.
+## Who can use LabThrift
 
-## Using guides and technical tools
+Anyone may read the guides. You must be at least 13 to create a Lab plan or ByteRush account. If you are under 18, you need permission from a parent or guardian. If you use LabThrift for an organization, you must have authority to act for it.
 
-The material is educational information. Examples, hardware suggestions, capacity estimates and interactive demonstrations may be simplified, incomplete or outdated. A notebook estimate is not live monitoring, a rack sketch is not an engineering drawing, and a learning achievement or completed guided project does not verify a real-world result or constitute a professional certification.
+## Guides and tools
 
-Before applying instructions, check their suitability for your equipment and software, make appropriate backups, and understand the command or change you intend to make. Use administrative and testing tools only on systems you own or are authorized to operate. You remain responsible for your equipment, electrical safety, software licenses, cloud charges and configuration decisions. Obtain qualified help where a task calls for it.
+The guides and lessons are educational. They can be simplified, incomplete or out of date. An estimate in Lab plan is not live monitoring, a rack sketch is not an engineering drawing, and a ByteRush achievement is not a professional certificate.
 
-Product prices, stock and vendor specifications can change. A link or recommendation does not make Digifender the seller, warrant a third-party product, or promise that a particular purchase will work for your circumstances. Third-party purchases are subject to the seller's terms.
+Before you follow instructions, check that they suit your equipment, make a backup and understand the change. Use testing tools only on systems you own or are allowed to test. You are responsible for your equipment, electrical safety, software licenses, cloud charges and settings. Get qualified help where a job needs it.
+
+Prices, stock and specifications change. A link or suggestion does not make us the seller or a guarantor of a product. The seller's terms apply to your purchase.
 
 ## Accounts, passkeys and backups
 
-Lab plan uses a username and a passkey rather than an email address and password. Its recovery options include additional passkeys and enrollment codes created from an accessible account. Protect your devices, passkey provider and any enrollment code. Loss of every usable credential may prevent access; do not rely on email recovery.
+Lab plan and ByteRush use a username and a passkey, not an email address or password. Protect your devices, passkeys and enrollment codes. **We cannot email you a way back in.** If you lose every passkey, you may lose access to your account.
 
-ByteRush can keep lesson, quiz and guided-project progress on your device and provides passkey account features for synchronization, including project step and completion progress. Check the displayed save or sync status before relying on another device to have the latest information. A locally saved change is not necessarily a completed server backup.
+Export or back up anything you want to keep. Lab plan can export your notebook, and ByteRush can save a backup file. ByteRush also keeps progress in your browser, so check that it says it has synced before you switch devices. Do not use either app as your only copy of important information.
 
-Use available exports or backups for information you want to keep. Clearing site storage, replacing a device or losing credentials can make local or account information unavailable. Losing access does not by itself confirm that stored server records have been deleted. Do not use either app as your only copy of important operational information.
+## Your content and ours
 
-If you use a service on behalf of an organization, you must have authority to act for it. Do not impersonate another person, share access you are not entitled to share, or use an account to evade a lawful restriction.
+You keep your rights in your plans, notes and other material. You allow us to store, process, send and display it only to provide the features you use, protect the service and follow the law. This does not let us use your private notebook in advertising, sell it or train AI models on it.
 
-## Your information and our content
+Do not store passwords, private keys, card details or other people's private information. A hostname or equipment list can reveal details about your network even if your username is a nickname.
 
-You retain your rights in the plans, notes and other original material you submit. Under these proposed terms, you would grant Digifender only the rights needed to host, store, process, transmit and display that material to provide the features you use, maintain and protect the service, and comply with law. This proposed service license does not authorize public advertising with your private notebook or training a general-purpose AI model on it.
-
-Submit only information you are entitled to use. Avoid passwords, private keys, access tokens, payment-card details and unnecessary personal information about others. A hostname, device inventory or free-text note can reveal sensitive information about your network even when your account uses a nickname.
-
-Digifender and its licensors retain rights in their original guides, lessons, designs and branding. The proposed permission is to use the services and make reasonable copies for personal or internal reference, preserving attribution and notices. It does not authorize impersonation, resale of protected material or a claim of endorsement. Statutory exceptions, open-source licenses and separately granted permissions remain available. Send copyright concerns through the [Copyright and Content Notices page](/legal/copyright).
+We and our licensors keep our rights in the guides, lessons, design and branding. You may use them and make reasonable copies for personal or internal use if you keep our notices. Open-source parts keep their own licenses. Send copyright concerns through the [Copyright and Legal Contact](/legal/copyright) page.
 
 ## Acceptable use
 
-Use the services lawfully and respect other people's rights. Do not attempt unauthorized access, interfere with availability, introduce malicious code, bypass access controls, misuse another person's credentials, or submit material you have no right to process. Do not use the services for fraud, unlawful surveillance or harassment. Good-faith reports of a suspected defect or security issue are welcome through the contact below.
+Use LabThrift lawfully. Do not try to gain access without permission, disrupt the service, add malicious code, use someone else's sign-in, or submit material you have no right to use. Do not use it for fraud, unlawful surveillance or harassment. Good-faith reports of a fault or security problem are welcome.
 
-## Availability, account changes and payment
+## Changes to the service
 
-We may maintain, modify or discontinue features. If adopted, these terms would permit proportionate restrictions or suspension when needed to address abuse, security risks or legal requirements, with notice and an opportunity to resolve the issue where reasonably practicable. Export important information regularly, including before requesting account deletion.
+We may change or stop a feature. We may limit or suspend an account to stop abuse, deal with a security risk or follow the law. Where we reasonably can, we will tell you and give you a chance to fix the problem. You can delete your account at any time, as the [Privacy Notice](privacy.md) explains.
 
-These proposed terms do not authorize a charge or recurring subscription. Any paid offering would need separately disclosed prices, payment authorization, renewal and cancellation conditions, and applicable refund information before purchase. A guide's link to a store does not create a payment agreement with Digifender.
+LabThrift does not charge you or take payments. If we offer something paid, we will show you the price, renewal, cancellation and refund terms and ask for your agreement first.
 
-## Responsibility and legal rights
+## Warranties
 
-To the extent permitted by applicable law, the guides and tools would be supplied as available, without a contractual promise of uninterrupted operation, perfect accuracy or fitness for a particular purpose. We do not guarantee recovery of information after device loss, failed synchronization or account deletion.
+To the extent the law allows, LabThrift is provided "as is" and "as available," and we disclaim implied warranties of merchantability, fitness for a particular purpose and noninfringement. We do not promise that it will be accurate or uninterrupted, or that we can recover lost information. This does not exclude rights the law does not let us exclude.
 
-Nothing here excludes a mandatory consumer right, a remedy or liability that applicable law does not allow to be excluded, or a commitment in a separate written agreement. This draft does not impose arbitration, a class-action waiver or a specific damages cap.
+## Limits on liability
 
-## Privacy, updates and contact
+To the extent the law allows, neither you nor Digifender is liable under these terms for indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, goodwill or business opportunities. Digifender's total liability for LabThrift is limited to the greater of US $100 or the amount you paid us for LabThrift in the 3 months before the event that caused the claim.
 
-The [LabThrift Privacy Notice](privacy.md) and [Cookies and Browser Storage Notice](cookies.md) explain the proposed disclosures for these services. Publishing this draft does not replace an existing privacy promise or record your consent to a different use of information. Before adoption, the applicable notice and acceptance steps must be completed. Later material changes will receive any notice or consent required by law.
+These limits do not apply to fraud, willful misconduct, gross negligence, or death or personal injury caused by negligence, or to any liability the law does not allow us to limit.
+
+## Law and disputes
+
+Idaho law and applicable US federal law govern these terms, without regard to conflict-of-law rules. Disputes may be brought in the state or federal courts with jurisdiction in Idaho. If you are a consumer, you keep the protections and choice of court that the law where you live gives you. These terms do not require arbitration and do not waive class actions or jury trials.
+
+Please contact us first so that we can try to fix the problem.
+
+## Changes and contact
+
+We will date each version and give notice of a material change where the law requires it. The [Privacy Notice](privacy.md) and [Cookies and Browser Storage](cookies.md) pages explain how we handle information.
 
 - Email: [legal@digifender.com](mailto:legal@digifender.com).
 - Telephone: [(833) 633-9838](tel:+18336339838).

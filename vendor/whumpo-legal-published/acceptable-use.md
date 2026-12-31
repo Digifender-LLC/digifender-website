@@ -1,36 +1,37 @@
 # Acceptable Use Policy
 
-Draft updated October 1, 2026. Effective date: pending adoption with the Terms of Service.
+Effective December 31, 2026.
 
 ## Scope
 
-This policy covers Whumpo instructions, uploads, generated work, hosted websites and applications, and use of Digifender LLC's infrastructure. It applies to free and paid use alike. Buying capacity or credits never authorizes prohibited content. The [Terms of Service](terms-of-service.md) describe account eligibility and the private preview.
+This policy covers Whumpo instructions, uploads, generated work, hosted websites and applications, and use of our infrastructure. It applies to free and paid use, and is part of the [Terms of Service](terms-of-service.md).
 
-## Prohibited content and activity
+## What is not allowed
 
-- Illegal activity, child sexual exploitation or child sexual abuse material, including attempts to create, obtain or distribute it.
-- Sexual content of any kind, including pornography, sexual services and nonconsensual intimate imagery. Whumpo has no adult-content exception.
-- Copyright piracy and other infringement, including unauthorized streaming, download or distribution services. Lawful original, licensed and public-domain media are not automatically piracy.
-- Fraud, scams, phishing, credential theft, impersonation intended to deceive, deceptive clicks and click fraud.
-- Hate directed at protected groups, targeted harassment, credible threats, doxxing or abuse of another person's privacy or safety.
-- Gambling services, wagering, betting and casinos, including activities that may be permitted in some jurisdictions.
-- Malware, unauthorized access, destructive attacks, or unauthorized interference with systems or data. Do not evade tenant isolation, authorization reviews, quotas, security controls or content holds, or help someone else do so.
-- Abusive automated traffic, spam, or use of shared infrastructure that intentionally disrupts service for others. Do not resell access, run unauthorized scanning against others, or use stolen credentials or accounts.
+- Illegal activity, or child sexual exploitation or abuse material of any kind.
+- Sexual content of any kind, including pornography, sexual services and intimate images shared without consent.
+- Copyright piracy and other infringement, including unauthorized streaming or download services.
+- Fraud, scams, phishing, stolen sign-ins, deceptive impersonation and click fraud.
+- Hate directed at protected groups, targeted harassment, credible threats, or sharing someone's private information to harm them.
+- Gambling, betting and casinos, even where they are legal.
+- Malware, attacks, or access to systems or data without permission.
+- Avoiding customer separation, approvals, limits, security controls or content holds.
+- Spam, abusive automated traffic, scanning others without permission, reselling access, or using stolen accounts.
 
-Graphic violence alone is not a blanket prohibited category. Threats, targeted abuse, exploitation and unlawful material remain prohibited. Good-faith reporting, prevention, removal and lawful security education are not themselves violations, but do not upload prohibited material as evidence. Describe the issue and provide the relevant URL or identifier instead.
+Reporting, preventing and teaching about these harms is allowed, but do not upload prohibited material as evidence. Describe the problem and send the web address instead.
 
-## Responsibilities for data and publication
+## Data and publishing
 
-Use only content and data you have authority to process, and respect intellectual-property, privacy and publicity rights. Review generated material before publication. Do not use the private preview for emergency or safety-critical systems or for collecting sensitive regulated information that the Service is not equipped or contracted to handle. The current AI testing route is limited to non-sensitive test material; see the [Privacy Policy](privacy-policy.md).
+Use only content and data you are allowed to use. Check generated work before you publish it. Do not use Whumpo for emergency or safety-critical systems, or to collect payment-card numbers, health records, government identification documents, sensitive biometric information or children's personal information.
 
-Customer websites must present accurate business information and appropriate visitor notices. Our platform policy is not a substitute for your own visitor terms, privacy notice or lawful basis for collection.
+Customer websites must give accurate business information and the notices their visitors need. This policy does not replace your own terms or privacy notice.
 
-## Enforcement and review
+## What we may do
 
-We may hold an upload, refuse an action, restrict or remove content, suspend access or terminate an account when reasonably necessary to enforce this policy, meet legal obligations or protect people and systems. Some protections are implemented as holds pending review; this is not a claim that every upload or message has been scanned. An automated flag, failed test or model refusal is not proof that a person committed a violation or crime.
+We may hold an upload, refuse an action, remove content, or suspend or close an account when reasonably necessary to enforce this policy, follow the law, or protect people and systems. We do not review every upload or message. An automatic flag or an AI refusal is not proof that you did something wrong.
 
-We seek to keep action proportionate to the issue and provide notice and a chance to correct mistakes when lawful and safe. We may act immediately where necessary. Ask for human review at [legal@digifender.com](mailto:legal@digifender.com), identifying the account, content or action and why you believe the decision was mistaken. Do not attach illegal or intimate material. Nothing in this policy promises a response time that the preview cannot support.
+We keep action in proportion to the problem. When it is lawful and safe, we will tell you why and give you a chance to fix it. We may act at once where there is serious risk. To ask for a person to review a decision, email [legal@digifender.com](mailto:legal@digifender.com) with the account, the content or action, and why you disagree.
 
-## Reporting abuse
+## Report abuse
 
-Send a URL, a concise description and a safe way to contact you to [legal@digifender.com](mailto:legal@digifender.com). For copyright notices and counter-notices, use the [Copyright and Abuse Policy](copyright.md). We may preserve or disclose information where legally required and coordinate with appropriate authorities. Do not use email reports as an emergency channel; contact appropriate emergency services for an imminent threat.
+Email [legal@digifender.com](mailto:legal@digifender.com) with the web address, a short description and a way to contact you. For copyright, use the [Copyright and Abuse Policy](copyright.md). We may keep or disclose information when the law requires it. If someone is in immediate danger, contact emergency services.

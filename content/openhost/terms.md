@@ -1,65 +1,106 @@
 # OpenHost Terms of Service
 
-Draft updated October 2, 2026. Effective date: pending adoption. These proposed terms are published for review; viewing or downloading them does not create a service agreement, authorize charges or activate hosting.
+Effective December 31, 2026.
 
-## Product, provider and availability
+## What these terms cover
 
-OpenHost is a hosting product being developed by Digifender LLC ("Digifender," "we," "us") for developers and small teams. A static public preview is available at [openhost.pro](https://openhost.pro/). Customer sign-in, hosting, payments and AI actions are not available there. This draft does not activate those services or create a customer agreement. The initial commercial launch is planned for the United States, billed in US dollars.
+OpenHost is run by Digifender LLC, based in Idaho, United States ("OpenHost," "we," "us"). Today, [openhost.pro](https://openhost.pro/) is an information website with a waitlist. Hosting is not open yet. These terms apply to the website and waitlist now. They apply to hosting from the day it opens and you accept them when you create an account.
 
-The planned catalog includes serverless applications, containers, virtual private servers, connected domains and supporting storage, databases and operational tools. Services would use upstream infrastructure, with Cloudflare and DigitalOcean as the preferred providers. Features, locations and reseller arrangements remain subject to verification. A product description or planning price is not an available offer.
+Joining the waitlist does not create an account, reserve a price or promise a launch date.
 
-The Digifender company website has its own [website terms](/legal/terms) and [privacy notice](/legal/privacy). These OpenHost drafts do not govern Whumpo, ChapelCloud or LabThrift. Any preview access must identify its actual scope and applicable agreement separately.
+## Who can use OpenHost
 
-## Eligibility and workspace authority
+You must be at least 18, able to make a binding agreement, and based in the United States or acting for a US organization. If you act for an organization, you must have authority to accept these terms for it. Visitors to your apps can be anywhere.
 
-The proposed service is for adults who can enter a binding agreement. If you act for an organization, you must have authority to bind it and authorize its use of the service. Provide accurate account and billing information, protect credentials, and promptly report suspected unauthorized access.
+## Your account and workspace
 
-Workspace owners would manage membership, roles, spending permissions and connected services. Grant only the access each person or machine needs. Removing a member or revoking a token does not automatically undo completed actions or destroy resources. Account recovery must verify authority; possession of a project URL alone does not establish ownership.
+You sign in with GitHub, a passkey, or an email link or code. Keep your sign-in and devices secure, and tell us promptly if you think someone else has access.
 
-## Orders, metered charges and budgets
+A workspace has four roles: owner, developer, viewer and billing. Give each person only the access they need. You are responsible for the people you add and the actions they approve. You are not responsible for unauthorized activity to the extent that we caused it by failing to meet a legal duty.
 
-Before a paid service is activated, the order must show the workspace fee, selected resource charges, included allowances, usage units, applicable taxes, renewal terms and cancellation process. Infrastructure, AI usage, domains, backups and managed operations may be separate line items. No price or charge is authorized by this draft.
+## Prices
 
-The planned billing model combines a workspace subscription with bounded allowances and separately priced resources. Overages require an explicit choice. An estimate or alert is not a guarantee of a final invoice or an absolute spending cap: retained storage, reserved servers, work already in progress and delayed provider measurements may continue to incur disclosed charges.
+There are two ways to pay, in US dollars:
 
-Powering off a server, pausing an application, disconnecting a repository or stopping new deployments may leave billable resources in place. The cancellation process must identify those resources, their remaining costs and the action needed to remove them. Duplicate operation retries must not create duplicate retail charges for the same billable event.
+- **Plan:** $20 a month, with a set amount of usage included.
+- **Prepaid:** you add a balance first. The first payment is $5, and later payments are at least $10.
 
-Refunds, credits, purchased-credit expiry, proration, payment deadlines and nonpayment grace periods remain to be finalized before paid activation. They must be disclosed with the applicable offer. Contact us about an incorrect charge; nothing in this draft waives rights available under law or through a payment provider.
+We show the published usage rates and any taxes before you pay. Hosting and AI chat draw on the same usage.
 
-## Your applications, data and licenses
+**Trial:** the plan starts with a 7-day trial that needs a card and includes $5 of usage. It becomes the paid plan when it ends unless you cancel first. We remind you two days before. The plan then renews each month until you cancel.
 
-You retain your rights in source code, applications, content and data you submit. The proposed service license permits Digifender and the necessary providers to store, build, run, transmit, display and back up that material only to deliver authorized services, protect them and meet legal obligations. It does not transfer ownership of your material or grant permission to use private content in advertising or to train a general-purpose AI model.
+We will tell you before a price change affects you, so that you can cancel first.
 
-You must have the rights and permissions needed for your code, dependencies, images, domains and data. Third-party software and model licenses remain applicable. You control what your applications publish and collect and must provide appropriate notices, permissions and lawful handling for your own users. A separate data-processing agreement is required where applicable; this draft does not supply an executed one.
+## When usage runs out
 
-## AI assistance and delegated operations
+We alert you at 50%, 80% and 100% of your usage. After 100%, extra usage comes from your prepaid balance if you have one. If you do not, your apps keep running for 24 hours or until they use another $1, whichever comes first, and then they pause. Your data is kept.
 
-The planned AI operator would help inspect systems, explain failures, prepare changes and perform authorized operations. Access to a conversation does not grant unlimited authority. A specific reviewed plan or explicit standing permission must bound affected resources, actions, spending and duration. Domain purchases, destructive deletion and access changes require the corresponding permission.
+If a payment fails, we tell you. If it stays unpaid, your apps pause and we keep your data for 30 days so that you can pay or export it. We remind you before we delete it.
 
-AI suggestions can be incomplete or wrong. Review changes, dependencies and licensing before relying on them. Generated material may resemble other outputs and is not guaranteed to be unique, noninfringing or suitable for a particular purpose. Use the supported secret-entry controls rather than putting credentials in chat. Model context and retention are described in the [Privacy Policy](/legal/openhost/privacy).
+## Cancellation and refunds
 
-Revoking permission or cancelling an operation should stop further work within the system's supported controls, but cannot promise to reverse completed purchases, delete every residual resource or restore lost data. Receipts must distinguish an accepted request, partial completion, failure and a verified outcome. AI inside a customer's own application is a separate capability with separate authorization and costs.
+You can cancel at any time. Your plan runs to the end of the month you have paid for. After that, your data is kept for 30 days with export open, and then deleted.
 
-## Hosting, management, backups and domains
+- Unused prepaid balance is refunded if you ask within 30 days of buying it. After 30 days it is not refundable.
+- Monthly plan fees are not refunded.
+- We always correct billing mistakes.
 
-The selected service description must identify the actual provider, resource type, region options, storage durability and supported operating tasks. A self-managed VPS does not include operating-system administration, patching, application support or guaranteed recovery. Managed operations must name the supported tasks and responsibility boundaries.
+These rules do not limit any refund or cancellation right the law gives you.
 
-Keep suitable independent copies of important code and data. Backup frequency, retention, restore scope and export formats must be specified and tested for the selected service. A snapshot, successful backup request or healthy control panel does not itself prove an application can be restored. No uptime SLA, recovery-time guarantee, 24-hour support or regulatory certification is offered by this draft.
+## Your apps and data
 
-Connecting an existing domain is separate from buying or renewing one. If registration is later offered, the order must disclose the registrar, registrant ownership, renewal choice, transfer process, expiry dates and any premium or restoration charges. Cancelling a workspace must address the domain's disposition separately. A completed registration may have different refund restrictions from hosting; those restrictions must be disclosed before purchase.
+You keep your rights in your code, apps, content and data. You allow us and the providers we need to store, build, run, copy, send and back up that material only to provide OpenHost, protect it and meet legal duties. This does not let us sell your content, use private content in advertising or train AI models on it.
 
-## Acceptable use, suspension and closure
+You must have the rights to what you host. You are responsible for your apps, for what they collect from your users, and for giving those users the notices the law requires. If you need a data processing agreement, email [legal@digifender.com](mailto:legal@digifender.com). It must be signed before that processing starts.
 
-The [Acceptable Use Policy](/legal/openhost/acceptable-use) proposes the rules for customer workloads. Proportionate restrictions may be needed for security incidents, abuse, legal requirements or unpaid charges under an adopted payment policy. Where lawful and practicable, the proposed process provides a reason, notice, a way to respond and an opportunity to retrieve permitted data. Urgent risks may require immediate restriction.
+## The AI operator
 
-Closing an account, ending a subscription, deleting resources and erasing personal information are distinct actions. Before closure, the service must explain remaining resources, export opportunities, deletion consequences, domain options, final charges and applicable retention. No particular grace period or instant erasure from provider backups has been adopted. Applicable law and legal holds may require limited retention.
+The operator watches your apps, explains problems and can fix them. You choose how much it may do alone for each project.
 
-## Responsibility, disputes and changes
+It always needs approval from a signed-in person before it deletes data, spends past a limit, changes access or secrets, or changes a domain or DNS record. An AI tool, API key or command line can ask for an approval but cannot give one.
 
-Technical services can fail, and third-party availability and network conditions affect results. Specific warranties, liability allocation, dispute procedures and governing-law provisions remain open for review before these terms become an agreement. This draft does not impose arbitration, a class-action waiver, a liability cap or a waiver of non-excludable rights.
+AI can be wrong. Review its changes before you rely on them. Every action is recorded. Undoing an action does not always restore everything it changed.
 
-Before adoption, Digifender must finalize commercial terms and operational commitments, publish a dated version and obtain the acceptance required for the actual service. Material later changes must be communicated with any notice or renewed agreement required by law and the adopted contract. Posting this draft does not change an existing agreement.
+## Backups, exports and availability
 
-## Contact
+We back up your databases and files every day. Backups are kept for 30 days on the plan and 7 days on prepaid. Keep your own copy of anything you cannot replace. You can export your databases and files at any time.
 
-Questions about these proposed terms can be sent to [legal@digifender.com](mailto:legal@digifender.com), by telephone at [(833) 633-9838](tel:+18336339838), or by mail to Digifender LLC, 9169 W State St #884, Garden City, ID 83714, United States. No support response time is promised by this contact listing.
+We do not guarantee a level of uptime. We aim to answer support email within one business day, but we do not guarantee it.
+
+## Domains
+
+You can connect a domain you already own. OpenHost does not sell or register domains. Your domain stays with your registrar when you leave.
+
+## Rules, pausing and appeals
+
+The [Acceptable Use Policy](/legal/openhost/acceptable-use) is part of these terms. We may restrict or pause an app or account to stop abuse, protect people or systems, or follow the law. Likely phishing, malware or crypto mining is paused automatically, and then a person reviews it. For lesser problems we warn you first. You can appeal by replying to the notice or emailing [legal@digifender.com](mailto:legal@digifender.com).
+
+You can close your account at any time. We may end the service with at least 30 days' notice and time to export your data. If we do, we refund unused prepaid balance and any plan time you paid for but did not receive.
+
+## Warranties
+
+To the extent the law allows, OpenHost is provided "as is" and "as available," and we disclaim implied warranties of merchantability, fitness for a particular purpose and noninfringement. We do not promise that it will run without errors or interruption. This does not exclude warranties the law does not let us exclude.
+
+## Limits on liability
+
+To the extent the law allows, neither you nor Digifender is liable under these terms for indirect, incidental, special, consequential or punitive damages, or for lost profits, revenue, goodwill or business opportunities. Digifender's total liability for OpenHost is limited to the greater of US $100 or the amount you paid us for OpenHost in the 3 months before the event that caused the claim.
+
+These limits do not apply to fraud, willful misconduct, gross negligence, or death or personal injury caused by negligence, or to any liability the law does not allow us to limit.
+
+## Business customer claims
+
+If you use OpenHost for a business, that business will defend and cover Digifender against third-party claims and reasonable costs caused by its unlawful content, its infringement of someone's rights or its serious breach of the Acceptable Use Policy, to the extent it is responsible. This does not cover claims caused by our own breach, negligence or misconduct. We will tell the business promptly, cooperate and let it run the defense. It may not agree to a settlement that admits fault or sets duties for us without our consent. This section does not apply to consumers.
+
+## Law and disputes
+
+Idaho law and applicable US federal law govern these terms, without regard to conflict-of-law rules. Disputes may be brought in the state or federal courts with jurisdiction in Idaho. If you are a consumer, you keep the protections and choice of court that the law where you live gives you. These terms do not require arbitration and do not waive class actions or jury trials.
+
+Please contact us first so that we can try to fix the problem.
+
+## Changes and contact
+
+We will date each version and tell account holders about material changes before they apply. Where the law requires a new agreement, we will ask for it. If part of these terms cannot be enforced, the rest still applies.
+
+- Email: [legal@digifender.com](mailto:legal@digifender.com).
+- Telephone: [(833) 633-9838](tel:+18336339838).
+- Mail: Digifender LLC, 9169 W State St #884, Garden City, ID 83714, United States.
