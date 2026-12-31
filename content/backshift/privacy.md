@@ -13,7 +13,7 @@ Draft updated December 31, 2026. Effective date: pending adoption. Backshift is 
 
 ## Who we are and what this covers
 
-Digifender LLC, based in Idaho, United States ("Digifender," "we," "us") is developing Backshift. This policy covers the website at [backshift.cloud](https://backshift.cloud/), the planned Backshift service, its phone and browser apps, and the program that runs on your computer, which we call the connector.
+Digifender LLC, based in Idaho, United States ("Digifender," "we," "us") is developing Backshift and will be the company that offers it. This policy covers the website at [backshift.cloud](https://backshift.cloud/), the planned Backshift service, its phone and browser apps, and the program that runs on your computer, which we call the connector.
 
 This legal hub is part of digifender.com, which has its own [Website Privacy Notice](/legal/privacy). That notice also covers email and other correspondence with us.
 
@@ -45,9 +45,9 @@ Some details about your computer are not tied to a project, so every setting inc
 - Usage: how much of the included service you have used, and how much is left on the agent plans you connect. The connector would ask the agent's own program for this and send percentages and reset times, not your sign-in.
 - GitHub: if you connect it, the repositories, issues, comments, checks and pull requests needed for your work. Code is imported only for Full intelligence projects.
 - Payment status: the plan, dates and state of a subscription. Stripe, Apple or Google would collect the payment itself. Backshift is not designed to receive your card number.
-- Support: what you write to us and anything you choose to attach.
+- Support: what you write to us and anything you choose to attach. Today you can reach us by email. We plan to build our own support ticket system.
 
-Your code, chats and issues can contain other people's information. Share only what you are allowed to share.
+Your code, chats and issues can contain anything you put in them, including sensitive information or other people's information. We do not check for it, and it is handled under the setting you choose for the project. Share only what you are allowed to share. The [Acceptable Use Policy](acceptable-use.md) explains your part.
 
 ## What stays on your computer
 
@@ -76,7 +76,7 @@ Backshift is an AI service. The planned chat model is Muse Ember, made by Meta a
 
 Our test gateway is set not to retain requests, and the design asks for no logging or storage on every call. We have not confirmed where Meta processes requests, so we do not promise that AI processing stays in a particular country. We will confirm the final arrangement before launch.
 
-We do not plan to use your code or chats to train AI models. Backshift may learn which models do well from counts alone, such as how often a model's work was merged. Those counts leave out code, chats, names and account details. They do record the type of job and the model, and a random number that lets us replace or remove your counts. In the current build, sharing is off by default, covers only Full intelligence projects, and you can stop at any time. Counts expire after 30 days without an update.
+We do not plan to use your code or chats to train AI models. Backshift may learn which models do well from counts alone, such as how often a model's work was merged. Those counts leave out code, chats, names and account details. They do record the type of job and the model, and a random number that lets us replace or remove your counts. We plan to have sharing on by default when the service opens. We will tell you about it before you sign up, and you will be able to turn it off at any time. The development version still has it off by default. Sharing covers only Full intelligence projects, and counts expire after 30 days without an update.
 
 ## Coding agents and connected accounts
 
@@ -96,7 +96,7 @@ We do not sell personal information or use it for targeted advertising, and we h
 
 We would use information to provide the service you ask for, keep accounts and devices secure, prevent abuse, measure usage and costs, handle payments and support, fix faults and meet legal duties.
 
-Where the law requires a legal basis, we expect to rely on our agreement with you for the core service, on legitimate interests for security and reliability, on legal obligations for required records, and on your consent for optional uses. You can withdraw consent at any time. That does not undo earlier lawful processing.
+If you visit the website from a place where the law requires a legal basis, we rely on our legitimate interest in delivering the site, keeping it secure and fixing faults. If you write to us, we rely on our legitimate interest in answering you. Where we ask for your consent, you can withdraw it at any time. That does not undo earlier lawful processing.
 
 ## Error reports and notifications
 
@@ -113,8 +113,12 @@ These are the periods planned for the service. We must test them, including in b
 - Chats: kept until you delete them or your account ends. Deleting a single chat is planned but not built yet. Chats you already shared stay after you remove a project or change its setting.
 - After a subscription ends: you can export your records for 30 days. Then chats, the project map and code copies are deleted.
 - After you delete your account: a marker that it was closed remains.
+- Payment and tax records: seven years after the end of the tax year they belong to.
+- Website and server logs, which may include account numbers: up to 30 days. We may keep an extract longer while we look into a security problem or abuse.
+- Support messages: two years after your request is closed. You can ask us to delete them sooner.
+- Backups: information we delete from the live service is gone from backups within 30 days.
 
-We have not set final periods for payment records, website logs, server logs (which may include account numbers), support messages, work records that involve several projects, or all backups. Tax and other laws may require us to keep some records longer. We will publish the missing periods before we open accounts.
+We may keep a record longer when the law requires it or a legal claim depends on it. We have not set a period for work records that involve several projects, and we will publish one before we open accounts.
 
 If a computer is offline when you make a change, it cannot carry out its part until it reconnects.
 
@@ -122,7 +126,11 @@ If a computer is offline when you make a change, it cannot carry out its part un
 
 You would choose the United States or the European Union for stored account data when you sign up. The choice is planned to be permanent. It covers storage, not all processing: AI providers, your coding agents, payment companies and network delivery may process information in other countries. We have not yet verified regional storage in a live service.
 
-If personal information moves between countries, we will put the safeguards required by law in place before we offer the service there.
+Choosing European Union storage does not mean the service is offered there.
+
+## Where the service will be offered
+
+We do not plan to offer Backshift to customers in the European Union or the United Kingdom when it launches. We will update this policy, and put the safeguards required by law in place, before that changes. The public website can still be read from anywhere.
 
 ## Security
 
@@ -142,7 +150,7 @@ Depending on where you live, you may have the right to:
 - opt out of the sale or sharing of personal information, targeted advertising or some kinds of profiling;
 - appeal a decision and complain to a regulator.
 
-People in the European Economic Area, the United Kingdom, Switzerland and several US states, including California, have specific rights of this kind. We will not treat you worse for using them.
+Several US states, including California, have specific rights of this kind. If you visit the website or write to us from the European Economic Area, the United Kingdom or Switzerland, you may have them too, for the information we handle about you. We will not treat you worse for using your rights.
 
 To make a request, email [legal@digifender.com](mailto:legal@digifender.com). We may need to check your identity, but please do not send identity documents unless we ask and arrange a safe way. To appeal, reply to our decision with the subject "Privacy appeal."
 

@@ -23,7 +23,7 @@ Backshift can direct several coding agents at once, run programs on your compute
 - threaten, harass, stalk or expose the private information of another person;
 - create or share sexual content involving children, or intimate images of someone without their consent;
 - get around our approvals, privacy settings, usage limits or customer separation, or access another customer's data;
-- run emergency, medical or other safety-critical systems.
+- run or control emergency, medical or other safety-critical systems. Writing and testing software for these fields is allowed, but you must check it to the standard that field requires.
 
 ## Security work
 
@@ -31,7 +31,12 @@ You may use Backshift for defensive security and for testing systems you own or 
 
 ## Sensitive information
 
-The early service is not planned for payment-card data, health records, government identity documents, biometric data or children's information. Use made-up data in tests where you can. Contact us before you connect a project that needs special legal or security protections.
+We do not ban particular kinds of data from your code. Your projects may contain sensitive information, such as health records, payment-card data or information about children. You are responsible for it:
+
+- Have the legal right and any permission needed to use it with Backshift, your agents and their providers.
+- Follow the laws, contracts and security standards that apply to it. Some need a special agreement before a company may handle the data for you. We do not offer such agreements yet, and we do not claim that Backshift meets a particular health or payment-card standard.
+- Choose the sharing setting with care. Our filters look for common key formats, not for health, payment or personal details.
+- Use made-up data in tests where you can.
 
 ## What we may do
 

@@ -6,18 +6,18 @@ Draft updated December 31, 2026. Effective date: pending adoption. This page sep
 
 **Cloudflare** hosts, delivers and protects [backshift.cloud](https://backshift.cloud/) and this legal hub. It processes technical request information such as IP addresses, browser details and security signals. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
-We also use an email provider for messages sent to us. We will name it here before this page is adopted.
+Cloudflare also receives, stores and sends our email, including messages to legal@digifender.com. We run the mailbox ourselves with open-source software called Mailflare in a Cloudflare account we control. The makers of Mailflare do not host it for us.
 
 ## Planned to run Backshift
 
 None of these process Backshift customer data yet, because there are no customer accounts.
 
-- **Cloudflare**: account databases, live connections, code copies, service logs, search and the gateway to the AI model. Search would use a small AI model run by Cloudflare on the code and text you allow. It would hold the cloud content allowed by each project's setting. Account data is planned to be stored in the US or the EU, as you choose.
+- **Cloudflare**: account databases, live connections, code copies, service logs, search and the gateway to the AI model. Search would use a small AI model run by Cloudflare on the code and text you allow. It would hold the cloud content allowed by each project's setting. Account data is planned to be stored in the US or the EU, as you choose. Storage in the EU does not mean the service is offered there.
 - **Meta**: the Muse Ember chat model, reached through Cloudflare. It would receive your messages and the project material needed to answer them. Cloudflare's [model page](https://developers.cloudflare.com/ai/models/meta/muse-ember-1.1/) lists it as supporting zero data retention. We have not confirmed where requests are processed.
 - **Stripe**: seller and payment processor for website purchases. It would receive your payment and tax details. See [Stripe's privacy policy](https://stripe.com/privacy).
 - **Apple**: iPhone app, in-app purchases and notifications. See [Apple's privacy information](https://www.apple.com/legal/privacy/).
 - **Google**: Android app, in-app purchases and notifications. See [Google's privacy policy](https://policies.google.com/privacy).
-- **An email service**: sign-in codes, receipts and support messages. We have not chosen one.
+- **Email and support**: we plan to use the same Mailflare and Cloudflare setup for Backshift email. We also plan to build our own support ticket system, so that fewer requests need email. We will describe it here before it opens.
 
 ## Services you connect
 

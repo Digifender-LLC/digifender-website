@@ -12,7 +12,7 @@ Draft updated December 31, 2026. Effective date: pending adoption. These propose
 
 ## Who we are
 
-Backshift is being developed by Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"). These terms cover the website at [backshift.cloud](https://backshift.cloud/) and, once we offer them, the Backshift service, its apps and the program that runs on your computer, called the connector.
+Digifender LLC, based in Idaho, United States ("Digifender," "we," "us"), is developing Backshift and will be the company that offers it. These terms cover the website at [backshift.cloud](https://backshift.cloud/) and, once we offer them, the Backshift service, its apps and the program that runs on your computer, called the connector.
 
 Once adopted, these terms and the [Acceptable Use Policy](acceptable-use.md) will form our agreement with you when you accept them. The [Privacy Policy](privacy.md) explains how we handle information. Whumpo, ChapelCloud, LabThrift, OpenHost and The Game Tin have separate documents.
 
@@ -24,13 +24,15 @@ You may browse the public website and link to it. Its demo is a simulation. It d
 
 You must be at least 18 and able to enter a binding agreement. If you use Backshift for an organization, you must have authority to accept these terms for it.
 
+We do not plan to offer the service to customers in the European Union or the United Kingdom when it launches. We will update these terms before that changes.
+
 Keep your devices, passkey and sign-ins secure. Connect only computers you own or are allowed to use. Tell us promptly if you think someone else has gained access. You can remove a lost device, which is designed to withdraw approvals from it that your computer has not yet confirmed.
 
 ## Early access
 
 We plan to invite a small group of Mac users first, then a larger group of developers, and to add Windows and Linux later. An invitation does not promise access to later stages, a particular platform or a feature.
 
-Early access software can be incomplete, lose data or stop working. We do not promise uptime, support response times or a permanent service. Do not use it for emergency, medical or safety-critical systems, or for work that must not be interrupted. If we end early access, we will try to give notice and time to export your records.
+Early access software can be incomplete, lose data or stop working. We do not promise uptime, support response times or a permanent service. Do not rely on Backshift itself to run or control emergency, medical or other safety-critical systems, or for work that must not be interrupted. If we end early access, we will try to give notice and time to export your records.
 
 If you send feedback, we may use it to improve Backshift without paying you. That does not let us publish your private code or chats.
 
@@ -68,13 +70,13 @@ You keep your rights in your code, chats and other content. As between you and D
 
 You allow us and the providers we need to store, copy, process and send your content only to provide the service you ask for, keep it secure and meet legal duties, within the setting you choose for each project. This permission ends when the content is deleted, except for backups waiting to expire and records the law requires. It does not let us use your private content in advertising, sell it or train AI models on it.
 
-You must have the rights needed to share your content with Backshift and the agents you choose.
+You must have the rights needed to share your content with Backshift and the agents you choose. This includes any personal or sensitive information in it. The [Acceptable Use Policy](acceptable-use.md) explains more.
 
 ## Agents, GitHub and other services
 
 Backshift works with accounts you already have, such as Claude Code, Codex, OpenCode and GitHub. Your agreements with those companies still apply. Make sure your plan allows this use. The companies may charge you, limit your use, keep your data or change their service.
 
-Backshift suggests an agent and model using fixed rules, how earlier jobs went and, if you take part, shared results. You can choose a different one. We do not control those services and do not promise that they will stay available. Disconnecting one from Backshift does not cancel your account there or delete what it holds. The [Service Providers](providers.md) page has links to their policies.
+Backshift suggests an agent and model using fixed rules, how earlier jobs went and, unless you turn it off, shared results from other customers. You can choose a different one. We do not control those services and do not promise that they will stay available. Disconnecting one from Backshift does not cancel your account there or delete what it holds. The [Service Providers](providers.md) page has links to their policies.
 
 ## Keys and passwords
 
@@ -104,7 +106,7 @@ These rules do not limit any refund, withdrawal or cancellation right the law gi
 
 ## Sellers and app stores
 
-We plan to use Stripe as the seller for website purchases, and Apple and Google for purchases in their stores. Their terms will also apply to the purchase. We will add any terms the stores require before the apps are offered there.
+Your agreement for the Backshift service is with Digifender LLC. We plan to have Stripe act as the official seller for website purchases and handle the payment and taxes. Apple and Google would do this for purchases in their stores. Their terms will also apply to the purchase. We will add any terms the stores require before the apps are offered there.
 
 ## Our software
 
