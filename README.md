@@ -4,7 +4,7 @@ Company landing page and legal hub for https://digifender.com. The separate Clou
 
 ## Current production design: Signal (A)
 
-The owner selected Signal on October 2, 2026. The current verified Worker version is `d2c1ba20-7450-48b6-8974-2fb721b10437`; it includes the October 3 LabThrift guided-project draft update, links to the live OpenHost website preview and retains the visibly draft legal collection. The root Wrangler configuration and normal build/dev/deploy commands target Signal. Blueprint remains an unpublished alternative.
+The owner selected Signal on October 2, 2026. The October 3 Worker version was `d2c1ba20-7450-48b6-8974-2fb721b10437`; it includes the October 3 LabThrift guided-project draft update, links to the live OpenHost website preview and retains the visibly draft legal collection. The root Wrangler configuration and normal build/dev/deploy commands target Signal. Blueprint remains an unpublished alternative.
 
 Edit `designs/pages.mjs`, `designs/assets/site.css`, and `designs/assets/site.js` for the homepage. The production Worker is `designs/worker.js`, which wraps the original legal/security Worker. `pnpm build` rebuilds the legal sources and both packages; only `designs/releases/signal/public/` is deployed. `dist/` is the intermediate legal build, not the active homepage. See `designs/README.md` for motion, accessibility, and release details. The descriptions of the earlier homepage below are retained as historical implementation notes.
 
@@ -145,3 +145,18 @@ The separate OpenHost public preview is now live at <https://openhost.pro/>. The
 The October 2 [preview privacy and draft-status correction](.evidence/openhost-preview-privacy-2026-10-02.md) adds the live static preview to the factual Website Privacy Notice and corrects four OpenHost draft documents that previously described the domain as undeployed or omitted the preview. The current Signal release is `6e65bc38-6763-4333-a3a7-003b8273fa22`; the OpenHost preview links to the factual notice as well as clearly labeled drafts. This does not adopt product terms or activate customer services.
 
 The October 3 LabThrift guided-project draft publication uses Worker `d2c1ba20-7450-48b6-8974-2fb721b10437`. Only the three LabThrift documents changed in text; the six web/print pages and their PDFs remain drafts. Build, design-package, eight-page PDF visual review, desktop/mobile document checks, and all 88 exact live-file checks passed. This release pins the six already-published Whumpo sources from GitHub main `6ed1d8ce6b55283811e1980fbd3808546c29bedb` through `WHUMPO_LEGAL_SOURCE=.evidence/labthrift-drafts-2026-10-03/whumpo-published-source`; the shared untracked Whumpo cookie-name edit requires product-team reconciliation before another default rebuild. Evidence and source/output archive: `.evidence/labthrift-drafts-2026-10-03/`.
+
+## Production hosting
+
+The company site builds from the `main` branch of Cloudflare Artifacts
+(`sites/digifender-website`) and deploys to the `digifender-site` Worker in
+the Digifender LLC account. Cloudflare Workers Builds runs `pnpm run build:ci`
+followed by `node tools/deploy-worker-version.mjs`. The build deploys code
+versions. Custom domains are managed separately in Cloudflare. The separate MTA-STS Worker builds
+from the repository's `mta-sts/` directory.
+
+Develop and review changes on GitHub in `Digifender-LLC/digifender-website`.
+After approval, promote the tested GitHub main commit to `main` in Artifacts
+with a fast-forward push. Check the current Artifacts tip first and reconcile
+any divergence in GitHub. A push to Artifacts starts production builds.
+Verify the build results and live routes before recording a release.

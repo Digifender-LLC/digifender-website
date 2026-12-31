@@ -2,7 +2,7 @@
   "$schema": "../node_modules/wrangler/config-schema.json",
   "name": "digifender-mta-sts",
   "main": "worker.mjs",
-  "account_id": "f94d28e88a63fb6f34c3ecbc05aa3faf",
+  "account_id": "70e564ecc2b7723213dfc21bf1717e6f",
   "compatibility_date": "2026-10-03",
   "workers_dev": false,
   "preview_urls": false,
@@ -10,7 +10,10 @@
     { "pattern": "mta-sts.digifender.com", "custom_domain": true },
     { "pattern": "mta-sts.whumpo.com", "custom_domain": true },
     { "pattern": "mta-sts.openhost.pro", "custom_domain": true },
-    { "pattern": "mta-sts.chapel.cloud", "custom_domain": true }
+    { "pattern": "mta-sts.chapel.cloud", "custom_domain": true },
+    { "pattern": "mta-sts.eltxelectric.com", "custom_domain": true },
+    { "pattern": "mta-sts.kalaverakitchen.com", "custom_domain": true },
+    { "pattern": "mta-sts.whumpo.site", "custom_domain": true }
   ],
-  "observability": { "enabled": false }
+  "observability": { "enabled": true, "head_sampling_rate": 0.1 }
 }
