@@ -19,7 +19,6 @@ for(const [variant,port] of [['signal',8793],['blueprint',8794]]) {
     }
     return new Response(await readFile(path.join(root,'404.html')),{status:404,headers:{'Content-Type':types['.html']}});
    }}});
-   response.headers.set('X-Robots-Tag','noindex');
    res.writeHead(response.status,Object.fromEntries(response.headers));
    if(req.method==='HEAD')res.end();else res.end(Buffer.from(await response.arrayBuffer()));
   }catch(error){res.writeHead(500,{'Content-Type':'text/plain'});res.end('Preview error');console.error(error);}

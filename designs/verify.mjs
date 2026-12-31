@@ -34,6 +34,7 @@ for(const [variant,port] of [['signal',8793],['blueprint',8794]]){
   assert(response.headers.get('content-security-policy').includes("default-src 'none'"));
   assert.equal(response.headers.get('content-security-policy').includes("script-src 'self'"),route==='/'||route.endsWith('/print'),route+' CSP');
   assert.equal(response.headers.get('x-content-type-options'),'nosniff');
+  if(manifest.legalPages.some(p=>p.route===route&&!p.noindex)) assert.equal(response.headers.get('x-robots-tag'),null,route+' open to search');
   if(manifest.legalPages.some(p=>p.route===route&&p.noindex)||route.endsWith('/print')) assert.equal(response.headers.get('x-robots-tag'),'noindex',route+' indexing');
  }
  for(const policy of manifest.legalPages){
