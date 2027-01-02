@@ -87,7 +87,7 @@ Public routes:
 
 Each of the 28 documents has a direct `.pdf` download and a `/print` page appended to its document route. For example, `/legal/chapelcloud/privacy.pdf` downloads the PDF and `/legal/chapelcloud/privacy/print` provides a printer-friendly copy. Each copy preserves the full text, canonical web URL and document revision. Directory pages are navigation rather than additional legal documents.
 
-Every document except The Game Tin's policy (December 19) took effect on December 31, 2026, and all of them can appear in search results. OpenHost and Backshift had not opened by then, so each policy says which parts apply now and which apply from opening day.
+The Game Tin's policy took effect on December 19, 2026, the five Backshift documents on January 2, 2027, when its waitlist opened, and the others on December 31, 2026. All of them can appear in search results. OpenHost and Backshift had not opened by then, so their policies say which parts apply now and which apply from opening day.
 
 The policies are commitments. When you change one, check that the product does what the new text says, and change the effective date. Every product uses the same liability limit, and `tools/verify.mjs` checks it. Publishing here does not collect acceptance; each product asks for that at sign-up. Product work that follows from the policies is tracked in each product's own repository.
 

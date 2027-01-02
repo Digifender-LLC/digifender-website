@@ -1,6 +1,6 @@
 # Backshift Acceptable Use Policy
 
-Effective December 31, 2026. This policy is part of the [Terms of Use](terms.md). It applies to the service from the day signups open.
+Effective January 2, 2027. This policy is part of the [Terms of Use](terms.md). It applies to the service from the day it opens.
 
 ## Why this policy exists
 

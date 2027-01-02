@@ -1,14 +1,14 @@
 # Backshift Service Providers
 
-Effective December 31, 2026. This page lists the companies that handle information for Backshift. Naming a company does not mean it endorses Backshift.
+Effective January 2, 2027. This page lists the companies that handle information for Backshift. Naming a company does not mean it endorses Backshift.
 
 ## In use today
 
-**Cloudflare** hosts, delivers and protects [backshift.cloud](https://backshift.cloud/) and this legal hub. It processes technical request information such as IP addresses, browser details and security signals. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+**Cloudflare** hosts, delivers and protects [backshift.cloud](https://backshift.cloud/) and this legal hub, and stores the waitlist. It processes technical request information such as IP addresses, browser details and security signals. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 Cloudflare also receives, stores and sends our email, including messages to legal@digifender.com. We run the mailbox ourselves with open-source software called Mailflare in a Cloudflare account we control. The makers of Mailflare do not host it for us.
 
-## When signups open
+## When the service opens
 
 There are no customer accounts yet, so none of these companies handles Backshift customer data today.
 

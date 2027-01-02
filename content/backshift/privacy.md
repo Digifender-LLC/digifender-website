@@ -1,10 +1,11 @@
 # Backshift Privacy Policy
 
-Effective December 31, 2026. This policy covers the website now, and the Backshift service from the day signups open. Until then, we hold no customer accounts, code or chats.
+Effective January 2, 2027. This policy covers the website and its waitlist now, and the Backshift service from the day it opens. Until then, we hold no customer accounts, code or chats.
 
 ## The short version
 
-- Today, Backshift is a website. It has no accounts, forms or checkout, and its own code sets no cookies.
+- Today, Backshift is a website with a waitlist. It has no accounts or checkout, and its own code sets no cookies.
+- If you join the waitlist, we store your email address and your answers to three short questions. We use them to choose early testers and email you about early access. You can leave at any time.
 - Your coding agents and tests run on your computer, using your own agent accounts.
 - You choose which projects Backshift may work with and how much each one shares. Nothing is selected for you.
 - Depending on that choice, our servers may receive job details, approved summaries, or your chats and filtered copies of your code.
@@ -19,11 +20,27 @@ This legal hub is part of digifender.com, which has its own [Website Privacy Not
 
 ## The website today
 
-The website is informational. You cannot create an account, join a waitlist or pay for anything on it. The interactive demo is a simulation that runs in your browser. It does not read your projects, and the choices you make in it are not sent to us.
+The website is informational, apart from the waitlist described below. You cannot create an account or pay for anything on it. The interactive demo is a simulation that runs in your browser. It does not read your projects, and the choices you make in it are not sent to us.
 
-Cloudflare hosts and protects the site. Delivering a page involves technical information such as your IP address, the page requested, browser details, timestamps and security signals. Operational logging and tracing are turned on for the site so that we can find faults. Browsers that support it may also send Cloudflare a report when a page fails to load.
+Cloudflare hosts and protects the site. Delivering a page involves technical information such as your IP address, the page requested, browser details, timestamps and security signals. Operational logging is turned on for the site so that we can find faults. Our own log entries leave out what you enter in the waitlist form. Browsers that support it may also send Cloudflare a report when a page fails to load.
 
 We did not add analytics or advertising to the site. Cloudflare can add its own analytics and bot-detection scripts to pages it delivers. When we checked on December 31, 2026, the site's security rules blocked those scripts, and the visit left no cookies or browser storage. See the [Cookie and Storage Notice](cookies.md).
+
+## The waitlist
+
+Joining is optional. When you join, we store:
+
+- your email address, encrypted;
+- a keyed fingerprint of the address, which stops duplicates;
+- your answers: your operating system, the coding agents you use and roughly how many repositories you work in;
+- the time you joined and which version of the form you saw;
+- a hashed random code from the page you joined on, so that page can remove your address again.
+
+We use this only to choose early testers and to email you about early access to Backshift. We do not check that an address belongs to the person who entered it. If you hear from us and did not join, use the removal link.
+
+We use your IP address to limit repeated submissions. We do not store it with your signup. Cloudflare hosts the waitlist database.
+
+We keep your waitlist details until you leave, accept an invitation or we close the waitlist, whichever is first. To leave, use the button on the page right after you join, the removal link in a waitlist email, or write to [legal@digifender.com](mailto:legal@digifender.com). Joining does not create an account or promise you an invitation.
 
 ## What you choose for each project
 
@@ -98,7 +115,7 @@ We do not sell personal information or use it for targeted advertising.
 
 We use information to provide the service you ask for, keep accounts and devices secure, prevent abuse, measure usage and costs, handle payments and support, fix faults and meet legal duties.
 
-If you visit the website from a place where the law requires a legal basis, we rely on our legitimate interest in delivering the site, keeping it secure and fixing faults. If you write to us, we rely on our legitimate interest in answering you. Where we ask for your consent, you can withdraw it at any time. That does not undo earlier lawful processing.
+If you visit the website from a place where the law requires a legal basis, we rely on our legitimate interest in delivering the site, keeping it secure and fixing faults. If you join the waitlist, we rely on your consent, and you withdraw it by leaving. If you write to us, we rely on our legitimate interest in answering you. Where we ask for your consent, you can withdraw it at any time. That does not undo earlier lawful processing.
 
 ## Error reports and notifications
 
@@ -110,6 +127,7 @@ If you allow notifications, Apple or Google delivers them. We send a general ale
 
 These periods cover information that we hold. They do not cover files on your computer, which stay there until you delete them.
 
+- Waitlist details: until you leave, accept an invitation or we close the waitlist.
 - Code copies: until you remove the project or choose a setting that does not allow them.
 - Changes sent for review: 30 days after you mark the work as merged or dropped. Work you do not mark is kept.
 - Chats: until you delete them or your account ends. They stay if you only remove a project or change its setting.
@@ -150,7 +168,7 @@ Depending on where you live, you may have the right to:
 - opt out of the sale or sharing of personal information, targeted advertising or some kinds of profiling;
 - appeal a decision and complain to a regulator.
 
-Several US states, including California, have specific rights of this kind. If you visit the website or write to us from the European Economic Area, the United Kingdom or Switzerland, you may have them too, for the information we handle about you. We will not treat you worse for using your rights.
+Several US states, including California, have specific rights of this kind. If you visit the website, join the waitlist or write to us from the European Economic Area, the United Kingdom or Switzerland, you may have them too, for the information we handle about you. We will not treat you worse for using your rights.
 
 To make a request, email [legal@digifender.com](mailto:legal@digifender.com). We may need to check your identity, but please do not send identity documents unless we ask and arrange a safe way. To appeal, reply to our decision with the subject "Privacy appeal."
 
