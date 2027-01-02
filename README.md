@@ -116,8 +116,13 @@ GitHub is the development side and Cloudflare Artifacts is the live side. Mergin
 3. Workers Builds builds that branch with `pnpm run build:ci` and deploys it with `tools/deploy-worker-version.mjs`.
 4. The publish job waits until the `site-release` tag on digifender.com shows the same commit, and fails if it does not.
 
-To undo a release, revert it in a pull request. The job signs in with `ARTIFACTS_SITE_WRITE`, a secret of the GitHub environment `production` that can write to this one repository. `ARTIFACTS_WRITE_EXPIRES` holds its end date, and the job warns 45 days before. To replace it, pipe the output of `wrangler artifacts repos issue-token digifender-website --namespace sites --scope write` straight into `gh secret set`, and update the date.
- 
+To undo a release, revert it in a pull request. If the Cloudflare build itself fails, retry that build in Cloudflare: running the GitHub job again pushes nothing new. The job signs in with `ARTIFACTS_SITE_WRITE`, a secret of the GitHub environment `production` that can write to this one repository. `ARTIFACTS_WRITE_EXPIRES` holds its end date, and the job warns 45 days before. To replace it, run this and update the date:
+
+```sh
+wrangler artifacts repos issue-token digifender-website --namespace sites --scope write --ttl 31536000 --json \
+  | jq -r .plaintext | gh secret set ARTIFACTS_SITE_WRITE --env production
+```
+
 Changes under `mta-sts/` deploy the separate `digifender-mta-sts` Worker instead. Run the browser check before merging visible changes. Only `designs/releases/signal/public/` and the Worker entrypoint are uploaded. Internal company formation, governance and finance folders are outside the project and never copied. DPA negotiation drafts and adoption checklists are not public assets.
 
 The deployment touches the dedicated company Worker and its two custom domains. It does not deploy Whumpo, activate payments or AI providers, change email routing, purchase a domain, or upgrade a Cloudflare plan. Cloudflare's Custom Domains integration provisions the required website DNS and TLS certificate; see [Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) and [static assets](https://developers.cloudflare.com/workers/static-assets/).
