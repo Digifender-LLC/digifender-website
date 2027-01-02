@@ -22,6 +22,8 @@ for(const page of baseManifest.pages.filter(p=>p.source)) {
 }
 const css=await readFile(path.join(here,'assets/site.css'));
 const js=await readFile(path.join(here,'assets/site.js'));
+// The release job checks that production serves this commit.
+const revision=process.env.WORKERS_CI_COMMIT_SHA||spawnSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).stdout?.trim()||'unknown';
 const hash=b=>createHash('sha256').update(b).digest('hex').slice(0,12);
 const assetNames={css:`site.${hash(css)}.css`,js:`site.${hash(js)}.js`};
 for (const [variant,info] of Object.entries(variants)) {
@@ -48,7 +50,7 @@ for (const [variant,info] of Object.entries(variants)) {
   const sitemap = path.join(output,'sitemap.xml');
   await writeFile(sitemap,(await readFile(sitemap,'utf8')).replace('</urlset>',
     '<url><loc>https://digifender.com/managed-hosting</loc></url></urlset>'));
-  await writeFile(path.join(output,'index.html'),renderHome(variant,assetNames));
+  await writeFile(path.join(output,'index.html'),renderHome(variant,assetNames).replace('<head><meta charset="utf-8">','<head><meta charset="utf-8"><meta name="site-release" content="'+revision+'">'));
   await writeFile(path.join(output,'managed-hosting.html'),renderManagedHosting(variant,assetNames));
   await cp(path.join(here,'assets',`social-${variant}.png`),path.join(output,'social.png'));
   const headers=await readFile(path.join(output,'_headers'),'utf8');
