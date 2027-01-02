@@ -1,10 +1,10 @@
 # Backshift Terms of Use
 
-Effective December 31, 2026. These terms apply to the website now. They apply to the Backshift service from the day it opens and you accept them when you create an account.
+Effective January 2, 2027. These terms apply to the website now. They apply to the Backshift service from the day it opens and you accept them when you create an account.
 
 ## The short version
 
-- Signups are not open yet. Nothing here allows a charge today.
+- The service is not open yet, but you can join a waitlist. Nothing here allows a charge today.
 - It directs coding agents that can change code and run programs on your computer. AI makes mistakes, so review the work before you merge it.
 - You use your own accounts for coding agents and GitHub. Their terms and charges apply.
 - During early access, features can change or stop working. Keep backups.
@@ -18,7 +18,9 @@ These terms and the [Acceptable Use Policy](acceptable-use.md) form our agreemen
 
 ## The website today
 
-You may browse the public website and link to it. Its demo is a simulation. It does not read or change real projects. Descriptions of features, prices and platforms are not an offer to sell, and they can change before signups open.
+You may browse the public website and link to it. Its demo is a simulation. It does not read or change real projects. Descriptions of features, prices and platforms are not an offer to sell, and they can change before the service opens.
+
+Joining the waitlist is free. It does not create an account, reserve a price or promise an invitation.
 
 ## Who can use Backshift
 
@@ -84,7 +86,7 @@ Use the phone app's secure fields if an agent needs a key. Do not type secrets i
 
 ## Price, trial and renewal
 
-When signups open, the web price is $20 a month or $200 a year, with a 14-day free trial that needs a payment method. The phone app price is $20 a month or about $220 a year, as shown in the app store. Fees for your coding agents are separate.
+When the service opens, the web price is $20 a month or $200 a year, with a 14-day free trial that needs a payment method. The phone app price is $20 a month or about $220 a year, as shown in the app store. Fees for your coding agents are separate.
 
 Before you start a trial or pay, we will show you the price, any taxes, the end of the trial, the renewal date and how to cancel, and we will ask for your agreement. A trial becomes a paid subscription unless you cancel before it ends, and a subscription renews until you cancel. We will tell you before a price change affects you.
 

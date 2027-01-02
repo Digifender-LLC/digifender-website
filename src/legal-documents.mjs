@@ -10,7 +10,7 @@ export const groups=[
   {id:'labthrift',name:'LabThrift',route:'/legal/labthrift',description:'The guides, Lab plan notebook and ByteRush learning app.',scope:'These policies cover LabThrift’s guides, the Lab plan notebook and the ByteRush learning app.',productLinks:[{label:'Visit LabThrift',href:'https://labthrift.com/'},{label:'Open Lab plan',href:'https://plan.labthrift.com/'},{label:'Open ByteRush',href:'https://app.labthrift.com/'}]},
   {id:'thegametin',name:'The Game Tin',route:'/legal/thegametin',description:'Offline games for Android and iOS.',scope:'How the game handles local saves, motion controls, beta testing and requests for help.'},
   {id:'openhost',name:'OpenHost',route:'/legal/openhost',description:'The OpenHost website, waitlist and hosting service.',scope:'The OpenHost website and waitlist are open now. These policies cover them today, and the hosting service from the day it opens.',productLinks:[{label:'Visit OpenHost',href:'https://openhost.pro/'}]},
-  {id:'backshift',name:'Backshift',route:'/legal/backshift',description:'The Backshift website and a service that coordinates coding agents across your repositories.',scope:'Backshift signups are not open yet. These policies cover the website today, and the service from the day signups open.',productLinks:[{label:'Visit Backshift',href:'https://backshift.cloud/'}]},
+  {id:'backshift',name:'Backshift',route:'/legal/backshift',description:'The Backshift website, waitlist and a service that coordinates coding agents across your repositories.',scope:'The Backshift website and waitlist are open now. These policies cover them today, and the service from the day it opens.',productLinks:[{label:'Visit Backshift',href:'https://backshift.cloud/'}]},
 ];
 
 const company=[

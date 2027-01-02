@@ -1,10 +1,10 @@
 # Backshift Cookie and Storage Notice
 
-Effective December 31, 2026. This notice covers the public website now, and the browser app from the day signups open.
+Effective January 2, 2027. This notice covers the public website now, and the browser app from the day the service opens.
 
 ## The public website
 
-The code we wrote for [backshift.cloud](https://backshift.cloud/) sets no cookies and does not use local storage, session storage or a browser database. Its fonts, images and scripts come from the site itself. It has no advertising pixels, embedded payment forms or social-media widgets.
+The code we wrote for [backshift.cloud](https://backshift.cloud/) sets no cookies and does not use local storage, session storage or a browser database. Its fonts, images and scripts come from the site itself. It has no advertising pixels, embedded payment forms or social-media widgets. The waitlist form does not store anything in your browser.
 
 ## Scripts that Cloudflare adds
 

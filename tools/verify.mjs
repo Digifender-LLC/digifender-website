@@ -71,7 +71,7 @@ for(const [route,html] of htmlByRoute)assert(!/Drafts? for review|Draft (?:updat
 for(const page of pages.filter(p=>p.noindex))assert(htmlByRoute.get(page.route).includes('content="noindex,follow"'),`${page.route}: kept out of search`);
 for(const document of pages.filter(p=>p.kind==='document')){
   const html=htmlByRoute.get(document.route);
-  assert(/Effective December (?:19|31), 2026/.test(html),`${document.route}: has an effective date`);
+  assert(/Effective (?:December (?:19|31), 2026|January 2, 2027)/.test(html),`${document.route}: has an effective date`);
   assert(!/proposed terms|before adoption|TO BE DESIGNATED|remains? to be finalized|Muse Spark|OpenCode Go and Muse/i.test(html),`${document.route}: no unfinished wording`);
   assert(document.index,`${document.route}: open to search`);
 }
